@@ -9,32 +9,99 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { FaChevronDown } from "react-icons/fa";
 
+interface FooterLinkItem {
+  label: string;
+  href: string;
+  external?: boolean;
+}
+
+interface FooterSubGroup {
+  categoryLabel?: string;
+  links: FooterLinkItem[];
+}
+
+interface FooterGroup {
+  title: string;
+  titleHref?: string;
+  subGroups: FooterSubGroup[];
+}
+
 // Links of one navbar dropdown category, e.g. ("hire", "backend-engineering") → the backend hire pages
-const getCategoryLinks = (pageId: string, categoryId: string) =>
+const getCategoryLinks = (pageId: string, categoryId: string): FooterLinkItem[] =>
   NAVBAR_LINKS_DATA.filter((page) => page.id === pageId)
     .flatMap((page) => page.dropDown ?? [])
     .filter((category) => category.id === categoryId)
-    .flatMap((category) => category.dropDown);
+    .flatMap((category) => category.dropDown ?? []);
 
-const FOOTER_LINK_GROUPS = [
-  {
-    title: "Company",
-    links: [
-      ...NAVBAR_LINKS_DATA.filter((page) => page.dropDown.length == 0).filter((page) => page.id !== "sitemap"),
-      ...EXTRA_PAGE_LINKS_DATA,
-    ],
-  },
-  {
-    // One link per service category: the first service of each sub-group
-    title: "Services",
-    links: NAVBAR_LINKS_DATA.filter((page) => page.id === "services")
-      .flatMap((page) => page.dropDown ?? [])
-      .flatMap((category) => category.dropDown?.slice(0, 1) ?? []),
-  },
-  { title: "Hire Frontend", links: getCategoryLinks("hire", "frontend-engineering") },
-  { title: "Hire Backend", links: getCategoryLinks("hire", "backend-engineering") },
-  { title: "Hire UI/UX", links: getCategoryLinks("hire", "ui-ux-design") },
+// Option 2: Parent service categories pointing to section anchors on the indexable /services hub
+const SERVICE_ANCHOR_LINKS: FooterLinkItem[] = [
+  { label: "AI/ML", href: "/services#ai-ml" },
+  { label: "Software", href: "/services#software" },
+  { label: "Application", href: "/services#application" },
+  { label: "UI/UX Design", href: "/services#ui-ux-design" },
 ];
+
+const PRODUCT_LINKS: FooterLinkItem[] = [
+  { label: "Sky AI Voice Agent", href: "/ai-voice-agent" },
+  { label: "SkyLens Website Audit", href: "https://lens.skyphr.com", external: true },
+];
+
+const EXCLUDED_COMPANY_HREFS = new Set(["/sitemap", "/privacy-policy"]);
+
+const buildFooterLinkGroups = (): FooterGroup[] => {
+  const aiMlHireLinks = getCategoryLinks("hire", "ai-ml-engineering");
+
+  const backendAndAiSubGroups: FooterSubGroup[] = [
+    { links: getCategoryLinks("hire", "backend-engineering") },
+    ...(aiMlHireLinks.length > 0
+      ? [
+          {
+            categoryLabel: "AI & ML",
+            links: aiMlHireLinks,
+          },
+        ]
+      : []),
+  ];
+
+  const companyLinks = [
+    ...NAVBAR_LINKS_DATA.filter((page) => page.dropDown.length === 0),
+    ...EXTRA_PAGE_LINKS_DATA,
+  ].filter((page) => !EXCLUDED_COMPANY_HREFS.has(page.href));
+
+  return [
+    {
+      title: "Company",
+      subGroups: [{ links: companyLinks }],
+    },
+    {
+      title: "Products",
+      titleHref: "/sky-ai",
+      subGroups: [{ links: PRODUCT_LINKS }],
+    },
+    {
+      title: "Services",
+      titleHref: "/services",
+      subGroups: [{ links: SERVICE_ANCHOR_LINKS }],
+    },
+    {
+      title: "Hire Frontend",
+      titleHref: "/hire",
+      subGroups: [{ links: getCategoryLinks("hire", "frontend-engineering") }],
+    },
+    {
+      title: "Hire Backend & AI",
+      titleHref: "/hire",
+      subGroups: backendAndAiSubGroups,
+    },
+    {
+      title: "Hire UI/UX",
+      titleHref: "/hire",
+      subGroups: [{ links: getCategoryLinks("hire", "ui-ux-design") }],
+    },
+  ];
+};
+
+const FOOTER_LINK_GROUPS: FooterGroup[] = buildFooterLinkGroups();
 
 function FooterScreen() {
   const pathname = usePathname();
@@ -45,7 +112,7 @@ function FooterScreen() {
     <div className="w-full bg-(--root-black-color) relative overflow-hidden font-inter">
       {/* Huge Background Text */}
       <div className="absolute hidden xl:flex xl:bottom-[-5%] left-0 right-0 justify-center w-full pointer-events-none select-none overflow-hidden">
-        <span className="text-[clamp(120px,24vw,500px)]  leading-none font-bold text-white/8 font-instrument-sans whitespace-nowrap text-center">
+        <span className="text-[clamp(120px,24vw,500px)] leading-none font-bold text-white/8 font-instrument-sans whitespace-nowrap text-center">
           Skyphr
         </span>
       </div>
@@ -91,7 +158,8 @@ function FooterScreen() {
               </div>
             </div>
           </div>
-          {/* Links Columns */}
+
+          {/* Mobile Accordion Links */}
           <div className="flex flex-col md:hidden border-t border-white/10">
             {FOOTER_LINK_GROUPS.map((group) => (
               <div key={group.title} className="border-b border-white/10">
@@ -108,33 +176,67 @@ function FooterScreen() {
                   />
                 </button>
                 {activeFooterGroup === group.title && (
-                  <div className="flex flex-col gap-3 pb-5">
-                    {group.links.map((link) => (
-                      <Link
-                        key={`${group.title}-${link.href}-${link.label}`}
-                        href={link.href}
-                        title={link.label}
-                        className="text-(--footer-links-color) hover:text-(--text-white-color) transition-colors text-base font-medium">
-                        {link.label}
-                      </Link>
+                  <div className="flex flex-col gap-3.5 pb-5">
+                    {group.subGroups.map((sub, subIdx) => (
+                      <div key={sub.categoryLabel ?? subIdx} className="flex flex-col gap-2">
+                        {sub.categoryLabel && sub.links.length > 0 && (
+                          <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                            {sub.categoryLabel}
+                          </span>
+                        )}
+                        {sub.links.map((link) => (
+                          <Link
+                            key={`${group.title}-${link.href}-${link.label}`}
+                            href={link.href}
+                            title={link.label}
+                            target={link.external ? "_blank" : undefined}
+                            rel={link.external ? "noopener noreferrer" : undefined}
+                            className="text-(--footer-links-color) hover:text-(--text-white-color) transition-colors text-base font-medium">
+                            {link.label}
+                          </Link>
+                        ))}
+                      </div>
                     ))}
                   </div>
                 )}
               </div>
             ))}
           </div>
+
+          {/* Desktop Columns */}
           <div className="hidden flex-1 grid-cols-2 md:grid md:grid-cols-3 xl:flex xl:items-start xl:justify-between gap-x-7 gap-y-10 pt-2">
             {FOOTER_LINK_GROUPS.map((group) => (
-              <div key={group.title} className="flex flex-col gap-4">
-                <span className="text-white font-semibold text-base xl:text-lg">{group.title}</span>
-                {group.links.map((link) => (
+              <div key={group.title} className="flex flex-col gap-3.5">
+                {group.titleHref ? (
                   <Link
-                    key={`${group.title}-${link.href}-${link.label}`}
-                    href={link.href}
-                    title={link.label}
-                    className="text-(--footer-links-color) hover:text-(--text-white-color) transition-colors text-base font-medium">
-                    {link.label}
+                    href={group.titleHref}
+                    title={group.title}
+                    className="text-white hover:text-neutral-200 transition-colors font-semibold text-base xl:text-lg">
+                    {group.title}
                   </Link>
+                ) : (
+                  <span className="text-white font-semibold text-base xl:text-lg">{group.title}</span>
+                )}
+
+                {group.subGroups.map((sub, subIdx) => (
+                  <div key={sub.categoryLabel ?? subIdx} className="flex flex-col gap-2">
+                    {sub.categoryLabel && sub.links.length > 0 && (
+                      <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400 pt-1">
+                        {sub.categoryLabel}
+                      </span>
+                    )}
+                    {sub.links.map((link) => (
+                      <Link
+                        key={`${group.title}-${link.href}-${link.label}`}
+                        href={link.href}
+                        title={link.label}
+                        target={link.external ? "_blank" : undefined}
+                        rel={link.external ? "noopener noreferrer" : undefined}
+                        className="text-(--footer-links-color) hover:text-(--text-white-color) transition-colors text-base font-medium">
+                        {link.label}
+                      </Link>
+                    ))}
+                  </div>
                 ))}
               </div>
             ))}
@@ -143,7 +245,9 @@ function FooterScreen() {
 
         {/* Bottom Footer */}
         <div className="flex flex-col sm:flex-row justify-between items-center py-5 border-t border-white/10 gap-4">
-          <p className="text-(--footer-links-color) text-sm">© {new Date().getFullYear()} Skyphr. All rights reserved.</p>
+          <p className="text-(--footer-links-color) text-sm">
+            © {new Date().getFullYear()} Skyphr. All rights reserved.
+          </p>
           <div className="flex items-center gap-4">
             <Link
               href="/privacy-policy"

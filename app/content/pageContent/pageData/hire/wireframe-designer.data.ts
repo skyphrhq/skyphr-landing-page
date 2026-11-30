@@ -7,18 +7,18 @@ import { HirePageDataInterface } from "@/app/utils/interface/data.interface";
 
 export const WIREFRAME_DESIGNER_HIRE_PAGE_DATA: HirePageDataInterface = {
   metadata: {
-    title: "Hire Wireframe Designers | Expert UX Wireframing Services for Web & Mobile Products",
+    title: "Hire Wireframe Designers | UX Wireframing Team | Skyphr",
     description:
       "Hire expert wireframe designers from Skyphr to transform ideas into structured user experiences. Create user flows, low-fidelity wireframes, product blueprints, and UX frameworks for scalable digital products.",
     openGraph: {
-      title: "Hire Wireframe Designers | Expert UX Wireframing Services for Web & Mobile Products",
+      title: "Hire Wireframe Designers | UX Wireframing Team | Skyphr",
       description:
         "Hire expert wireframe designers from Skyphr to transform ideas into structured user experiences. Create user flows, low-fidelity wireframes, product blueprints, and UX frameworks for scalable digital products.",
       images: "/og-image/hire-wireframe-designers.png",
       type: "website",
     },
     twitter: {
-      title: "Hire Wireframe Designers | Expert UX Wireframing Services for Web & Mobile Products",
+      title: "Hire Wireframe Designers | UX Wireframing Team | Skyphr",
       description:
         "Hire expert wireframe designers from Skyphr to transform ideas into structured user experiences. Create user flows, low-fidelity wireframes, product blueprints, and UX frameworks for scalable digital products.",
       card: "summary_large_image",

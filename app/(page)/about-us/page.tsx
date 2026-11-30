@@ -1,11 +1,13 @@
 import JsonLd from "@/app/components/JsonLd";
 import { ABOUT_US_PAGE_DATA } from "@/app/content/pageContent/pageData/aboutUs.data";
 import { FOUNDER_PERSON_DATA } from "@/app/content/pageContent/pageData/founder.data";
+import { HOME_PAGE_DATA } from "@/app/content/pageContent/pageData/home.data";
 import AboutSection from "@/app/screens/aboutSection";
 import AboutUsSectionHeroElem from "@/app/screens/aboutUsSectionHero";
 import OurTeamSection from "@/app/screens/common/ourTeamSection";
 import OurValuesSection from "@/app/screens/common/ourValuesSection";
 import ContactUsSection from "@/app/screens/contactUsSection";
+import ReadyToScaleSection from "@/app/screens/readyToScaleSection";
 import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
 import { normalizePageMetadata } from "@/app/utils/seo/metadata";
 import {
@@ -63,7 +65,7 @@ function AboutUsPage() {
       )}
       {ABOUT_US_PAGE_DATA?.featuredWorks && (
         <section className="w-full h-auto">
-          <FeaturedWorks data={ABOUT_US_PAGE_DATA.featuredWorks} classNames={`${COMMON_SECTION_PADDING} pt-0! md:pt-0! xl:pt-0!`} />
+          <FeaturedWorks data={ABOUT_US_PAGE_DATA.featuredWorks} classNames={`${COMMON_SECTION_PADDING} pt-0! md:pt-0! xl:pt-0!`} showShadow={false} />
         </section>
       )}
       {/* {ABOUT_US_PAGE_DATA?.testimonials && (
@@ -74,6 +76,11 @@ function AboutUsPage() {
       {ABOUT_US_PAGE_DATA?.ourTeam && (
         <section className="w-full h-auto overflow-hidden">
           <OurTeamSection data={ABOUT_US_PAGE_DATA.ourTeam} />
+        </section>
+      )}
+      {HOME_PAGE_DATA?.readyToScale && (
+        <section className="w-full h-auto overflow-hidden">
+          <ReadyToScaleSection data={HOME_PAGE_DATA.readyToScale} />
         </section>
       )}
       {ABOUT_US_PAGE_DATA?.contactUs && (

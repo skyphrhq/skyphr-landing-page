@@ -1,6 +1,6 @@
 import JsonLd from "@/app/components/JsonLd";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
-import { HOME_PAGE_DATA } from "@/app/content/pageContent/pageData/home.data";
+import { COMMON_CONTACT_US_SECTION_DATA } from "@/app/content/pageContent/pageData/home.data";
 import { PRIVACY_POLICY_PAGE_DATA, PrivacyPolicySection } from "@/app/content/pageContent/pageData/privacyPolicy.data";
 import ContactUsSection from "@/app/screens/contactUsSection";
 import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
@@ -190,9 +190,9 @@ function PrivacyPolicyPage() {
         </div>
       </section>
 
-      {HOME_PAGE_DATA?.contactUs && (
+      {COMMON_CONTACT_US_SECTION_DATA && (
         <section className="w-full h-auto overflow-hidden">
-          <ContactUsSection data={HOME_PAGE_DATA.contactUs} />
+          <ContactUsSection data={COMMON_CONTACT_US_SECTION_DATA} />
         </section>
       )}
     </main>

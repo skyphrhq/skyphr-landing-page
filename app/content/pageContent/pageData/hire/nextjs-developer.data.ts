@@ -327,7 +327,10 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
     header: {
       title: [
         [{ text: "How " }, { text: "We" }, { text: "Build" }, { text: "&" }, { text: "Scale" }],
-        [{ text: "React.js" }, { text: "Products" }],
+        [
+          { text: "Next.js", variant: "italic" },
+          { text: "Products", variant: "italic" },
+        ],
       ],
       description: [
         [
@@ -348,7 +351,11 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
     header: {
       title: [
         [{ text: "The" }, { text: "Values" }, { text: "That" }, { text: "Drive" }, { text: "Our" }],
-        [{ text: "React" }, { text: "Development" }, { text: "Team" }],
+        [
+          { text: "Next.js", variant: "italic" },
+          { text: "Development", variant: "italic" },
+          { text: "Team", variant: "italic" },
+        ],
       ],
       description: [
         [
@@ -365,7 +372,7 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
       title: [
         [{ text: "Why" }, { text: "Choose" }, { text: "Skyphr" }, { text: "As" }, { text: "Your" }],
         [
-          { text: "React.js", variant: "italic" },
+          { text: "Next.js", variant: "italic" },
           { text: "Development", variant: "italic" },
           { text: "Partner", variant: "italic" },
         ],
@@ -373,7 +380,7 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
       description: [
         [
           {
-            text: "Choosing the right React.js development company directly impacts product quality, scalability, and speed to market.",
+            text: "Choosing the right Next.js development company directly impacts product quality, scalability, and speed to market.",
           },
         ],
         [
@@ -384,7 +391,7 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
       ],
     },
     reasons: [
-      "Experienced React.js developers",
+      "Experienced Next.js developers",
       "Dedicated hiring models",
       "Flexible engagement options",
       "SaaS and enterprise expertise",

@@ -35,15 +35,15 @@ const instrumentSans = Instrument_Sans({
 
 export const metadata: Metadata = {
   ...createPageMetadata({
-    title: "Skyphr | AI, SaaS, and Custom Software Development Company",
+    title: "Skyphr | AI Development, SaaS Development & UI/UX Design Company",
     description:
-      "Skyphr designs and builds scalable digital products, SaaS platforms, AI systems, and modern web applications for startups, SaaS companies, and enterprises.",
+      "Skyphr helps startups and businesses build AI-powered products, scalable SaaS platforms, and intuitive UI/UX designs. Partner with us to turn your idea into a market-ready solution.",
     path: "/",
   }),
   metadataBase: new URL(SITE_BASE_URL),
   icons: {
     icon: [
-      { url: "/favicon/favicon.ico", type: "image/x-icon" },
+      { url: "/favicon.ico", sizes: "any", type: "image/x-icon" },
       { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
       { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
     ],
