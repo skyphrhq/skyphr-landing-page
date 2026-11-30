@@ -7,18 +7,18 @@ import { HirePageDataInterface } from "@/app/utils/interface/data.interface";
 
 export const PYTHON_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
   metadata: {
-    title: "Hire Python Developers | Expert Python Development Team for Scalable Applications",
+    title: "Hire Python Developers | Dedicated Python Team | Skyphr",
     description:
       "Hire Python developers from Skyphr to build scalable web applications, SaaS platforms, AI solutions, APIs, automation systems, and enterprise software. Access experienced Python engineers for flexible engagement models and faster delivery.",
     openGraph: {
-      title: "Hire Python Developers | Expert Python Development Team for Scalable Applications",
+      title: "Hire Python Developers | Dedicated Python Team | Skyphr",
       description:
         "Hire Python developers from Skyphr to build scalable web applications, SaaS platforms, AI solutions, APIs, automation systems, and enterprise software. Access experienced Python engineers for flexible engagement models and faster delivery.",
       images: "/og-image/hire-python-developers.png",
       type: "website",
     },
     twitter: {
-      title: "Hire Python Developers | Expert Python Development Team for Scalable Applications",
+      title: "Hire Python Developers | Dedicated Python Team | Skyphr",
       description:
         "Hire Python developers from Skyphr to build scalable web applications, SaaS platforms, AI solutions, APIs, automation systems, and enterprise software. Access experienced Python engineers for flexible engagement models and faster delivery.",
       card: "summary_large_image",

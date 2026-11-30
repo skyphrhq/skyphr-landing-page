@@ -247,7 +247,7 @@ Any updates will be posted on this page with a revised "Last Updated" date.
 If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact:
 
 **Email:** [support@skyphr.com](mailto:support@skyphr.com)  
-**Website:** [www.skyphr.com](https://www.skyphr.com)  
+**Website:** [skyphr.com](https://skyphr.com)  
 **Address:** A-568, Money Plant High St, Gota, Ahmedabad, Gujarat 382470, India
 
 We will make reasonable efforts to respond to privacy-related requests in accordance with applicable laws and regulations.

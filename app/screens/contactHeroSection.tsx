@@ -34,11 +34,12 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
         <div
           ref={animationContainer}
           className="w-ful h-full relative z-20 flex flex-col items-center max-w-4xl mx-auto justify-center">
-          <div className="flex flex-col items-center justify-center leading-[1.1]">
+          {/* One <h1> per page: title rows are block spans inside it, not separate <h1>s */}
+          <h1 className="flex flex-col items-center justify-center leading-[1.1]">
             {data?.header?.title?.map((title, rowIndex) => {
               return (
-                <h1
-                  className="font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)"
+                <span
+                  className="block font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)"
                   key={rowIndex}>
                   {title?.map((chunk, index) => {
                     return (
@@ -54,10 +55,10 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
                       </span>
                     );
                   })}
-                </h1>
+                </span>
               );
             })}
-          </div>
+          </h1>
           {data?.header?.description?.map((description, index) => {
             return (
               <p

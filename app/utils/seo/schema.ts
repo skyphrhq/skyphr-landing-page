@@ -94,6 +94,12 @@ export const generateOrganizationSchema = (): JsonLd => ({
     },
   ],
   areaServed: "Worldwide",
+  foundingDate: "2026",
+  numberOfEmployees: {
+    "@type": "QuantitativeValue",
+    minValue: 5,
+    maxValue: 25,
+  },
   knowsAbout: [
     "UI/UX design",
     "Website development",
@@ -142,7 +148,7 @@ export const generateServiceSchema = ({
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": `${absoluteSchemaUrl(path)}#service`,
-  name,
+  name: name.replace(/\s*\|\s*Skyphr$/i, "").trim(),
   description,
   url: absoluteSchemaUrl(path),
   provider: {
@@ -220,6 +226,7 @@ export const generateArticleSchema = ({
   path,
   authorName,
   publishedAt,
+  updatedAt,
   image,
 }: {
   title: string;
@@ -227,6 +234,7 @@ export const generateArticleSchema = ({
   path: string;
   authorName: string;
   publishedAt: string;
+  updatedAt?: string;
   image: string;
 }): JsonLd => ({
   "@context": "https://schema.org",
@@ -236,6 +244,7 @@ export const generateArticleSchema = ({
   url: absoluteSchemaUrl(path),
   image: absoluteSchemaUrl(image),
   datePublished: publishedAt,
+  dateModified: updatedAt || publishedAt,
   author: {
     "@type": "Person",
     name: authorName,
@@ -290,7 +299,57 @@ export const generateBlogPostSchemas = (post: BlogPostData): JsonLd[] => {
   ]);
 };
 
-export const compactSchemas =(schemas: Array<JsonLd | null | undefined>) => schemas.filter(Boolean) as JsonLd[];
+export const compactSchemas = (schemas: Array<JsonLd | null | undefined>) => schemas.filter(Boolean) as JsonLd[];
+
+export const generateSoftwareApplicationSchema = ({
+  id,
+  name,
+  alternateName,
+  description,
+  url,
+  applicationCategory = "BusinessApplication",
+  operatingSystem = "Cloud-based (SaaS)",
+  offerUrl,
+  featureList,
+  inLanguage,
+}: {
+  id: string;
+  name: string;
+  alternateName?: string;
+  description: string;
+  url: string;
+  applicationCategory?: string;
+  operatingSystem?: string;
+  offerUrl?: string;
+  featureList?: string[];
+  inLanguage?: string[];
+}): JsonLd => ({
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": id,
+  name,
+  ...(alternateName ? { alternateName } : {}),
+  description,
+  url,
+  applicationCategory,
+  operatingSystem,
+  ...(inLanguage ? { inLanguage } : {}),
+  ...(offerUrl
+    ? {
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+          description: "Contact for pricing",
+          url: offerUrl,
+        },
+      }
+    : {}),
+  creator: {
+    "@id": ORGANIZATION_ID,
+  },
+  ...(featureList?.length ? { featureList } : {}),
+});
 
 export const generatePersonSchema = ({
   id,
