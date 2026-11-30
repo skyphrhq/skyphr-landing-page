@@ -1,6 +1,9 @@
 import JsonLd from "@/app/components/JsonLd";
 import { GET_BLOG_SLUGS, getBlogPageData } from "@/app/content/pageContent/pageData/blog";
+import { COMMON_CONTACT_US_SECTION_DATA, HOME_PAGE_DATA } from "@/app/content/pageContent/pageData/home.data";
 import BlogArticleScreen from "@/app/screens/blogs/blogArticleScreen";
+import ContactUsSection from "@/app/screens/contactUsSection";
+import ReadyToScaleSection from "@/app/screens/readyToScaleSection";
 import { createBlogPostMetadata } from "@/app/utils/seo/metadata";
 import { generateBlogPostSchemas } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
@@ -44,6 +47,14 @@ async function BlogDetailPage({ params }: BlogDetailPageProps) {
     <>
       <JsonLd data={generateBlogPostSchemas(blogPageData)} />
       <BlogArticleScreen data={blogPageData} />
+      {HOME_PAGE_DATA?.readyToScale && (
+        <section className="w-full h-auto overflow-hidden">
+          <ReadyToScaleSection data={HOME_PAGE_DATA.readyToScale} />
+        </section>
+      )}
+      <section className="w-full h-auto overflow-hidden">
+        <ContactUsSection data={COMMON_CONTACT_US_SECTION_DATA} />
+      </section>
     </>
   );
 }

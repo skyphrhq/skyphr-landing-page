@@ -57,7 +57,7 @@ function PageNotFound() {
         <div className="w-full h-fit z-10 flex flex-col items-center justify-center relative text-center px-4">
           <h1 className="text-5xl font-bold text-(--text-main-color) font-instrument-sans">Page not found</h1>
 
-          <p className="text-(--text-black-color) text-lg pt-4 max-w-md">
+          <p className="text-(--text-main-color) text-lg pt-4 max-w-md">
             The page you&apos;re trying to access doesn&apos;t exist or may have been moved.
           </p>
 

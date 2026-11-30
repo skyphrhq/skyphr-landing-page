@@ -34,10 +34,24 @@ const BLOG_POST_SITEMAP_PAGES: MetadataRoute.Sitemap = GET_SORTED_BLOG_POSTS().m
   priority: 0.6,
 }));
 
+// /services and /hire are dropdown triggers in the navbar (isLink: false), so the navbar walk above skips them,
+// but both are indexable hub pages linking to every /services/<slug> and /hire/<slug> page
+const HUB_SITEMAP_PAGES: MetadataRoute.Sitemap = ["/services", "/hire"].map((href) => ({
+  url: `${siteUrl}${href}`,
+  lastModified: new Date(),
+  changeFrequency: "weekly",
+  priority: 0.8,
+}));
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const entries = [
     ...NAVBAR_LINKS_DATA.flatMap((page) => generateSiteMapEntries(page)),
+    ...HUB_SITEMAP_PAGES,
     ...EXTRA_PAGE_LINKS_DATA.flatMap((page) => generateSiteMapEntries(page)),
     ...BLOG_POST_SITEMAP_PAGES,
   ];
+
+  // The same page can sit in several navbar menus (e.g. /ai-voice-agent); list each URL once
+  const seenUrls = new Set<string>();
+  return entries.filter((entry) => !seenUrls.has(entry.url) && Boolean(seenUrls.add(entry.url)));
 }

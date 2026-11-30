@@ -48,8 +48,7 @@ LandingPage/
 ├── app/
 │   ├── layout.tsx              # Root layout: fonts, GTM, JSON-LD, NavBar, Footer, providers
 │   ├── not-found.tsx           # 404 page
-│   ├── sitemap.ts              # Built from NAVBAR_LINKS_DATA + EXTRA_PAGE_LINKS_DATA + blog posts
-│   ├── favicon.ico
+│   ├── sitemap.ts              # Built from NAVBAR_LINKS_DATA + /services + /hire hubs + EXTRA_PAGE_LINKS_DATA + blog posts (deduped)
 │   ├── (page)/                 # Route group: every public page lives here
 │   │   ├── page.tsx            # Home "/"
 │   │   ├── about-us/page.tsx
@@ -96,7 +95,7 @@ LandingPage/
 ├── skyphr-cms-config/          # blog.config.json: blog block registry for the CMS
 ├── public/                     # Static files served by URL
 │   ├── favicon/  og-image/  .well-known/  skills/  videos/
-│   ├── robots.txt  llms.txt  site.webmanifest  auth.md
+│   ├── favicon.ico  robots.txt  llms.txt  site.webmanifest  auth.md
 └── next.config.ts              # Redirects + headers for /.well-known files
 ```
 
@@ -263,7 +262,7 @@ Per-item decorative colors stored in **data files** (card accent colors) are an 
 | Custom inline SVG icons | a component in `app/components/common/` | `sparkleIcon.tsx` |
 | OG images | `public/og-image/<route-slug>.png` (1 per page) | string path in page data `metadata.openGraph.images` |
 | Hero videos | `public/videos/<kebab-name>.mp4` (H.264, muted loop, keep it small) | string URL in page data `header.heroVideo.src`; poster is a `.webp` import from `app/assets` |
-| Favicons, manifest | `public/favicon/`, `public/site.webmanifest` | string paths in `app/layout.tsx` |
+| Favicons, manifest | `public/favicon.ico` (served at `/favicon.ico`), PNG icons in `public/favicon/`, `public/site.webmanifest` | string paths in `app/layout.tsx` `metadata.icons`. Never add `app/favicon.ico` / `app/icon.*`: Next's file convention emits a second, hash-query-stringed icon URL (`/favicon.ico?favicon.<hash>.ico`) that Google crawls as a separate asset |
 | Agent/SEO files | `public/.well-known/`, `public/llms.txt`, `public/robots.txt` | served statically; headers set in `next.config.ts` |
 
 Rules:

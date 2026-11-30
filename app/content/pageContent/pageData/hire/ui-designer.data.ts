@@ -7,18 +7,18 @@ import { HirePageDataInterface } from "@/app/utils/interface/data.interface";
 
 export const UI_DESIGNER_HIRE_PAGE_DATA: HirePageDataInterface = {
   metadata: {
-    title: "Hire UI Designers | Expert User Interface Design Services for Web & Mobile Products",
+    title: "Hire UI Designers | Dedicated UI Design Team | Skyphr",
     description:
       "Hire UI Designers from Skyphr to create modern, scalable, and conversion-focused digital experiences. Get expert UI design services for SaaS platforms, web applications, mobile apps, and enterprise software.",
     openGraph: {
-      title: "Hire UI Designers | Expert User Interface Design Services for Web & Mobile Products",
+      title: "Hire UI Designers | Dedicated UI Design Team | Skyphr",
       description:
         "Hire UI Designers from Skyphr to create modern, scalable, and conversion-focused digital experiences. Get expert UI design services for SaaS platforms, web applications, mobile apps, and enterprise software.",
       images: "/og-image/hire-ui-designers.png",
       type: "website",
     },
     twitter: {
-      title: "Hire UI Designers | Expert User Interface Design Services for Web & Mobile Products",
+      title: "Hire UI Designers | Dedicated UI Design Team | Skyphr",
       description:
         "Hire UI Designers from Skyphr to create modern, scalable, and conversion-focused digital experiences. Get expert UI design services for SaaS platforms, web applications, mobile apps, and enterprise software.",
       card: "summary_large_image",

@@ -18,6 +18,7 @@ import {
   generateBreadcrumbSchema,
   generateFaqSchema,
   generateServiceSchema,
+  generateWebPageSchema,
 } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -58,6 +59,11 @@ async function HireFromSkyphr({ params }: HireFromSkyphrProps) {
     typeof hirePageData.metadata?.title === "string" ? hirePageData.metadata.title : "Hire from Skyphr";
   const metadataDescription = hirePageData.metadata?.description ?? "";
   const schemas = compactSchemas([
+    generateWebPageSchema({
+      title: metadataTitle,
+      description: metadataDescription,
+      path: `/hire/${slug}`,
+    }),
     generateServiceSchema({
       name: metadataTitle,
       description: metadataDescription,

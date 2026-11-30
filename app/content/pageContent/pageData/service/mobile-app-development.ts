@@ -7,18 +7,18 @@ import { FiLayers, FiTrendingUp, FiUsers, FiZap } from "react-icons/fi";
 
 export const MOBILE_APP_DEVELOPMENT_SERVICE_PAGE_DATA: CommonPageDataInterface = {
   metadata: {
-    title: "Mobile App Development Services | iOS & Android App Development",
+    title: "Mobile App Development Services | iOS & Android | Skyphr",
     description:
       "Build scalable iOS and Android apps with Skyphr. We deliver custom mobile app development, UI/UX design, API integration, and AI-powered mobile solutions.",
     openGraph: {
-      title: "Mobile App Development Services | iOS & Android App Development",
+      title: "Mobile App Development Services | iOS & Android | Skyphr",
       description:
         "Build scalable iOS and Android apps with Skyphr. We deliver custom mobile app development, UI/UX design, API integration, and AI-powered mobile solutions.",
       images: "/og-image/mobile-app-development.png",
       type: "website",
     },
     twitter: {
-      title: "Mobile App Development Services | iOS & Android App Development",
+      title: "Mobile App Development Services | iOS & Android | Skyphr",
       description:
         "Build scalable iOS and Android apps with Skyphr. We deliver custom mobile app development, UI/UX design, API integration, and AI-powered mobile solutions.",
       card: "summary_large_image",
