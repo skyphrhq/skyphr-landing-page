@@ -1,4 +1,5 @@
 import JsonLd from "@/app/components/JsonLd";
+import CTAButton from "@/app/components/common/ctaButton";
 import SkyAiSubNav from "@/app/components/skyAiSubNav";
 import SkyAiTechStrip from "@/app/components/skyAiTechStrip";
 import { SKY_AI_PAGE_DATA } from "@/app/content/pageContent/pageData/skyAi.data";
@@ -11,7 +12,13 @@ import SkyAiHeroSection from "@/app/screens/skyAiHeroSection";
 import SkyAiSecuritySection from "@/app/screens/skyAiSecuritySection";
 import SkyAiServicesSection from "@/app/screens/skyAiServicesSection";
 import { normalizePageMetadata } from "@/app/utils/seo/metadata";
-import { generateBreadcrumbSchema, generateWebPageSchema } from "@/app/utils/seo/schema";
+import {
+  compactSchemas,
+  generateBreadcrumbSchema,
+  generateFaqSchema,
+  generateSoftwareApplicationSchema,
+  generateWebPageSchema,
+} from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
 
 const title =
@@ -28,17 +35,26 @@ export const metadata: Metadata = SKY_AI_PAGE_DATA.metadata
   : { title, description };
 
 function SkyAiPage() {
+  const schemas = compactSchemas([
+    generateWebPageSchema({ title, description, path }),
+    generateSoftwareApplicationSchema({
+      id: "https://lens.skyphr.com/#software",
+      name: "SkyLens",
+      description: "Website audit tool by Skyphr",
+      url: "https://lens.skyphr.com",
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Cloud-based (SaaS)",
+    }),
+    SKY_AI_PAGE_DATA.faq ? generateFaqSchema(SKY_AI_PAGE_DATA.faq.faqsItems) : null,
+    generateBreadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "SkyAI", path },
+    ]),
+  ]);
+
   return (
     <>
-      <JsonLd
-        data={[
-          generateWebPageSchema({ title, description, path }),
-          generateBreadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "SkyAI", path },
-          ]),
-        ]}
-      />
+      <JsonLd data={schemas} />
       {SKY_AI_PAGE_DATA?.subNav && <SkyAiSubNav items={SKY_AI_PAGE_DATA.subNav} />}
       {SKY_AI_PAGE_DATA?.hero && (
         <section className="w-full h-auto">
@@ -51,6 +67,31 @@ function SkyAiPage() {
           <SkyAiServicesSection data={SKY_AI_PAGE_DATA.services} />
         </section>
       )}
+      <section className="w-full py-10 bg-(--skyai-lavender-bg) border-y border-(--skyai-lavender-border)">
+        <div className="skyphr-container flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <h2 className="font-instrument-sans text-2xl md:text-3xl font-bold text-(--text-main-color)">
+              Meet Sky, Our 24/7 AI Voice Calling Agent
+            </h2>
+            <p className="pt-2 font-instrument-sans text-base text-(--text-secondary-color)">
+              See how Sky answers calls, qualifies leads, and books appointments automatically.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <CTAButton btnStyle="CTA_PRIMARY" href="/ai-voice-agent">
+              Explore Sky Voice Agent
+            </CTAButton>
+            <CTAButton
+              btnStyle="CTA_SECONDARY"
+              theme="LIGHT"
+              href="https://cal.com/skyphr/sky-demo"
+              target="_blank"
+              rel="noopener noreferrer">
+              Book Sky Demo
+            </CTAButton>
+          </div>
+        </div>
+      </section>
       {SKY_AI_PAGE_DATA?.challenges && (
         <section className="w-full h-auto">
           <SkyAiChallengesSection data={SKY_AI_PAGE_DATA.challenges} />

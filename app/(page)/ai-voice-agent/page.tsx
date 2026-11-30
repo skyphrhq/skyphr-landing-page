@@ -1,6 +1,6 @@
 import JsonLd from "@/app/components/JsonLd";
+import CTAButton from "@/app/components/common/ctaButton";
 import { AI_VOICE_AGENT_PAGE_DATA } from "@/app/content/pageContent/pageData/aiVoiceAgent.data";
-import { HOME_PAGE_DATA } from "@/app/content/pageContent/pageData/home.data";
 import FrequentlyAskedQuestions from "@/app/screens/common/frequentlyAskedQuestions";
 import ContactUsSection from "@/app/screens/contactUsSection";
 import ReadyToScaleSection from "@/app/screens/readyToScaleSection";
@@ -13,7 +13,9 @@ import { normalizePageMetadata } from "@/app/utils/seo/metadata";
 import {
   compactSchemas,
   generateBreadcrumbSchema,
+  generateFaqSchema,
   generateServiceSchema,
+  generateSoftwareApplicationSchema,
   generateWebPageSchema,
 } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
@@ -35,6 +37,27 @@ function AiVoiceAgentPage() {
   const schemas = compactSchemas([
     generateWebPageSchema({ title, description, path }),
     generateServiceSchema({ name: "Sky, AI Voice Agent", description, path }),
+    generateSoftwareApplicationSchema({
+      id: "https://skyphr.com/ai-voice-agent#software",
+      name: "Sky",
+      alternateName: "Sky AI Voice Agent",
+      description:
+        "Multilingual AI voice agent supporting English, Hindi, and Gujarati for 24/7 call answering, lead qualification, appointment booking, CRM integration, and call transcription.",
+      url: "https://skyphr.com/ai-voice-agent",
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Cloud-based (SaaS)",
+      offerUrl: "https://cal.com/skyphr/sky-demo",
+      inLanguage: ["en", "hi", "gu"],
+      featureList: [
+        "24/7 AI call answering",
+        "Multilingual support (English, Hindi, Gujarati)",
+        "Lead qualification",
+        "Appointment booking",
+        "CRM integration",
+        "Call transcription",
+      ],
+    }),
+    AI_VOICE_AGENT_PAGE_DATA.faq ? generateFaqSchema(AI_VOICE_AGENT_PAGE_DATA.faq.faqsItems) : null,
     generateBreadcrumbSchema([
       { name: "Home", path: "/" },
       { name: "SkyAI", path: "/sky-ai" },
@@ -70,6 +93,16 @@ function AiVoiceAgentPage() {
           <SkyVoiceTrustSection data={AI_VOICE_AGENT_PAGE_DATA.trust} />
         </section>
       )}
+      <section className="w-full py-10 bg-(--about-us-card-bg) border-y border-(--border-color)">
+        <div className="skyphr-container flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="font-instrument-sans text-base md:text-lg font-medium text-(--text-main-color)">
+            Want to learn how businesses deploy AI voice agents in production?
+          </p>
+          <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/blog/ai-voice-agent-for-business">
+            Read Our AI Voice Agent Guide
+          </CTAButton>
+        </div>
+      </section>
       {AI_VOICE_AGENT_PAGE_DATA?.faq && (
         <section className="w-full h-auto overflow-hidden">
           <FrequentlyAskedQuestions classNames="pb-0! md:pb-0! xl:pb-0!" data={AI_VOICE_AGENT_PAGE_DATA.faq} />
