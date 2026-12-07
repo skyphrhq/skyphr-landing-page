@@ -526,3 +526,38 @@ export interface AiVoiceAgentPageDataInterface extends Omit<CommonPageDataInterf
   afterCall?: SkyVoiceAfterCallSection;
   trust?: SkyVoiceTrustSection;
 }
+
+// Cookie consent banner + preferences panel copy (app/content/pageContent/cookieConsent.data.ts)
+export type CookieConsentCategoryId = "functional" | "analytics" | "marketing";
+
+export interface CookieConsentCategory {
+  id: CookieConsentCategoryId;
+  title: string;
+  description: string;
+  providers: string;
+}
+
+export interface CookieConsentDataInterface {
+  title: string;
+  description: string;
+  policyLink: { label: string; href: string };
+  acceptAllLabel: string;
+  rejectAllLabel: string;
+  customiseLabel: string;
+  saveLabel: string;
+  closeLabel: string;
+  preferencesTitle: string;
+  preferencesDescription: string;
+  providersLabel: string;
+  necessary: { title: string; description: string; providers: string; alwaysOnLabel: string };
+  categories: CookieConsentCategory[];
+  footerLinkLabel: string;
+}
+
+// Short DPDP notice shown under the contact form's submit button
+export interface ContactFormPrivacyNoticeDataInterface {
+  text: string;
+  linkLabel: string;
+  href: string;
+  suffix: string;
+}

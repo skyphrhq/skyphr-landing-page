@@ -46,7 +46,7 @@ Scripts: `pnpm dev` (site on **http://localhost:3000** + blog CMS on **http://lo
 ```
 LandingPage/
 ├── app/
-│   ├── layout.tsx              # Root layout: fonts, GTM, JSON-LD, NavBar, Footer, providers
+│   ├── layout.tsx              # Root layout: fonts, JSON-LD, NavBar, Footer, providers, CookieConsentManager (loads GTM after consent)
 │   ├── not-found.tsx           # 404 page
 │   ├── sitemap.ts              # Built from NAVBAR_LINKS_DATA + /services + /hire hubs + EXTRA_PAGE_LINKS_DATA + blog posts (deduped)
 │   ├── (page)/                 # Route group: every public page lives here
@@ -87,6 +87,7 @@ LandingPage/
 │       ├── constants/          # *.constant(s).ts — shared class strings, animation presets, config
 │       ├── helpers/helper.ts   # Pure helper functions
 │       ├── helpers/clientInquiry.ts # Turnstile + client inquiry API submit, shared by every form
+│       ├── helpers/cookieConsent.ts # Read/save the `skyphr_consent` cookie, clear tracking cookies, push Consent Mode to GTM
 │       ├── helpers/blogContent.ts # Parsers for blog CMS TEXTAREA tables / FAQs (blocks + blog JSON-LD)
 │       ├── interface/          # All TS interfaces/types (4 files, see below)
 │       └── seo/                # metadata.ts (Next Metadata builders), schema.ts (JSON-LD builders)
@@ -120,6 +121,7 @@ LandingPage/
 | Helper function | `app/utils/helpers/helper.ts` | `NormalizePath` |
 | Form submission (Turnstile token + client inquiry API) | `app/utils/helpers/clientInquiry.ts`; each form passes its own `NEXT_PUBLIC_*_FORM_ID` | `GetTurnstileToken`, `SubmitClientInquiry` |
 | SEO metadata / JSON-LD | `app/utils/seo/metadata.ts` / `schema.ts` | `normalizePageMetadata`, `generateFaqSchema` |
+| Analytics / ads / any third-party tracker or lookup (DPDP Act 2023) | Inside the **GTM container**, fired by the `skyphr_consent_update` event / Consent Mode. Never a `<Script>` in `layout.tsx` or a page. GTM itself loads only from `app/components/cookieConsentManager.tsx` after consent; consent state, constants and helpers are in `app/utils/constants/cookieConsent.constant.ts` + `app/utils/helpers/cookieConsent.ts`; banner copy in `app/content/pageContent/cookieConsent.data.ts`. A browser-side call that sends visitor data to a third party (e.g. IPinfo) must check `HasCookieConsent("functional")` first. Adding a vendor or category: update the banner data, the cookie list in `privacyPolicy.data.ts` (section 5) + markdown, and bump `COOKIE_CONSENT_VERSION` | `cookieConsentManager.tsx`, `commonContatcUsForm.tsx` |
 | Color / design token | `:root` in `app/styles/globals.css` | `--skyai-lavender-bg` |
 | Keyframes / animation classes | `app/styles/animation.css` | `skyai-sparkle-spin` |
 | Page-specific complex CSS (too big for utilities) | its own file in `app/styles/`, `@import`ed from `globals.css`, classes prefixed | `app/styles/skyVoice.css` (`.skyai-voice-*`) |
