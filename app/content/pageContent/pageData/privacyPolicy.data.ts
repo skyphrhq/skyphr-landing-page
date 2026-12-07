@@ -69,7 +69,7 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
     highlightedTitle: "Policy",
     description:
       "We keep your data handling clear, careful, and limited to what helps us operate Skyphr and respond to your requests.",
-    lastUpdated: "30 May 2026",
+    lastUpdated: "7 December 2026",
   },
   sections: [
     {
@@ -322,8 +322,13 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
           paragraphs: ["Cookies may include:"],
           itemsList: [
             {
-              label: "Essential Cookies:",
-              description: "Required for website functionality and security.",
+              label: "Strictly Necessary Cookies:",
+              description:
+                "Required for website functionality and security, protecting our forms from spam and remembering your cookie choice. These are always on.",
+            },
+            {
+              label: "Functional Technologies:",
+              description: "Used to detect your country from your IP address so contact forms can pre-fill your phone code.",
             },
             {
               label: "Analytics Cookies:",
@@ -336,8 +341,42 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
           ],
         },
         {
-          paragraphs: ["You may control cookies through your browser settings."],
-          itemsList: [],
+          paragraphs: [
+            "When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting \"Accept all\" or choosing categories under \"Customise\". Selecting \"Reject all\" keeps them switched off, and the website works fully either way.",
+            "You can change or withdraw your consent at any time by selecting \"Cookie Preferences\" in the website footer. Withdrawing is as easy as giving consent. When you withdraw, we stop loading these technologies, delete the cookies they set on skyphr.com, and they no longer receive your data from our website. Withdrawal does not affect processing that took place before it.",
+            "The cookies and technologies we use are:",
+          ],
+          itemsList: [
+            {
+              label: "skyphr_consent (Skyphr, strictly necessary):",
+              description: "Stores your cookie choices so we don't ask again on every page. Expires after 6 months.",
+            },
+            {
+              label: "Cloudflare Turnstile (Cloudflare, strictly necessary):",
+              description:
+                "Checks that contact form submissions come from a person and not a bot. Runs only when you use a form.",
+            },
+            {
+              label: "IPinfo (IPinfo, functional):",
+              description:
+                "Looks up your approximate country from your IP address to pre-fill the phone code on our contact forms. Sets no cookie. Runs only with your consent.",
+            },
+            {
+              label: "_ga, _ga_* (Google Analytics, analytics):",
+              description:
+                "Distinguish visitors and sessions so we can measure website traffic and page performance. Expire after up to 2 years.",
+            },
+            {
+              label: "_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):",
+              description:
+                "Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognise the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.",
+            },
+            {
+              label: "Marketing technologies:",
+              description:
+                "We do not currently use any marketing or advertising cookies. If we add advertising measurement in future (for example Google Ads, Microsoft Advertising, LinkedIn or Meta), we will list it here and it will run only if you allow \"Marketing\" in Cookie Preferences.",
+            },
+          ],
         },
       ],
     },
@@ -488,12 +527,29 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
             },
             {
               label: "Right to Withdraw Consent:",
-              description: "Withdraw consent at any time where processing is based on consent.",
+              description:
+                "Withdraw consent at any time where processing is based on consent. For cookies, use \"Cookie Preferences\" in the website footer.",
+            },
+            {
+              label: "Right to Grievance Redressal:",
+              description: "Raise a complaint with us about how your personal data is handled.",
+            },
+            {
+              label: "Right to Nominate:",
+              description:
+                "Nominate another person to exercise your rights if you die or become unable to do so.",
             },
           ],
         },
         {
           paragraphs: ["To exercise your rights, contact us at privacy@skyphr.com."],
+          itemsList: [],
+        },
+        {
+          paragraphs: [
+            "If you are in India, you have these rights under the Digital Personal Data Protection Act, 2023 (DPDP Act) and the DPDP Rules, 2025. To access, correct, update or erase your personal data, withdraw consent, nominate someone, or raise a grievance, email our grievance contact at privacy@skyphr.com with the subject \"DPDP Request\". We may need to verify your identity before acting on a request, and we will respond within the time required by law, and in any case within 90 days.",
+            "If you are not satisfied with how we resolve your grievance, you may file a complaint with the Data Protection Board of India. You must first raise the grievance with us before approaching the Board.",
+          ],
           itemsList: [],
         },
       ],

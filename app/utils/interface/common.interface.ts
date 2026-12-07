@@ -1,5 +1,7 @@
 import {
   BlogPostData,
+  CookieConsentCategoryId,
+  CookieConsentDataInterface,
   NavbarLinksInterface,
   NavFeaturedCard,
   SkyAiChallengeCard,
@@ -176,6 +178,44 @@ export interface OurStepsDataInterface {
 
 export interface CommonButtonInterface extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: React.ReactNode;
+}
+
+export type CookieConsentChoices = Record<CookieConsentCategoryId, boolean>;
+
+// What is stored in the `skyphr_consent` cookie
+export interface CookieConsentState {
+  version: number;
+  updatedAt: string;
+  choices: CookieConsentChoices;
+}
+
+export interface CookieConsentBannerInterface {
+  data: CookieConsentDataInterface;
+  initialChoices: CookieConsentChoices;
+  isCustomisingByDefault?: boolean;
+  canClose?: boolean;
+  onAcceptAll: () => void;
+  onRejectAll: () => void;
+  onSave: (choices: CookieConsentChoices) => void;
+  onClose: () => void;
+  className?: string;
+}
+
+export interface CookieConsentToggleInterface {
+  id: string;
+  title: string;
+  description: string;
+  providers: string;
+  providersLabel: string;
+  isChecked: boolean;
+  isLocked?: boolean;
+  lockedLabel?: string;
+  onChange?: (isChecked: boolean) => void;
+  className?: string;
+}
+
+export interface CookiePreferencesButtonInterface {
+  className?: string;
 }
 
 export type IpInfoLiteResponse = {
