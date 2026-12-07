@@ -1,6 +1,7 @@
 "use client";
 
 import SkyphrWhiteLogo from "@/app/assets/logo/skyphr-logo-transparent-white.webp";
+import CookiePreferencesButton from "@/app/components/cookiePreferencesButton";
 import { EXTRA_PAGE_LINKS_DATA, NAVBAR_LINKS_DATA } from "@/app/content/pageContent/navbar.data";
 import { SOCIAL_LINKS } from "@/app/content/pageContent/socilaLinks.data";
 import Image from "next/image";
@@ -248,13 +249,15 @@ function FooterScreen() {
           <p className="text-(--footer-links-color) text-sm">
             © {new Date().getFullYear()} Skyphr. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/privacy-policy"
               title="Privacy Policy"
               className="text-(--footer-links-color) text-sm hover:text-(--root-white-color) transition-colors">
               Privacy Policy
             </Link>
+            <span className="w-px h-5 bg-(--footer-links-color)"></span>
+            <CookiePreferencesButton className="text-(--footer-links-color) text-sm hover:text-(--root-white-color) transition-colors" />
             <span className="w-px h-5 bg-(--footer-links-color)"></span>
             <Link
               href="/sitemap"
