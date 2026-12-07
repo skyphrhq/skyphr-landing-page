@@ -2,10 +2,14 @@
 
 import ContactFormSuccessModal from "@/app/components/common/contactFormSuccessModal";
 import InputField from "@/app/components/common/inputField";
+import { CONTACT_FORM_PRIVACY_NOTICE_DATA } from "@/app/content/pageContent/cookieConsent.data";
+import { COOKIE_CONSENT_CHANGE_EVENT } from "@/app/utils/constants/cookieConsent.constant";
 import { PHONE_NUMBER_FORMATE } from "@/app/utils/constants/numberFormate.constants";
 import { GetTurnstileToken, RemoveTurnstileWidget, SubmitClientInquiry } from "@/app/utils/helpers/clientInquiry";
+import { HasCookieConsent } from "@/app/utils/helpers/cookieConsent";
 import { formateAndVerifyPhoneNumber, verifyPhoneNumberLength } from "@/app/utils/helpers/helper";
 import { FormErrors, FormValues, IpInfoLiteResponse } from "@/app/utils/interface/common.interface";
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 
 const initialFormValues: FormValues = {
@@ -100,29 +104,41 @@ function CommonContactUsForm() {
 
   useEffect(() => {
     let isMounted = true;
+    let hasDetectedCountry = false;
 
-    getVisitorCountryCode().then((countryCode) => {
-      if (!isMounted || !countryCode || hasUserSelectedCountry.current) return;
+    // The IP lookup sends the visitor's IP to IPinfo, so it only runs with "Functional" consent (DPDP Act 2023).
+    // Without it the form keeps the default country; the visitor can still pick one.
+    const detectVisitorCountry = () => {
+      if (hasDetectedCountry || !HasCookieConsent("functional")) return;
+      hasDetectedCountry = true;
 
-      setFormValues((currentValues) => {
-        if (currentValues.country === countryCode) return currentValues;
+      getVisitorCountryCode().then((countryCode) => {
+        if (!isMounted || !countryCode || hasUserSelectedCountry.current) return;
 
-        const nextValues = {
-          ...currentValues,
-          country: countryCode,
-          phoneNumber: formateAndVerifyPhoneNumber(currentValues.phoneNumber, countryCode),
-        };
+        setFormValues((currentValues) => {
+          if (currentValues.country === countryCode) return currentValues;
 
-        if (hasSubmittedRef.current) {
-          setFormErrors(validateForm(nextValues));
-        }
+          const nextValues = {
+            ...currentValues,
+            country: countryCode,
+            phoneNumber: formateAndVerifyPhoneNumber(currentValues.phoneNumber, countryCode),
+          };
 
-        return nextValues;
+          if (hasSubmittedRef.current) {
+            setFormErrors(validateForm(nextValues));
+          }
+
+          return nextValues;
+        });
       });
-    });
+    };
+
+    detectVisitorCountry();
+    window.addEventListener(COOKIE_CONSENT_CHANGE_EVENT, detectVisitorCountry);
 
     return () => {
       isMounted = false;
+      window.removeEventListener(COOKIE_CONSENT_CHANGE_EVENT, detectVisitorCountry);
     };
   }, []);
 
@@ -342,6 +358,17 @@ function CommonContactUsForm() {
           <span className="absolute top-0 left-0 w-full h-full bg-(--root-black-color)"></span>
           <span className="absolute top-0 left-0 w-[110%] h-[110%] bg-(--root-white-color) scale-y-0 group-hover:scale-y-100 transition-all origin-bottom"></span>
         </button>
+
+        <p className="text-xs leading-5 font-inter text-(--text-secondary-color) text-center">
+          {CONTACT_FORM_PRIVACY_NOTICE_DATA.text}{" "}
+          <Link
+            href={CONTACT_FORM_PRIVACY_NOTICE_DATA.href}
+            title={CONTACT_FORM_PRIVACY_NOTICE_DATA.linkLabel}
+            className="font-medium text-(--text-main-color) underline underline-offset-2">
+            {CONTACT_FORM_PRIVACY_NOTICE_DATA.linkLabel}
+          </Link>{" "}
+          {CONTACT_FORM_PRIVACY_NOTICE_DATA.suffix}
+        </p>
       </form>
 
       <ContactFormSuccessModal isOpen={isSuccessModalOpen} onClose={handleCloseSuccessModal} />

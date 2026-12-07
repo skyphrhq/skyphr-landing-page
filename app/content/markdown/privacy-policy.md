@@ -7,7 +7,7 @@ description: "Read Skyphr's Privacy Policy to understand how we collect, use, st
 
 We keep your data handling clear, careful, and limited to what helps us operate Skyphr and respond to your requests.
 
-**Last Updated:** 30 May 2026
+**Last Updated:** 7 December 2026
 
 Welcome to Skyphr ("Company," "we," "our," or "us"). We are committed to protecting your privacy and ensuring transparency about how we collect, use, store, and protect your personal information.
 
@@ -117,11 +117,23 @@ Skyphr uses cookies and similar technologies to:
 
 Cookies may include:
 
-- **Essential Cookies:** Required for website functionality and security.
+- **Strictly Necessary Cookies:** Required for website functionality and security, protecting our forms from spam and remembering your cookie choice. These are always on.
+- **Functional Technologies:** Used to detect your country from your IP address so contact forms can pre-fill your phone code.
 - **Analytics Cookies:** Used to understand visitor behavior and improve website performance.
 - **Marketing Cookies:** Used to measure advertising effectiveness and improve campaign relevance.
 
-You may control cookies through your browser settings.
+When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting "Accept all" or choosing categories under "Customise". Selecting "Reject all" keeps them switched off, and the website works fully either way.
+
+You can change or withdraw your consent at any time by selecting "Cookie Preferences" in the website footer. Withdrawing is as easy as giving consent. When you withdraw, we stop loading these technologies, delete the cookies they set on skyphr.com, and they no longer receive your data from our website. Withdrawal does not affect processing that took place before it.
+
+The cookies and technologies we use are:
+
+- **skyphr_consent (Skyphr, strictly necessary):** Stores your cookie choices so we don't ask again on every page. Expires after 6 months.
+- **Cloudflare Turnstile (Cloudflare, strictly necessary):** Checks that contact form submissions come from a person and not a bot. Runs only when you use a form.
+- **IPinfo (IPinfo, functional):** Looks up your approximate country from your IP address to pre-fill the phone code on our contact forms. Sets no cookie. Runs only with your consent.
+- **_ga, _ga_* (Google Analytics, analytics):** Distinguish visitors and sessions so we can measure website traffic and page performance. Expire after up to 2 years.
+- **_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):** Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognise the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.
+- **Marketing technologies:** We do not currently use any marketing or advertising cookies. If we add advertising measurement in future (for example Google Ads, Microsoft Advertising, LinkedIn or Meta), we will list it here and it will run only if you allow "Marketing" in Cookie Preferences.
 
 ## 6. How We Share Information
 
@@ -179,9 +191,15 @@ Depending on your location, you may have rights including:
 - **Right to Restrict Processing:** Request limited processing of your data.
 - **Right to Data Portability:** Request transfer of your information in a structured format.
 - **Right to Object:** Object to certain processing activities.
-- **Right to Withdraw Consent:** Withdraw consent at any time where processing is based on consent.
+- **Right to Withdraw Consent:** Withdraw consent at any time where processing is based on consent. For cookies, use "Cookie Preferences" in the website footer.
+- **Right to Grievance Redressal:** Raise a complaint with us about how your personal data is handled.
+- **Right to Nominate:** Nominate another person to exercise your rights if you die or become unable to do so.
 
 To exercise your rights, contact us at privacy@skyphr.com.
+
+If you are in India, you have these rights under the Digital Personal Data Protection Act, 2023 (DPDP Act) and the DPDP Rules, 2025. To access, correct, update or erase your personal data, withdraw consent, nominate someone, or raise a grievance, email our grievance contact at privacy@skyphr.com with the subject "DPDP Request". We may need to verify your identity before acting on a request, and we will respond within the time required by law, and in any case within 90 days.
+
+If you are not satisfied with how we resolve your grievance, you may file a complaint with the Data Protection Board of India. You must first raise the grievance with us before approaching the Board.
 
 ## 11. Client Data and Confidentiality
 
