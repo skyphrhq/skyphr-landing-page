@@ -3,13 +3,17 @@ import CTAButton from "@/app/components/common/ctaButton";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_BORDER_RADIUS, COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import {
+  COMMON_BORDER_RADIUS,
+  COMMON_SECTION_PADDING,
+  COMPACT_SECTION_HEADING_CLASS,
+} from "@/app/utils/constants/common.constant";
 import { ReadyToScaleSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import { useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
-function ReadyToScaleSection({ data, classNames }: ReadyToScaleSectionInterface) {
+function ReadyToScaleSection({ data, classNames, headingSize = "DEFAULT" }: ReadyToScaleSectionInterface) {
   const animationContainer = useRef(null);
   useGSAP(
     () => {
@@ -39,7 +43,10 @@ function ReadyToScaleSection({ data, classNames }: ReadyToScaleSectionInterface)
                 {data?.header?.title?.map((text, index) => (
                   <h2
                     key={index}
-                    className="reveal-text-animation font-instrument-sans text-3xl md:text-4xl text-center lg:text-5xl font-bold tracking-tight text-(--text-main-color) flex flex-row items-center justify-center gap-2 lg:gap-4">
+                    className={twMerge(
+                      "reveal-text-animation font-instrument-sans text-3xl md:text-4xl text-center lg:text-5xl font-bold tracking-tight text-(--text-main-color) flex flex-row items-center justify-center gap-2 lg:gap-4",
+                      headingSize === "COMPACT" && COMPACT_SECTION_HEADING_CLASS,
+                    )}>
                     {text?.map((word, wordIndex) => (
                       <span
                         key={wordIndex}

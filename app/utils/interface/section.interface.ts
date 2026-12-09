@@ -81,6 +81,8 @@ export interface AboutUsHeroSectionInterface {
 export interface ReadyToScaleSectionInterface {
   data: ReadyToScaleSectionDataInterface;
   classNames?: string;
+  // COMPACT keeps the heading below the page's <h1> (blog posts); DEFAULT is the large display size
+  headingSize?: "DEFAULT" | "COMPACT";
 }
 
 export interface FeaturedWorksSectionInterface {
@@ -113,6 +115,8 @@ export interface OurApproachSectionInterface {
 export interface ContactUsSectionDataInterface {
   data: ContactUsSectionInterface;
   classNames?: string;
+  // COMPACT keeps the heading below the page's <h1> (blog posts); DEFAULT is the large display size
+  headingSize?: "DEFAULT" | "COMPACT";
 }
 
 export interface OurTeamSectionInterface {

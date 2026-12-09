@@ -627,3 +627,17 @@ export interface HeroVideoInterface {
   data: VideoOptionsInterface;
   className?: string;
 }
+
+export interface BlogCodeEmbedFrameInterface {
+  // The full document built by BuildBlogEmbedDocument (app/utils/helpers/blogEmbed.ts)
+  srcDoc: string;
+  // Accessible name of the iframe
+  title: string;
+  className?: string;
+}
+
+export interface BlogComparisonTableInterface {
+  // The raw TEXTAREA value from the blog CMS, parsed by ParseBlogTable
+  table: string;
+  className?: string;
+}

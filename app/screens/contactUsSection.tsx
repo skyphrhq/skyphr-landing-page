@@ -6,14 +6,18 @@ import SkyphrWhiteIcon from "@/app/assets/logo/skyphr-icon-white-logo.webp";
 
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_BORDER_RADIUS, COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import {
+  COMMON_BORDER_RADIUS,
+  COMMON_SECTION_PADDING,
+  COMPACT_SECTION_HEADING_CLASS,
+} from "@/app/utils/constants/common.constant";
 import { ContactUsSectionDataInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
 import { useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
-function ContactUsSection({ data, classNames }: ContactUsSectionDataInterface) {
+function ContactUsSection({ data, classNames, headingSize = "DEFAULT" }: ContactUsSectionDataInterface) {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useGSAP(
@@ -33,7 +37,10 @@ function ContactUsSection({ data, classNames }: ContactUsSectionDataInterface) {
   return (
     <div className={twMerge("w-full h-full bg-(--about-us-card-bg) font-inter", COMMON_SECTION_PADDING, classNames)}>
       <div className="skyphr-container" ref={containerRef}>
-        <CommonSectionHeader header={data?.header} />
+        <CommonSectionHeader
+          header={data?.header}
+          headerParentClass={headingSize === "COMPACT" ? COMPACT_SECTION_HEADING_CLASS : undefined}
+        />
         <div className="w-full xl:max-w-[80%] mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 relative items-stretch">
             <div className="flex flex-col md:flex-row lg:flex-col items-stretch lg:items-start justify-stretch gap-8">

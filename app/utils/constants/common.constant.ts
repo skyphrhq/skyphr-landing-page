@@ -66,3 +66,13 @@ export const NAV_PANEL_CLOSE_DELAY_MS = 150;
 // Hover intent: with a panel open, another trigger has to be hovered this long before its panel replaces it,
 // so moving diagonally from a link into the open panel doesn't switch panels on the way
 export const NAV_PANEL_SWITCH_DELAY_MS = 120;
+
+// Blog Code Block embeds: iframe height until the embed reports its own, and the most it may grow to
+export const BLOG_EMBED_INITIAL_HEIGHT = 480;
+export const BLOG_EMBED_MAX_HEIGHT = 4000;
+// Accessible name of a Code Block iframe when the block has no heading or language label
+export const BLOG_EMBED_DEFAULT_TITLE = "Interactive example";
+
+// Section heading size for pages whose own <h1> must stay the largest heading (e.g. blog posts): every breakpoint is
+// set so it overrides the larger default sizes through twMerge
+export const COMPACT_SECTION_HEADING_CLASS = "text-2xl md:text-3xl lg:text-4xl xl:text-4xl 2xl:text-4xl";

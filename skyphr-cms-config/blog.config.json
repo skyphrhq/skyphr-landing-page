@@ -22,7 +22,12 @@
         {
             "name": "Text Section",
             "module": "./app/components/blog/textSection",
-            "markdown": "## {{heading}}\n\n{{content}}"
+            "markdown": "## {{heading}}\n\n{{content}}\n\n{{table}}\n\n{{textAfterTable}}"
+        },
+        {
+            "name": "Code Block",
+            "module": "./app/components/blog/codeBlock",
+            "markdown": "## {{heading}}\n\n{{intro}}\n\n```html\n{{code}}\n```\n\n{{outro}}"
         },
         {
             "name": "Comparison Table",

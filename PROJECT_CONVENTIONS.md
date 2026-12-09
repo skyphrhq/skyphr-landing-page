@@ -89,6 +89,8 @@ LandingPage/
 │       ├── helpers/clientInquiry.ts # Turnstile + client inquiry API submit, shared by every form
 │       ├── helpers/cookieConsent.ts # Read/save the `skyphr_consent` cookie, clear tracking cookies, push Consent Mode to GTM
 │       ├── helpers/blogContent.ts # Parsers for blog CMS TEXTAREA tables / FAQs (blocks + blog JSON-LD)
+│       ├── helpers/sanitizeHtml.ts # `SanitizeRichText`: allowlist sanitizer for CMS RICH_TEXT HTML (no deps, runs in Next + the CMS)
+│       ├── helpers/blogEmbed.ts # `BuildBlogEmbedDocument`: the sandboxed iframe document (CSP + height reporter) for blog Code Blocks
 │       ├── interface/          # All TS interfaces/types (4 files, see below)
 │       └── seo/                # metadata.ts (Next Metadata builders), schema.ts (JSON-LD builders)
 ├── types/type.ts               # SectionSchema + CMSImageData types for blog blocks
@@ -109,6 +111,7 @@ LandingPage/
 | A full-width section used on one page | `app/screens/<camelName>Section.tsx` | `app/screens/skyAiHeroSection.tsx` |
 | A section used on 2+ pages | `app/screens/common/` | `app/screens/common/frequentlyAskedQuestions.tsx` |
 | A card, pill, badge, modal, small piece | `app/components/<camelName>.tsx` (its **own file**, never inline in the section) | `app/components/skyAiChallengeCard.tsx` |
+| A shared CTA section (`ReadyToScaleSection`, `ContactUsSection`) on a page whose `<h1>` must stay the largest heading (blog posts) | pass `headingSize="COMPACT"`, which applies `COMPACT_SECTION_HEADING_CLASS` from `common.constant.ts`; other pages keep the default display size | `app/(page)/blog/[slug]/page.tsx` |
 | A centered section heading (title rows + subline) | reuse `CommonSectionHeader`; pass `isSingleHeading` when the title has several lines so they stay one `<h2>` | `skyVoiceTrustSection.tsx` |
 | A generic reusable UI primitive | `app/components/common/` | `app/components/common/ctaButton.tsx` |
 | Page copy / data | `app/content/pageContent/pageData/<camelName>.data.ts` | `skyAi.data.ts` |
@@ -125,8 +128,9 @@ LandingPage/
 | Color / design token | `:root` in `app/styles/globals.css` | `--skyai-lavender-bg` |
 | Keyframes / animation classes | `app/styles/animation.css` | `skyai-sparkle-spin` |
 | Page-specific complex CSS (too big for utilities) | its own file in `app/styles/`, `@import`ed from `globals.css`, classes prefixed | `app/styles/skyVoice.css` (`.skyai-voice-*`) |
-| Table or FAQ in a blog post (the CMS has no table / repeatable-list editor) | a `TEXTAREA` field parsed by `ParseBlogTable` / `ParseBlogFaqs` in `app/utils/helpers/blogContent.ts` | `blog/comparisonTable.tsx`, `blog/faqSection.tsx` |
-| HTML from a CMS `RICH_TEXT` field | render it in an element with `.skyphr-blog-rich-text` (`app/styles/blogRichText.css`), which restores spacing/lists/headings that Tailwind's preflight removes | `blog/textSection.tsx` |
+| Table or FAQ in a blog post (the CMS has no table / repeatable-list editor) | a `TEXTAREA` field parsed by `ParseBlogTable` / `ParseBlogFaqs` in `app/utils/helpers/blogContent.ts`; tables render through the shared `BlogComparisonTable` (`app/components/blogComparisonTable.tsx`) | `blog/comparisonTable.tsx`, `blog/textSection.tsx` (optional `table`), `blog/faqSection.tsx` |
+| HTML from a CMS `RICH_TEXT` field | **always** pass it through `SanitizeRichText` (`app/utils/helpers/sanitizeHtml.ts`) before `dangerouslySetInnerHTML`, never the raw JSON value; render it in an element with `.skyphr-blog-rich-text` (`app/styles/blogRichText.css`), which restores spacing/lists/headings that Tailwind's preflight removes. `HasRichTextContent` tells an emptied field (`<p></p>`) apart | `blog/textSection.tsx`, `blog/codeBlock.tsx` |
+| Live HTML in a blog post (calculator, widget, embed with its own `<style>` / `<script>`) | the `Code Block` block: the code is a `TEXTAREA` run inside `BlogCodeEmbedFrame` (`app/components/blogCodeEmbedFrame.tsx`), an iframe with `sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"` (never add `allow-same-origin`, `allow-top-navigation` or `allow-forms`) and the CSP from `BuildBlogEmbedDocument` (inline code only, no network). It sizes itself from the embed's `postMessage` height, trusted only from its own iframe. Never put CMS code in the page with `dangerouslySetInnerHTML` | `blog/codeBlock.tsx` |
 | Decorative looping video outside page data (e.g. Sky's orb) | `public/videos/<kebab-name>.mp4` + `VideoOptionsInterface` constant in `common.constant.ts`, rendered by `HeroVideo` | `SKY_VOICE_ORB_VIDEO` → `/videos/sky-orb-video.mp4` |
 | Indexable page that isn't in the header nav | `EXTRA_PAGE_LINKS_DATA` in `navbar.data.tsx` (feeds `app/sitemap.ts`, the `/sitemap` page and the footer "Company" column) | `/sky-ai` |
 | Dropdown link description / mega panel promo card | `description` / `featured` on the item in `navbar.data.tsx` (`NavFeaturedCard`); external `href`s are skipped by `app/sitemap.ts` | `our-products`, `hire.featured` |
@@ -495,7 +499,7 @@ Pages are thin: they only read a data object, render sections conditionally (`DA
 ### Add a blog post
 1. Create and publish it in the blog CMS (`pnpm dev` → http://localhost:5175). It saves `data/blogs/<slug>.json` (`seo`, `listing`, `sections`); that file is the **only** source for the post. Don't write posts as TS data files.
 2. `/blog` (listing, newest first), the home page "Insights" section (3 newest), `/blog/<slug>` (`generateStaticParams`, `dynamicParams = false`), the sitemap, metadata (`createBlogPostMetadata`) and JSON-LD (`generateBlogPostSchemas`: the CMS `seo.schema.data` as-is plus a `BreadcrumbList` / `FAQPage` when it lacks one, else generated) all read it through `app/content/pageContent/pageData/blog/index.ts` at build time. The post date shown on cards and used for sorting is `listing.date`, else the CMS schema's `datePublished`, else the Blog Hero `publishedAt` (DD-MM-YYYY or DD-MM-YY); the CMS has no field for `listing.date`, so fill the Blog Hero date. Commit the JSON and its images in `public/blog/images/`.
-3. Blocks: `Blog Hero` (title, byline, hero image), `Text Section` (optional H2 + rich text: paragraphs, bullet/numbered lists, bold, links, blockquote for callouts/formulas), `Comparison Table` (optional H2 + table pasted into a TEXTAREA: one row per line, cells split by tabs or `|`, first row = header, first column = row labels), `FAQ Section` (optional H2 + the site FAQ accordion with `variant="LINE"`: no background, bottom border only, first question open; question on one line, answer below, blank line between questions; also emitted as `FAQPage` JSON-LD unless the CMS schema already has one) and `Blogs Sidebar`.
+3. Blocks: `Blog Hero` (title, byline, hero image), `Text Section` (optional H2 + rich text: paragraphs, bullet/numbered lists, bold, links, blockquote for callouts/formulas + an optional comparison table after the text, same format as the `Comparison Table` block, + optional rich text after the table), `Comparison Table` (optional H2 + table pasted into a TEXTAREA: one row per line, cells split by tabs or `|`, first row = header, first column = row labels), `Code Block` (optional H2 + rich-text paragraph, live HTML/CSS/JS run in a sandboxed iframe that can't touch the page, rich-text paragraph; links in the embed open in a new tab, and it can't load outside scripts or send data), `FAQ Section` (optional H2 + the site FAQ accordion with `variant="LINE"`: no background, bottom border only, first question open; question on one line, answer below, blank line between questions; also emitted as `FAQPage` JSON-LD unless the CMS schema already has one) and `Blogs Sidebar`.
 4. Sections render through `BLOG_SECTION_COMPONENTS` in `app/screens/blogs/blogArticleScreen.tsx`, keyed by the section `name` in `blog.config.json`. A new blog block needs both: a `blog.config.json` entry and a registry entry. `Blog Hero` is the only hero block; without one the page renders `BlogHero` from `listing` so every post has its `<h1>`.
 5. The markdown mirror is generated by the CMS on save, from the `markdown` block in `blog.config.json`: `app/content/markdown/blog/<slug>.md` (served at `/agent/blog/<slug>`) and the list between the `<!-- cms:posts:start -->` / `<!-- cms:posts:end -->` markers in `app/content/markdown/blog.md`. Don't edit either by hand; commit them with the post. A blog block appears in the markdown only if its `blog.config.json` entry has a `markdown` template (`{{field}}` placeholders; blocks without one, like `Blogs Sidebar`, are skipped). To rebuild everything: `node blog-cms/services/scripts/regenerateMarkdown.js blog`.
 
@@ -546,6 +550,7 @@ Pages are thin: they only read a data object, render sections conditionally (`DA
 - Don't import GSAP directly from `"gsap"` in components.
 - Don't add image files with spaces or generic names (`Frame 73.png`, `dummy.webp`).
 - Don't create folder-per-component (`Button/index.tsx`).
+- Don't render HTML from the CMS / `data/blogs/*.json` with `dangerouslySetInnerHTML` unless it went through `SanitizeRichText` first; CMS code that should run goes in the sandboxed `BlogCodeEmbedFrame`, never in `__html`.
 
 ---
 

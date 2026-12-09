@@ -1,0 +1,269 @@
+{
+  "seo": {
+    "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+    "description": "Stop losing after-hours leads to voicemail. See how Sky answers inbound calls 24/7, qualifies prospects, and books calendar & CRM meetings automatically.",
+    "image": {
+      "url": "./public/blog/images/how-24-7-ai-voice-agents-capture-after-hours-leads-og-1200-630.png",
+      "width": 1200,
+      "height": 630,
+      "alt": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do"
+    },
+    "keywords": [
+      "24/7 AI voice agent",
+      "AI voice agent for after hours calls",
+      "AI phone agent appointment booking",
+      "missed call recovery AI voice agent",
+      "AI receptionist, after-hours call answering",
+      "AI lead qualification"
+    ],
+    "canonicalUrl": "/blog/how-24-7-ai-voice-agents-capture-after-hours-leads",
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+      "description": "Stop losing after-hours leads to voicemail. See how Sky answers inbound calls 24/7, qualifies prospects, and books calendar & CRM meetings automatically.",
+      "image": {
+        "url": "./public/blog/images/how-24-7-ai-voice-agents-capture-after-hours-leads-og-1200-630.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do"
+      },
+      "type": "article"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+      "description": "Stop losing after-hours leads to voicemail. See how Sky answers inbound calls 24/7, qualifies prospects, and books calendar & CRM meetings automatically.",
+      "image": {
+        "url": "./public/blog/images/how-24-7-ai-voice-agents-capture-after-hours-leads-og-1200-630.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do"
+      }
+    },
+    "schema": {
+      "type": "BlogPosting (author: Varun Patel) + BreadcrumbList + FAQPage",
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": "https://skyphr.com/blog/how-24-7-ai-voice-agents-capture-after-hours-leads#article",
+            "headline": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+            "description": "Stop losing after-hours leads to voicemail. See how Sky answers inbound calls 24/7, qualifies prospects, and books calendar & CRM meetings automatically.",
+            "image": "https://skyphr.com/blog/images/how-24-7-ai-voice-agents-capture-after-hours-leads-og-1200-630.png",
+            "datePublished": "2026-12-09",
+            "dateModified": "2026-12-09",
+            "author": {
+              "@type": "Person",
+              "name": "Varun Patel",
+              "jobTitle": "Founder"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Skyphr",
+              "url": "https://skyphr.com"
+            },
+            "mainEntityOfPage": "https://skyphr.com/blog/how-24-7-ai-voice-agents-capture-after-hours-leads",
+            "keywords": "24/7 AI voice agent, AI voice agent for after hours calls, AI phone agent appointment booking, missed call recovery AI voice agent"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://skyphr.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://skyphr.com/blog"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+                "item": "https://skyphr.com/blog/how-24-7-ai-voice-agents-capture-after-hours-leads"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does a 24/7 AI voice agent cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Cost depends on your call volume, languages and integrations. We usually quote a one-time setup fee and a monthly plan. You get a clear quote after a short discovery call."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does it take to set up?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Most of the work is mapping your qualification questions and connecting your tools. A focused pilot with one number, one script and one calendar is the fastest way to go live. We confirm the timeline after discovery."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will an AI voice agent replace my front-desk team?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. It covers the calls your team can't take: after hours, during peak times and when several calls arrive at once. Complex or sensitive calls are transferred to your staff with full context."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can it work with my existing phone number and CRM?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Calls can be forwarded to the agent from your current number, for example after hours or when lines are busy. It can write bookings and notes into your calendar and CRM through their APIs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it understand Hindi and Gujarati callers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Sky replies in the caller's language, including English, Hindi and Gujarati, and can switch mid-call. Test it with the kind of callers you actually get before you decide."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my call data secure?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Call recordings, transcripts and lead details belong to your business. We set access controls and guardrails on what the agent can say and do. You can review every conversation."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "listing": {
+    "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+    "description": "Every call that hits voicemail is a lead your competitor can win. See how a 24/7 AI voice agent answers, qualifies and books meetings automatically.",
+    "image": {
+      "url": "./public/blog/images/how-24-7-ai-voice-agents-capture-after-hours-leads-listing-1200-630.webp",
+      "width": 1200,
+      "height": 630,
+      "alt": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do"
+    },
+    "authorName": "Varun Patel",
+    "date": "",
+    "isFeatured": false
+  },
+  "sections": [
+    {
+      "type": "Blog Hero",
+      "data": {
+        "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
+        "excerpt": "Voicemail is where leads go to die. A 24/7 AI voice agent answers every inbound call, qualifies the caller and books the meeting into your calendar and CRM while they're still on the line. In this guide, learn the maths of missed calls, why extra headcount doesn't fix it, real estate and architecture playbooks, and what to check before you buy.",
+        "authorName": "Varun Patel",
+        "authorRole": "CEO",
+        "publishedAt": "9-12-2026",
+        "image": {
+          "url": "./public/blog/images/hero/how-24-7-ai-voice-agents-capture-after-hours-leads-hero.webp",
+          "width": 1900,
+          "height": 997,
+          "alt": ""
+        }
+      }
+    },
+    {
+      "type": "Blogs Sidebar",
+      "data": {
+        "tags": "24/7 AI voice agent, AI voice agent for after hours calls, AI phone agent appointment booking, missed call recovery AI voice agent, AI receptionist, after-hours call answering, AI lead qualification"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "content": "<p>It's 8:30 PM. A buyer has just found your listing and calls your office. The phone rings out to voicemail, so they hang up and call the next firm on Google. The same thing happens at 3 PM, when your front desk is on one call and two more are ringing. The lead was ready to talk. Nobody picked up.</p><p></p><p>A 24/7 AI voice agent closes that gap. It answers every inbound call, day or night, qualifies the caller and books the meeting into your calendar and CRM before the call ends. This guide shows the maths of missed calls and why adding front-desk staff doesn't fix it. It also covers how an AI voice agent captures, qualifies and books on one call, industry playbooks and a buyer checklist.</p><p></p><p>At Skyphr, we build <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/ai-voice-agent\">Sky AI Voice Agent</a> through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a>, our AI engineering division. Sky answers our own business line and handles inbound calls for businesses in real estate and architecture. Everything here comes from real deployment, not theory.</p>"
+      }
+    },
+    {
+      "type": "Code Block",
+      "data": {
+        "heading": "The maths of missed after-hours calls",
+        "intro": "<p>Most businesses underestimate missed calls because they never see them. There's no lost deal on the dashboard, just a caller who quietly went elsewhere.</p><p></p><p>Try this simple calculation for your business:</p><p></p><blockquote><p><strong>Missed calls per month × Qualification rate × Close rate × Average deal value = Monthly pipeline at risk</strong></p></blockquote><p></p><p>Here's an illustration. Suppose a firm misses 120 inbound calls a month, after hours or during peak times.</p><ul><li><p>At a 40% qualification rate, that's 48 qualified prospects.</p></li><li><p>At a 25% close rate, that's 12 deals.</p></li><li><p>At an average deal value of $3,500, that's <strong>$42,000 a month in pipeline left on the table</strong>.</p></li></ul><p></p><p>These numbers are an example, not a benchmark. Your missed calls, close rate and deal size will be different, so run your own. Use the same formula in rupees, pounds or any currency you sell in.</p>",
+        "code": "<style>\n  /* Skyphr theme: same names and values as :root in app/styles/globals.css (the embed can't read the site's CSS) */\n  .slc {\n    --cta-button-background: #3846da;\n    --text-main-color: #0f0f0f;\n    --text-secondary-color: #5f5f5f;\n    --border-color: #dddddd;\n    --about-us-card-bg: #f5f5f5;\n    --root-white-color: #ffffff;\n    --bg-blue-shade: #6974e2;\n    --box-block-bg:#dddddd;\n    box-sizing: border-box;\n    width: 100%;\n    padding: 28px;\n    border: 1px solid var(--box-block-bg);\n    border-radius: 16px;\n    background: var(--root-white-color);\n    color: var(--text-main-color);\n    font-family: Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  }\n  .slc *, .slc *::before, .slc *::after { box-sizing: border-box; }\n  .slc-eyebrow {\n    display: inline-block;\n    margin: 0 0 12px;\n    padding: 4px 12px;\n    border-radius: 999px;\n    background: var(--about-us-card-bg);\n    color: var(--cta-button-background);\n    font-size: 12px;\n    font-weight: 600;\n    letter-spacing: 0.04em;\n    text-transform: uppercase;\n  }\n  .slc-title {\n    margin: 0 0 6px;\n    font-family: \"Instrument Sans\", Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n    font-size: 24px;\n    font-weight: 700;\n    line-height: 1.25;\n    letter-spacing: -0.01em;\n  }\n  .slc-sub { margin: 0 0 24px; color: var(--text-secondary-color); font-size: 15px; }\n  .slc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }\n  .slc-field { display: flex; flex-direction: column; gap: 6px; }\n  .slc-field label { color: var(--text-main-color); font-size: 14px; font-weight: 500; }\n  .slc-input {\n    display: flex;\n    align-items: center;\n    border: 1px solid var(--border-color);\n    border-radius: 10px;\n    background: var(--about-us-card-bg);\n    transition: border-color 0.2s, box-shadow 0.2s;\n  }\n  .slc-input:focus-within {\n    border-color: var(--cta-button-background);\n    box-shadow: 0 0 0 3px rgba(56, 70, 218, 0.15);\n    background: var(--root-white-color);\n  }\n  .slc-input input {\n    width: 100%;\n    min-width: 0;\n    padding: 12px 14px;\n    border: 0;\n    outline: 0;\n    background: transparent;\n    color: var(--text-main-color);\n    font: inherit;\n    font-size: 16px; /* 16px stops iOS from zooming into the field */\n    -moz-appearance: textfield;\n  }\n  .slc-input input::-webkit-outer-spin-button,\n  .slc-input input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }\n  .slc-unit { padding-right: 14px; color: var(--text-secondary-color); font-size: 14px; }\n  .slc-currency {\n    flex: none;\n    align-self: stretch;\n    padding: 0 8px 0 14px;\n    border: 0;\n    border-right: 1px solid var(--border-color);\n    outline: 0;\n    background: transparent;\n    color: var(--text-main-color);\n    font: inherit;\n    font-size: 15px;\n    font-weight: 600;\n    cursor: pointer;\n  }\n  .slc-result {\n    margin-top: 24px;\n    padding: 20px 24px;\n    border-radius: 12px;\n    background: linear-gradient(135deg, var(--cta-button-background), var(--bg-blue-shade));\n    color: var(--root-white-color);\n  }\n  .slc-result-label { margin: 0; font-size: 14px; opacity: 0.85; }\n  .slc-result-value {\n    margin: 4px 0 4px;\n    font-family: \"Instrument Sans\", Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n    font-size: 36px;\n    font-weight: 700;\n    line-height: 1.1;\n    letter-spacing: -0.02em;\n    overflow-wrap: anywhere;\n  }\n  .slc-result-deals { margin: 0; font-size: 15px; opacity: 0.9; }\n  .slc-cta {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    gap: 8px;\n    margin-top: 20px;\n    padding: 14px 24px;\n    border-radius: 999px;\n    background: var(--text-main-color);\n    color: var(--root-white-color);\n    font-size: 15px;\n    font-weight: 600;\n    text-decoration: none;\n    transition: background 0.2s;\n  }\n  .slc-cta:hover, .slc-cta:focus-visible { background: var(--cta-button-background); }\n  .slc-cta:focus-visible { outline: 3px solid rgba(56, 70, 218, 0.35); outline-offset: 2px; }\n\n  /* Mobile: the iframe is as wide as the article column, so these match the phone layout */\n  @media (max-width: 520px) {\n    .slc { padding: 20px; border-radius: 12px; }\n    .slc-title { font-size: 20px; }\n    .slc-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }\n    .slc-result { padding: 18px 20px; }\n    .slc-result-value { font-size: 30px; }\n    .slc-cta { display: flex; width: 100%; }\n  }\n  @media (prefers-reduced-motion: reduce) {\n    .slc-input, .slc-cta { transition: none; }\n  }\n</style>\n\n<div class=\"slc\" id=\"sky-leak-calc\">\n  <p class=\"slc-eyebrow\">Missed call calculator</p>\n  <h3 class=\"slc-title\">What are missed calls costing you?</h3>\n  <p class=\"slc-sub\">Enter your own numbers. Nothing is stored.</p>\n\n  <div class=\"slc-grid\">\n    <div class=\"slc-field\">\n      <label for=\"slc-calls\">Missed calls per month</label>\n      <div class=\"slc-input\"><input id=\"slc-calls\" type=\"number\" inputmode=\"numeric\" min=\"0\" value=\"120\"></div>\n    </div>\n    <div class=\"slc-field\">\n      <label for=\"slc-qual\">Qualification rate</label>\n      <div class=\"slc-input\"><input id=\"slc-qual\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"100\" value=\"40\"><span class=\"slc-unit\">%</span></div>\n    </div>\n    <div class=\"slc-field\">\n      <label for=\"slc-close\">Close rate</label>\n      <div class=\"slc-input\"><input id=\"slc-close\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"100\" value=\"25\"><span class=\"slc-unit\">%</span></div>\n    </div>\n    <div class=\"slc-field\">\n      <label for=\"slc-deal\">Average deal value</label>\n      <div class=\"slc-input\">\n        <select id=\"slc-cur\" class=\"slc-currency\" aria-label=\"Currency\">\n          <option value=\"USD\" selected>$ USD</option>\n          <option value=\"EUR\">€ EUR</option>\n          <option value=\"GBP\">£ GBP</option>\n          <option value=\"INR\">₹ INR</option>\n        </select>\n        <input id=\"slc-deal\" type=\"number\" inputmode=\"decimal\" min=\"0\" value=\"3500\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"slc-result\" aria-live=\"polite\">\n    <p class=\"slc-result-label\">Monthly pipeline at risk</p>\n    <p class=\"slc-result-value\" id=\"slc-out\">$42,000</p>\n    <p class=\"slc-result-deals\" id=\"slc-deals\">That's about 12 deals a month.</p>\n  </div>\n\n  <a class=\"slc-cta\" href=\"https://skyphr.com/contact?intent=24-7-inbound-voice-agent\">Recover these calls with Sky <span aria-hidden=\"true\">&rarr;</span></a>\n</div>\n\n<script>\n(function () {\n  var ids = [\"slc-calls\", \"slc-qual\", \"slc-close\", \"slc-deal\"];\n  // Each currency's own symbol and digit grouping, e.g. $42,000 / €42,000 / £42,000 / ₹42,000 (₹4,20,000 in lakhs)\n  var locales = { USD: \"en-US\", EUR: \"en-IE\", GBP: \"en-GB\", INR: \"en-IN\" };\n  function money(value) {\n    var currency = document.getElementById(\"slc-cur\").value;\n    try {\n      return new Intl.NumberFormat(locales[currency] || \"en-US\", {\n        style: \"currency\",\n        currency: currency,\n        maximumFractionDigits: 0,\n      }).format(value);\n    } catch (error) {\n      return Math.round(value).toLocaleString();\n    }\n  }\n  function read(id, max) {\n    var value = parseFloat(document.getElementById(id).value);\n    if (!isFinite(value) || value < 0) return 0;\n    return max ? Math.min(value, max) : value;\n  }\n  function calc() {\n    var calls = read(\"slc-calls\");\n    var qual = read(\"slc-qual\", 100);\n    var close = read(\"slc-close\", 100);\n    var deal = read(\"slc-deal\");\n    var deals = calls * (qual / 100) * (close / 100);\n    document.getElementById(\"slc-out\").textContent = money(Math.round(deals * deal));\n    var rounded = Math.round(deals);\n    document.getElementById(\"slc-deals\").textContent =\n      \"That's about \" + rounded + (rounded === 1 ? \" deal\" : \" deals\") + \" a month.\";\n  }\n  ids.forEach(function (id) { document.getElementById(id).addEventListener(\"input\", calc); });\n  document.getElementById(\"slc-cur\").addEventListener(\"change\", calc);\n  calc();\n})();\n</script>",
+        "outro": "<p>Even if your number is a fraction of this, it's revenue you've already paid to generate through ads, listings and referrals. Got your number? <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/contact\">Schedule a live walkthrough</a> and we'll show you how those calls would be handled.</p>",
+        "language": "HTML"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "What is a 24/7 AI voice agent?",
+        "content": "<p>A 24/7 AI voice agent is a conversational AI system that answers your business phone at any hour and acts on what the caller needs. It combines four parts:</p><p></p><ul><li><p><strong>Speech recognition:</strong> turns the caller's words into text in real time.</p></li><li><p><strong>A large language model (LLM):</strong> understands what the caller wants and follows your business rules.</p></li><li><p><strong>Natural text-to-speech:</strong> replies in a clear, human-sounding voice.</p></li><li><p><strong>Integrations:</strong> connections to your calendar and CRM, so the agent can book and log, not just talk.</p></li></ul><p></p><p>Once connected, it does real work. It qualifies the enquiry, books a site visit or discovery call, sends the confirmation and saves structured notes for your team.</p><p></p><p>You'll also hear it called an AI receptionist, AI phone agent, after-hours answering AI or missed call recovery agent. For a broader introduction, read our guide to the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/blog/ai-voice-agent-for-business\">AI voice agent for business</a>.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "Why adding front-desk headcount doesn't scale",
+        "content": "<p>The usual fix for missed calls is to hire another receptionist. It helps a little, but it doesn't solve the problem.</p><p></p><ul><li><p><strong>Shift limits and burnout:</strong> covering evenings, weekends and holidays means multiple shifts, and there are always gaps.</p></li><li><p><strong>Burstiness:</strong> five calls in two minutes still bottleneck one human line. Four callers wait or hang up.</p></li><li><p><strong>One person, one call:</strong> hiring more people doesn't change the basic limit. Each person can only take one call at a time, and your published number still rings through to whoever is free.</p></li><li><p><strong>Language friction:</strong> in multilingual markets, callers hesitate or drop off if the person answering isn't fluent in English, Hindi or Gujarati.</p></li></ul><p></p><p>An AI voice agent works differently. It can hold separate conversations with many callers at the same time, all on the same business number. If ten people call at once, all ten are answered, qualified and booked, and nobody hears an engaged tone.</p>",
+        "table": "Aspect\tExtra front-desk staff\t24/7 AI voice agent\nHours covered\tShift-bound, gaps at night\tEvery hour, every day\nTen calls at once\tOne per person, rest wait\tAll ten answered together\nLanguages\tDepends on who's on shift\tEnglish, Hindi, Gujarati and more\nCost as calls grow\tAnother salary per shift\tGrows with usage, not headcount\nCall notes\tDepends on memory\tLogged to your CRM automatically",
+        "textAfterTable": "<p>This isn't about replacing your team. It's about making sure the phone gets answered when they can't.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "How a 24/7 AI voice agent captures, qualifies and books on one call",
+        "content": "<p>Here's what a typical inbound call looks like with Sky:</p><p></p><ol><li><p><strong>Instant pickup and language match.</strong> Sky answers on the first ring in English, Hindi or Gujarati, with no keypad menus.</p></li><li><p><strong>Short, high-signal qualification.</strong> It asks three or four questions tailored to your business, such as property type and budget, or project scope and timeline.</p></li><li><p><strong>Spam filtering.</strong> Irrelevant and spam calls are filtered out, so your team only sees real enquiries.</p></li><li><p><strong>Live calendar booking.</strong> It checks open slots and books the meeting or site visit while the caller is still on the line.</p></li><li><p><strong>Confirmation and CRM logging.</strong> The caller gets the confirmed details, and the transcript and structured notes go into your CRM.</p></li><li><p><strong>Smart escalation.</strong> Urgent or complex callers are transferred to the right person, with the context already captured.</p></li></ol><p></p><p>Every business runs different tools. Our <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/ai-development-services\">custom AI engineering</a> team connects the agent to your calendar and CRM APIs and sets the guardrails it follows. Voice is often one step in a bigger workflow, and through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a> we can connect it to follow-ups, lead routing and reporting.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "6 benefits of a 24/7 AI voice agent for your business",
+        "content": "<ol><li><p><strong>No more after-hours voicemail.</strong> An AI voice agent for after-hours calls covers nights, weekends, holidays and peak hours.</p></li><li><p><strong>Missed call recovery on the first call.</strong> There's no callback race, because the caller is helped the moment they ring.</p></li><li><p><strong>AI phone agent appointment booking, live.</strong> Meetings are booked while the caller's intent is at its highest.</p></li><li><p><strong>A cleaner sales pipeline.</strong> Qualification filters out time-wasters before they reach your sales team.</p></li><li><p><strong>Multilingual lead capture.</strong> Callers speak naturally in the language they're comfortable with.</p></li><li><p><strong>Full context for every handover.</strong> Your team starts each follow-up with a transcript and notes, not a missed-call number.</p></li></ol><p></p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "Industry playbooks: real estate, architecture and high-ticket services",
+        "content": "<p><strong>Real estate.</strong> A buyer calls about a listing after hours. Sky qualifies their budget, BHK or commercial requirement and timeline. It then books a site visit directly on the sales rep's calendar.</p><p></p><p><strong>Architecture and design studios.</strong> A prospective client calls while the principals are on site. Sky captures the project location, build type and target start date, then books a discovery call.</p><p></p><p><strong>High-ticket services.</strong> The same pattern works wherever one deal is worth a lot:</p><p></p><ul><li><p><strong>Builders and developers:</strong> project enquiries and site visit booking.</p></li><li><p><strong>Interior design firms:</strong> scope, budget and consultation booking.</p></li><li><p><strong>Law, accounting and consulting firms:</strong> intake questions and consultation scheduling.</p></li><li><p><strong>Clinics and specialist practices:</strong> new patient enquiries and appointment booking.</p></li><li><p><strong>Premium home services:</strong> urgent job triage and visit booking out of hours.</p></li></ul><p></p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "What to check before buying an AI voice agent",
+        "content": "<p>Before you invest, ask these questions. Use them to judge any vendor, including us.</p>",
+        "table": "What to check\tWhy it matters\tAsk this in the demo\nResponse latency and turn-taking\tLong pauses make callers hang up\tCan I interrupt it mid-sentence?\nMultilingual accuracy\tWrong details mean wrong bookings\tTest it in Hindi and Gujarati\nDirect CRM and calendar write access\tNotes in an inbox aren't a booking\tShow me the booking land live\nRecordings, transcripts and guardrails\tYou need control and an audit trail\tWhat is it not allowed to say?\nHuman fallback rules\tSome calls need a person, fast\tWhen and how does it transfer?",
+        "textAfterTable": "<p>Also ask who owns the call data. Transcripts and lead details should belong to you and be stored securely.</p><p></p><p>A voice agent rarely works alone. Your CRM, booking flow or website may need changes too. That's why it pays to plan everything with a team that does both <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/ai-development-services\">custom AI engineering</a> and custom software development.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "How Skyphr builds 24/7 AI voice agents",
+        "content": "<p>We don't sell a one-size-fits-all bot. We design, build and deploy a 24/7 AI voice agent around how your business actually takes enquiries:</p><p></p><ol><li><p><strong>Discovery:</strong> we map your call types, qualification questions, booking rules and escalation paths.</p></li><li><p><strong>Design:</strong> we write the qualification script and set the agent's voice, tone and languages.</p></li><li><p><strong>Build and integration:</strong> we connect it to your phone number, calendar and CRM.</p></li><li><p><strong>Testing:</strong> we run real call scenarios, including spam and edge cases, until it handles them reliably.</p></li><li><p><strong>Launch and improve:</strong> we review transcripts and refine the script as real calls come in.</p></li></ol><p></p><p>One system can run separate agent profiles, which suits firms with several branches or brands.</p><p></p><p><strong>Start with a focused pilot.</strong> We scope it to one inbound number, one qualification script and direct calendar and CRM sync. You see real calls turn into real bookings before you commit to more.</p><p></p><p><strong>Test Sky live.</strong> Hear how <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/ai-voice-agent\">Sky AI Voice Agent</a> handles qualification and calendar booking for your industry, or <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/contact\">schedule a live walkthrough</a> with our team.</p>"
+      }
+    },
+    {
+      "type": "FAQ Section",
+      "data": {
+        "heading": "Frequently asked questions",
+        "faqs": "How much does a 24/7 AI voice agent cost? \nCost depends on your call volume, languages and integrations. We usually quote a one-time setup fee and a monthly plan. You get a clear quote after a short discovery call.\n\nHow long does it take to set up? \nMost of the work is mapping your qualification questions and connecting your tools. A focused pilot with one number, one script and one calendar is the fastest way to go live. We confirm the timeline after discovery.\n\nWill an AI voice agent replace my front-desk team? \nNo. It covers the calls your team can't take: after hours, during peak times and when several calls arrive at once. Complex or sensitive calls are transferred to your staff with full context.\n\nCan it work with my existing phone number and CRM? \nYes. Calls can be forwarded to the agent from your current number, for example after hours or when lines are busy. It can write bookings and notes into your calendar and CRM through their APIs.\n\nDoes it understand Hindi and Gujarati callers? \nYes. Sky replies in the caller's language, including English, Hindi and Gujarati, and can switch mid-call. Test it with the kind of callers you actually get before you decide.\n\nIs my call data secure? \nCall recordings, transcripts and lead details belong to your business. We set access controls and guardrails on what the agent can say and do. You can review every conversation."
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "Ready to stop losing after-hours leads?",
+        "content": "<p>Every call that hits voicemail is a buyer who was ready to talk to you. A 24/7 AI voice agent makes sure someone always picks up, qualifies them and books the meeting.</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/contact\">Book a free 30-minute consultation</a> to see <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/ai-voice-agent\">Sky AI Voice Agent</a> in action, or explore <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a> to see what else we build with AI. While you're here, get a free website audit with <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lens.skyphr.com\">SkyLens</a> to check that your site is turning visitors into calls.</p>"
+      }
+    }
+  ]
+}

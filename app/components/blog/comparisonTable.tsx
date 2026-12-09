@@ -1,7 +1,6 @@
-import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
+import BlogComparisonTable from "@/app/components/blogComparisonTable";
 import { ParseBlogTable } from "@/app/utils/helpers/blogContent";
 import type { SectionSchema } from "@/types/type";
-import { twMerge } from "tailwind-merge";
 
 type ComparisonTableProps = {
   heading: string;
@@ -9,9 +8,7 @@ type ComparisonTableProps = {
 };
 
 export const UIComponent = ({ heading, table }: ComparisonTableProps) => {
-  const [headerRow, ...bodyRows] = ParseBlogTable(table ?? "");
-
-  if (!headerRow) return null;
+  if (!ParseBlogTable(table ?? "").length) return null;
 
   return (
     <section className="mx-auto w-full">
@@ -21,44 +18,7 @@ export const UIComponent = ({ heading, table }: ComparisonTableProps) => {
         </h2>
       )}
 
-      {/* Scrolls sideways on small screens instead of squashing the columns */}
-      <div className={twMerge("w-full overflow-x-auto border border-(--border-color)", COMMON_BORDER_RADIUS)}>
-        <table className="w-full min-w-xl border-collapse text-left font-inter text-sm md:text-base">
-          <thead className="bg-(--about-us-card-bg)">
-            <tr>
-              {headerRow.map((cell, index) => (
-                <th
-                  key={index}
-                  scope="col"
-                  className="px-4 py-3 md:px-5 md:py-4 font-instrument-sans font-bold text-(--text-main-color)">
-                  {cell}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {bodyRows.map((row, rowIndex) => (
-              <tr key={rowIndex} className="border-t border-(--border-color)">
-                {/* The first column names what each row compares, so it's the row's header */}
-                {row.map((cell, cellIndex) =>
-                  cellIndex === 0 ? (
-                    <th
-                      key={cellIndex}
-                      scope="row"
-                      className="px-4 py-3 md:px-5 md:py-4 font-semibold text-(--text-main-color) align-top">
-                      {cell}
-                    </th>
-                  ) : (
-                    <td key={cellIndex} className="px-4 py-3 md:px-5 md:py-4 text-(--text-secondary-color) align-top">
-                      {cell}
-                    </td>
-                  ),
-                )}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <BlogComparisonTable table={table} />
     </section>
   );
 };
