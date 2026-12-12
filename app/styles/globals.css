@@ -6,6 +6,8 @@
 @theme {
   --breakpoint-xs: 491px;
   --breakpoint-xmd: 1092px;
+  /* Same width where .skyphr-container switches to its desktop width */
+  --breakpoint-xlg: 1200px;
 }
 
 :root {
@@ -517,8 +519,23 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
+  /* Categories first, then the rail's plain links (Company: Our Products cards, then About Us / Blog), then the
+     featured card: the same reading order as the desktop panel */
+  .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-body {
+    display: flex;
+    flex-direction: column;
+  }
+  .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-panes {
+    order: 1;
+  }
+  .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-rail {
+    order: 2;
+  }
+  .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-featured {
+    order: 3;
+  }
   .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-loose-links {
-    padding-bottom: 28px;
+    padding-top: 28px;
   }
   .skyphr-navbar-main-wrapper .skyphr-nav-mega-panel-featured {
     padding-top: 28px;
@@ -550,6 +567,13 @@
     background-color: var(--root-white-color) !important;
     flex-shrink: 0 !important;
     padding: 16px !important;
+    /* Book a Call and Contact Us stacked, full width */
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .skyphr-navbar-main-wrapper .skyphr-nav-cta-btn-wrapper > a {
+    width: 100%;
+    margin-left: 0;
   }
 }
 

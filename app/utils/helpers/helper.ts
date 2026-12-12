@@ -50,6 +50,16 @@ export const NormalizePath = (path: string) => {
   return path.replace(/\/$/, "");
 };
 
+// The nav item with this id at any depth (e.g. "our-products" inside Company), or undefined
+export const FindNavItem = (items: NavbarLinksInterface[], id: string): NavbarLinksInterface | undefined => {
+  for (const item of items) {
+    if (item.id === id) return item;
+    const found = FindNavItem(item.dropDown ?? [], id);
+    if (found) return found;
+  }
+  return undefined;
+};
+
 export const IsNavItemActive = (item: NavbarLinksInterface, pathname: string) => {
   const currentPath = NormalizePath(pathname);
   const itemPath = NormalizePath(item?.href);

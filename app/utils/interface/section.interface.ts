@@ -32,6 +32,7 @@ import type {
   SkyAiServicesSection,
   SkyVoiceAfterCallSection,
   SkyVoiceCallFlowSection,
+  SkyVoiceDemoVideoSection,
   SkyVoiceHeroSection,
   SkyVoiceTrustSection,
   SkyVoiceWhoForSection,
@@ -196,6 +197,11 @@ export interface SkyAiSecuritySectionInterface {
 
 export interface SkyVoiceHeroSectionInterface {
   data: SkyVoiceHeroSection;
+  classNames?: string;
+}
+
+export interface SkyVoiceDemoVideoSectionInterface {
+  data: SkyVoiceDemoVideoSection;
   classNames?: string;
 }
 

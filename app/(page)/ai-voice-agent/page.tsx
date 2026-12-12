@@ -6,9 +6,11 @@ import ContactUsSection from "@/app/screens/contactUsSection";
 import ReadyToScaleSection from "@/app/screens/readyToScaleSection";
 import SkyVoiceAfterCallSection from "@/app/screens/skyVoiceAfterCallSection";
 import SkyVoiceCallFlowSection from "@/app/screens/skyVoiceCallFlowSection";
+import SkyVoiceDemoVideoSection from "@/app/screens/skyVoiceDemoVideoSection";
 import SkyVoiceHeroSection from "@/app/screens/skyVoiceHeroSection";
 import SkyVoiceTrustSection from "@/app/screens/skyVoiceTrustSection";
 import SkyVoiceWhoForSection from "@/app/screens/skyVoiceWhoForSection";
+import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
 import { normalizePageMetadata } from "@/app/utils/seo/metadata";
 import {
   compactSchemas,
@@ -71,6 +73,14 @@ function AiVoiceAgentPage() {
       {AI_VOICE_AGENT_PAGE_DATA?.hero && (
         <section className="w-full h-auto">
           <SkyVoiceHeroSection data={AI_VOICE_AGENT_PAGE_DATA.hero} />
+        </section>
+      )}
+      {AI_VOICE_AGENT_PAGE_DATA?.demoVideo && (
+        <section className="w-full h-auto">
+          <SkyVoiceDemoVideoSection
+            data={AI_VOICE_AGENT_PAGE_DATA.demoVideo}
+            classNames={`${COMMON_SECTION_PADDING} pb-0! md:pb-0! xl:pb-0!`}
+          />
         </section>
       )}
       {AI_VOICE_AGENT_PAGE_DATA?.callFlow && (

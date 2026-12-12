@@ -4,6 +4,7 @@ import { EXTRA_PAGE_LINKS_DATA, NAVBAR_LINKS_DATA } from "@/app/content/pageCont
 import { GET_SORTED_BLOG_POSTS } from "@/app/content/pageContent/pageData/blog";
 import { COMMON_CONTACT_US_SECTION_DATA } from "@/app/content/pageContent/pageData/home.data";
 import ContactUsSection from "@/app/screens/contactUsSection";
+import { FindNavItem } from "@/app/utils/helpers/helper";
 import { createPageMetadata } from "@/app/utils/seo/metadata";
 import { generateBreadcrumbSchema, generateWebPageSchema } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
@@ -57,14 +58,14 @@ const sitemapGroups: SitemapGroup[] = [
     title: "Company Pages",
     links: [
       ...NAVBAR_LINKS_DATA.filter((page) => page.dropDown.length == 0).filter((page) => page.id !== "sitemap"),
+      // About Us, Blog: the Company dropdown's own pages (its Our Products category is listed below)
+      ...(FindNavItem(NAVBAR_LINKS_DATA, "company")?.dropDown.filter((page) => page.dropDown.length === 0) ?? []),
       ...EXTRA_PAGE_LINKS_DATA,
     ].filter((page) => page.isLink),
   },
   {
     title: "Product Pages",
-    links: NAVBAR_LINKS_DATA.map((page) => (page.id === "our-products" ? page.dropDown : []))
-      .flat()
-      .filter((page) => page.isLink),
+    links: (FindNavItem(NAVBAR_LINKS_DATA, "our-products")?.dropDown ?? []).filter((page) => page.isLink),
   },
   getDropDownGroup("services", "Services Pages"),
   getDropDownGroup("hire", "Hire Pages"),
