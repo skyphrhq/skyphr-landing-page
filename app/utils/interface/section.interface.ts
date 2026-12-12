@@ -32,6 +32,7 @@ import type {
   SkyAiServicesSection,
   SkyVoiceAfterCallSection,
   SkyVoiceCallFlowSection,
+  SkyVoiceDemoVideoSection,
   SkyVoiceHeroSection,
   SkyVoiceTrustSection,
   SkyVoiceWhoForSection,
@@ -81,6 +82,8 @@ export interface AboutUsHeroSectionInterface {
 export interface ReadyToScaleSectionInterface {
   data: ReadyToScaleSectionDataInterface;
   classNames?: string;
+  // COMPACT keeps the heading below the page's <h1> (blog posts); DEFAULT is the large display size
+  headingSize?: "DEFAULT" | "COMPACT";
 }
 
 export interface FeaturedWorksSectionInterface {
@@ -113,6 +116,8 @@ export interface OurApproachSectionInterface {
 export interface ContactUsSectionDataInterface {
   data: ContactUsSectionInterface;
   classNames?: string;
+  // COMPACT keeps the heading below the page's <h1> (blog posts); DEFAULT is the large display size
+  headingSize?: "DEFAULT" | "COMPACT";
 }
 
 export interface OurTeamSectionInterface {
@@ -192,6 +197,11 @@ export interface SkyAiSecuritySectionInterface {
 
 export interface SkyVoiceHeroSectionInterface {
   data: SkyVoiceHeroSection;
+  classNames?: string;
+}
+
+export interface SkyVoiceDemoVideoSectionInterface {
+  data: SkyVoiceDemoVideoSection;
   classNames?: string;
 }
 

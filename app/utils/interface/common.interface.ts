@@ -18,7 +18,6 @@ import {
   SkyVoiceCallFlowStep,
   SkyVoiceIndustry,
   SkyVoiceInfoCardData,
-  SkyVoiceIntegration,
   SkyVoiceLanguage,
   SkyVoiceLanguages,
   SkyVoiceParticipant,
@@ -523,11 +522,6 @@ export interface SkyVoiceInfoCardPracticeInterface {
   className?: string;
 }
 
-export interface SkyVoiceIntegrationCardInterface {
-  data: SkyVoiceIntegration;
-  className?: string;
-}
-
 export interface NavBarCommonLinkComponentInterface {
   item: NavbarLinksInterface;
   className?: string;
@@ -625,5 +619,42 @@ export interface SkyAiSubNavDropdownInterface {
 
 export interface HeroVideoInterface {
   data: VideoOptionsInterface;
+  className?: string;
+}
+
+export interface BlogCodeEmbedFrameInterface {
+  // The full document built by BuildBlogEmbedDocument (app/utils/helpers/blogEmbed.ts)
+  srcDoc: string;
+  // Accessible name of the iframe
+  title: string;
+  className?: string;
+}
+
+export interface BlogComparisonTableInterface {
+  // The raw TEXTAREA value from the blog CMS, parsed by ParseBlogTable
+  table: string;
+  className?: string;
+}
+
+export interface NavProductCardInterface {
+  // A link from a mega panel category with panelLayout: "CARDS" (label, description, icon, cardTheme, href, target)
+  item: NavbarLinksInterface;
+  // Runs the card's animation only while its panel is open
+  isPanelOpen: boolean;
+  pathname: string;
+  onNavigate: () => void;
+  className?: string;
+}
+
+export interface NavProductScanBarsInterface {
+  // Sweeps the scan line only while the panel is open
+  isActive: boolean;
+  className?: string;
+}
+
+export interface SkyVoiceDemoVideoInterface {
+  data: VideoOptionsInterface;
+  pauseLabel: string;
+  playLabel: string;
   className?: string;
 }

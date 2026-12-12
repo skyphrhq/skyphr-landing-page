@@ -5,10 +5,12 @@ import {
   HeroSection,
   ImageOptionsInterface,
   SectionHeader,
+  VideoOptionsInterface,
 } from "@/app/utils/interface/page.interface";
 import type { CMSImageData } from "@/types/type";
 import type { Metadata } from "next";
 import { StaticImageData } from "next/image";
+import type { IconType } from "react-icons";
 
 // Promo card shown beside the link columns of a mega panel (never in a compact dropdown)
 export interface NavFeaturedCard {
@@ -33,6 +35,12 @@ export interface NavbarLinksInterface {
   dropDown: NavbarLinksInterface[];
   target?: "_blank" | "_self";
   featured?: NavFeaturedCard;
+  // Mega panel category only: CARDS shows its links as product cards (NavProductCard) instead of a link list
+  panelLayout?: "LINKS" | "CARDS";
+  // Shown on the link's product card when its category uses panelLayout: "CARDS"
+  icon?: IconType;
+  // Product card look: NIGHT = deep night gradient + live voice wave (Sky), INDIGO = brand-blue gradient + scan bars
+  cardTheme?: "NIGHT" | "INDIGO";
 }
 
 // ===============================
@@ -492,20 +500,10 @@ export interface SkyVoiceAfterCallCard extends SkyVoiceInfoCardData {
   points: string[];
 }
 
-export interface SkyVoiceIntegration {
-  icon: React.ReactNode;
-  name: string;
-  // Small pill next to the name; the open-ended "Your tools" card has none
-  role?: string;
-  description: string;
-  isOpenEnded?: boolean;
-}
-
 export interface SkyVoiceAfterCallSection {
   id?: string;
   header: SectionHeader;
   cards: SkyVoiceAfterCallCard[];
-  integrations: { title: string; description: string; items: SkyVoiceIntegration[] };
 }
 
 export interface SkyVoiceTrustPrinciple extends SkyVoiceInfoCardData {
@@ -519,8 +517,19 @@ export interface SkyVoiceTrustSection {
   principles: SkyVoiceTrustPrinciple[];
 }
 
+// Product video right after the /ai-voice-agent hero: a card that grows to fill the screen on scroll (1200px and up)
+export interface SkyVoiceDemoVideoSection {
+  id?: string;
+  // Leave out until the file is in public/videos/: the card then shows only its gradient
+  video?: VideoOptionsInterface;
+  // Screen-reader / tooltip text of the pause-play button
+  pauseLabel: string;
+  playLabel: string;
+}
+
 export interface AiVoiceAgentPageDataInterface extends Omit<CommonPageDataInterface, "hero"> {
   hero: SkyVoiceHeroSection;
+  demoVideo?: SkyVoiceDemoVideoSection;
   callFlow?: SkyVoiceCallFlowSection;
   whoFor?: SkyVoiceWhoForSection;
   afterCall?: SkyVoiceAfterCallSection;

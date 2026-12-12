@@ -82,13 +82,15 @@ LandingPage/
 │   ├── styles/
 │   │   ├── globals.css         # Tailwind import, @theme breakpoints, :root tokens, navbar CSS
 │   │   ├── animation.css       # Keyframes + animation helper classes
-│   │   └── skyVoice.css        # /ai-voice-agent visuals: hero + shared shells (`.skyai-voice-panel`, `-card`, `-raised`, `-bubble-sky`), call flow (`.skyai-voice-flow-*`), who it's for (`.skyai-voice-who-*`), after the call integrations (`.skyai-voice-integration-card`)
+│   │   └── skyVoice.css        # /ai-voice-agent visuals: hero + shared shells (`.skyai-voice-panel`, `-card`, `-raised`, `-bubble-sky`), call flow (`.skyai-voice-flow-*`), who it's for (`.skyai-voice-who-*`)
 │   └── utils/
 │       ├── constants/          # *.constant(s).ts — shared class strings, animation presets, config
 │       ├── helpers/helper.ts   # Pure helper functions
 │       ├── helpers/clientInquiry.ts # Turnstile + client inquiry API submit, shared by every form
 │       ├── helpers/cookieConsent.ts # Read/save the `skyphr_consent` cookie, clear tracking cookies, push Consent Mode to GTM
 │       ├── helpers/blogContent.ts # Parsers for blog CMS TEXTAREA tables / FAQs (blocks + blog JSON-LD)
+│       ├── helpers/sanitizeHtml.ts # `SanitizeRichText`: allowlist sanitizer for CMS RICH_TEXT HTML (no deps, runs in Next + the CMS)
+│       ├── helpers/blogEmbed.ts # `BuildBlogEmbedDocument`: the sandboxed iframe document (CSP + height reporter) for blog Code Blocks
 │       ├── interface/          # All TS interfaces/types (4 files, see below)
 │       └── seo/                # metadata.ts (Next Metadata builders), schema.ts (JSON-LD builders)
 ├── types/type.ts               # SectionSchema + CMSImageData types for blog blocks
@@ -109,6 +111,7 @@ LandingPage/
 | A full-width section used on one page | `app/screens/<camelName>Section.tsx` | `app/screens/skyAiHeroSection.tsx` |
 | A section used on 2+ pages | `app/screens/common/` | `app/screens/common/frequentlyAskedQuestions.tsx` |
 | A card, pill, badge, modal, small piece | `app/components/<camelName>.tsx` (its **own file**, never inline in the section) | `app/components/skyAiChallengeCard.tsx` |
+| A shared CTA section (`ReadyToScaleSection`, `ContactUsSection`) on a page whose `<h1>` must stay the largest heading (blog posts) | pass `headingSize="COMPACT"`, which applies `COMPACT_SECTION_HEADING_CLASS` from `common.constant.ts`; other pages keep the default display size | `app/(page)/blog/[slug]/page.tsx` |
 | A centered section heading (title rows + subline) | reuse `CommonSectionHeader`; pass `isSingleHeading` when the title has several lines so they stay one `<h2>` | `skyVoiceTrustSection.tsx` |
 | A generic reusable UI primitive | `app/components/common/` | `app/components/common/ctaButton.tsx` |
 | Page copy / data | `app/content/pageContent/pageData/<camelName>.data.ts` | `skyAi.data.ts` |
@@ -125,13 +128,20 @@ LandingPage/
 | Color / design token | `:root` in `app/styles/globals.css` | `--skyai-lavender-bg` |
 | Keyframes / animation classes | `app/styles/animation.css` | `skyai-sparkle-spin` |
 | Page-specific complex CSS (too big for utilities) | its own file in `app/styles/`, `@import`ed from `globals.css`, classes prefixed | `app/styles/skyVoice.css` (`.skyai-voice-*`) |
-| Table or FAQ in a blog post (the CMS has no table / repeatable-list editor) | a `TEXTAREA` field parsed by `ParseBlogTable` / `ParseBlogFaqs` in `app/utils/helpers/blogContent.ts` | `blog/comparisonTable.tsx`, `blog/faqSection.tsx` |
-| HTML from a CMS `RICH_TEXT` field | render it in an element with `.skyphr-blog-rich-text` (`app/styles/blogRichText.css`), which restores spacing/lists/headings that Tailwind's preflight removes | `blog/textSection.tsx` |
+| Table or FAQ in a blog post (the CMS has no table / repeatable-list editor) | a `TEXTAREA` field parsed by `ParseBlogTable` / `ParseBlogFaqs` in `app/utils/helpers/blogContent.ts`; tables render through the shared `BlogComparisonTable` (`app/components/blogComparisonTable.tsx`) | `blog/comparisonTable.tsx`, `blog/textSection.tsx` (optional `table`), `blog/faqSection.tsx` |
+| HTML from a CMS `RICH_TEXT` field | **always** pass it through `SanitizeRichText` (`app/utils/helpers/sanitizeHtml.ts`) before `dangerouslySetInnerHTML`, never the raw JSON value; render it in an element with `.skyphr-blog-rich-text` (`app/styles/blogRichText.css`), which restores spacing/lists/headings that Tailwind's preflight removes. `HasRichTextContent` tells an emptied field (`<p></p>`) apart | `blog/textSection.tsx`, `blog/codeBlock.tsx` |
+| Live HTML in a blog post (calculator, widget, embed with its own `<style>` / `<script>`) | the `Code Block` block: the code is a `TEXTAREA` run inside `BlogCodeEmbedFrame` (`app/components/blogCodeEmbedFrame.tsx`), an iframe with `sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"` (never add `allow-same-origin`, `allow-top-navigation` or `allow-forms`) and the CSP from `BuildBlogEmbedDocument` (inline code only, no network). It sizes itself from the embed's `postMessage` height, trusted only from its own iframe. Never put CMS code in the page with `dangerouslySetInnerHTML` | `blog/codeBlock.tsx` |
 | Decorative looping video outside page data (e.g. Sky's orb) | `public/videos/<kebab-name>.mp4` + `VideoOptionsInterface` constant in `common.constant.ts`, rendered by `HeroVideo` | `SKY_VOICE_ORB_VIDEO` → `/videos/sky-orb-video.mp4` |
 | Indexable page that isn't in the header nav | `EXTRA_PAGE_LINKS_DATA` in `navbar.data.tsx` (feeds `app/sitemap.ts`, the `/sitemap` page and the footer "Company" column) | `/sky-ai` |
 | Dropdown link description / mega panel promo card | `description` / `featured` on the item in `navbar.data.tsx` (`NavFeaturedCard`); external `href`s are skipped by `app/sitemap.ts` | `our-products`, `hire.featured` |
+| Product cards in a navbar dropdown (Products) | a mega panel category with `panelLayout: "CARDS"` in `navbar.data.tsx`; each link sets `label`, `description`, `icon` (a react-icons component), `cardTheme` (`NIGHT`: night gradient + live voice wave; `INDIGO`: brand-blue gradient + scan bars, `navbar/navProductScanBars.tsx`) and `href`/`target`, rendered by `navbar/navProductCard.tsx`. Keep white text over the darkest gradient stop (AA contrast); animations run only while the panel is open (→ for internal pages, ↗ only for `target: "_blank"`; the current page gets a "Current page" badge). A dropdown with one category and no loose links shows no tab rail. A flat list of pages (Company: About Us, Blog) opens the compact dropdown instead | `products`, `company` in `navbar.data.tsx` |
+| Link or button that opens in a new tab | add screen-reader text `NEW_TAB_SR_LABEL` (`common.constant.ts`) in an `sr-only` span; `CTAButton`, `NavMegaPanelLink` and `NavProductCard` do it for `target="_blank"`. Decorative icons/dots get `aria-hidden="true"` | `ctaButton.tsx` |
+| Navbar CTAs | one primary action: Book a Call (`CTA_PRIMARY`); Contact Us is `CTA_SECONDARY` with `theme="LIGHT"` (outline), hidden from `xmd` to `xl` (1092–1279px) where the row is too tight for both; the logo is `shrink-0`. An open desktop panel dims the page with the backdrop in `navBar.tsx` | `navbar/navBar.tsx` |
+| A page reached from a navbar button rather than the link row (Contact) | `type: "listing"` in `NAVBAR_LINKS_DATA`: skipped in the navbar, still in the footer "Company" column, `/sitemap` and `sitemap.xml` | `contact` |
+| Looking up a nav item that may sit inside a dropdown (footer, `/sitemap`) | `FindNavItem(NAVBAR_LINKS_DATA, id)` from `helper.ts`, never a top-level-only `filter` | `footerScreen.tsx`, `sitemap/page.tsx` |
 | Image used in a component | `app/assets/webp/` (subfolder per page if > 2 images) | `app/assets/webp/sky-ai/` |
 | OG image | `public/og-image/<route-slug>.png` | `public/og-image/hire-nextjs-developers.png` |
+| Scroll-expanding product video (/ai-voice-agent, right after the hero) | `demoVideo` in `aiVoiceAgent.data.ts` (`video` optional: without it the card shows only its gradient), rendered by `app/screens/skyVoiceDemoVideoSection.tsx` + `app/components/skyVoiceDemoVideo.tsx` (muted loop, plays only on screen, pause button). From `xlg` (1200px) it loads as a mini player (`SKY_VOICE_DEMO_VIDEO_MINI`: 300px wide, 50px from the screen's right and bottom) and grows on scroll into its 16:9 slot (container width, capped at `100svh - 15rem` tall so the arrived video fits under the navbar), arriving when the slot is centred on screen. While growing it is `position: fixed` with a transform that depends only on scroll progress (never read `scrollY` per frame to place it: that lags Lenis by a frame and shakes), driven by Lenis's scroll event (`useLenis`); at progress 1 it drops back into the slot (`gsap.matchMedia`, skipped for reduced motion). Keep `overflow-hidden` off the section and its wrappers, or the floating player is clipped. Below 1200px it's a plain 16:9 card with no title or text | `/videos/sky-demo-video.mp4` |
 | Hero video on a service page | `public/videos/<kebab-name>.mp4` + `heroVideo` in the page's `header` (shown instead of `heroImage`), rendered by `app/components/common/heroVideo.tsx` | `/videos/rag-development-services-hero.mp4` |
 | Env variable | `.env` (git-ignored) + document it in `.env.example`; must be `NEXT_PUBLIC_*` if used client-side | `NEXT_PUBLIC_BASE_URL` |
 
@@ -191,7 +201,7 @@ Naming rule for new tokens: kebab-case, **role-based** (`--text-*-color`, `--*-b
 
 | Kind | Where | Values |
 |---|---|---|
-| Breakpoints | `@theme` in `globals.css` + Tailwind defaults | `xs` = 491px (custom), `sm` 640, `md` 768, `xmd` = 991px (custom), `lg` 1024, `xl` 1280, `2xl` 1536. Raw CSS uses `max-width: 991px` / `1199px` / `min-width: 1200px` |
+| Breakpoints | `@theme` in `globals.css` + Tailwind defaults | `xs` = 491px (custom), `sm` 640, `md` 768, `xmd` = 991px (custom), `lg` 1024, `xlg` = 1200px (custom, where `.skyphr-container` takes its desktop width; JS twin `SKY_VOICE_DEMO_VIDEO_EXPAND_MIN_WIDTH`), `xl` 1280, `2xl` 1536. Raw CSS uses `max-width: 991px` / `1199px` / `min-width: 1200px` |
 | Fonts | CSS vars set by `next/font` in `layout.tsx` | `--font-instrument-sans`, `--font-inter`, `--font-playfair-display` |
 | Container | `.skyphr-container` in `globals.css` | 100% width, 16px side padding below 1200px, `min(100% - 150px, 1540px)` from 1200px |
 | Section padding | `COMMON_SECTION_PADDING` in `common.constant.ts` | `"py-15! md:py-20! xl:py-37.5!"` |
@@ -495,7 +505,7 @@ Pages are thin: they only read a data object, render sections conditionally (`DA
 ### Add a blog post
 1. Create and publish it in the blog CMS (`pnpm dev` → http://localhost:5175). It saves `data/blogs/<slug>.json` (`seo`, `listing`, `sections`); that file is the **only** source for the post. Don't write posts as TS data files.
 2. `/blog` (listing, newest first), the home page "Insights" section (3 newest), `/blog/<slug>` (`generateStaticParams`, `dynamicParams = false`), the sitemap, metadata (`createBlogPostMetadata`) and JSON-LD (`generateBlogPostSchemas`: the CMS `seo.schema.data` as-is plus a `BreadcrumbList` / `FAQPage` when it lacks one, else generated) all read it through `app/content/pageContent/pageData/blog/index.ts` at build time. The post date shown on cards and used for sorting is `listing.date`, else the CMS schema's `datePublished`, else the Blog Hero `publishedAt` (DD-MM-YYYY or DD-MM-YY); the CMS has no field for `listing.date`, so fill the Blog Hero date. Commit the JSON and its images in `public/blog/images/`.
-3. Blocks: `Blog Hero` (title, byline, hero image), `Text Section` (optional H2 + rich text: paragraphs, bullet/numbered lists, bold, links, blockquote for callouts/formulas), `Comparison Table` (optional H2 + table pasted into a TEXTAREA: one row per line, cells split by tabs or `|`, first row = header, first column = row labels), `FAQ Section` (optional H2 + the site FAQ accordion with `variant="LINE"`: no background, bottom border only, first question open; question on one line, answer below, blank line between questions; also emitted as `FAQPage` JSON-LD unless the CMS schema already has one) and `Blogs Sidebar`.
+3. Blocks: `Blog Hero` (title, byline, hero image), `Text Section` (optional H2 + rich text: paragraphs, bullet/numbered lists, bold, links, blockquote for callouts/formulas + an optional comparison table after the text, same format as the `Comparison Table` block, + optional rich text after the table), `Comparison Table` (optional H2 + table pasted into a TEXTAREA: one row per line, cells split by tabs or `|`, first row = header, first column = row labels), `Code Block` (optional H2 + rich-text paragraph, live HTML/CSS/JS run in a sandboxed iframe that can't touch the page, rich-text paragraph; links in the embed open in a new tab, and it can't load outside scripts or send data), `FAQ Section` (optional H2 + the site FAQ accordion with `variant="LINE"`: no background, bottom border only, first question open; question on one line, answer below, blank line between questions; also emitted as `FAQPage` JSON-LD unless the CMS schema already has one) and `Blogs Sidebar`.
 4. Sections render through `BLOG_SECTION_COMPONENTS` in `app/screens/blogs/blogArticleScreen.tsx`, keyed by the section `name` in `blog.config.json`. A new blog block needs both: a `blog.config.json` entry and a registry entry. `Blog Hero` is the only hero block; without one the page renders `BlogHero` from `listing` so every post has its `<h1>`.
 5. The markdown mirror is generated by the CMS on save, from the `markdown` block in `blog.config.json`: `app/content/markdown/blog/<slug>.md` (served at `/agent/blog/<slug>`) and the list between the `<!-- cms:posts:start -->` / `<!-- cms:posts:end -->` markers in `app/content/markdown/blog.md`. Don't edit either by hand; commit them with the post. A blog block appears in the markdown only if its `blog.config.json` entry has a `markdown` template (`{{field}}` placeholders; blocks without one, like `Blogs Sidebar`, are skipped). To rebuild everything: `node blog-cms/services/scripts/regenerateMarkdown.js blog`.
 
@@ -546,6 +556,7 @@ Pages are thin: they only read a data object, render sections conditionally (`DA
 - Don't import GSAP directly from `"gsap"` in components.
 - Don't add image files with spaces or generic names (`Frame 73.png`, `dummy.webp`).
 - Don't create folder-per-component (`Button/index.tsx`).
+- Don't render HTML from the CMS / `data/blogs/*.json` with `dangerouslySetInnerHTML` unless it went through `SanitizeRichText` first; CMS code that should run goes in the sandboxed `BlogCodeEmbedFrame`, never in `__html`.
 
 ---
 

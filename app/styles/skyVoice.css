@@ -137,6 +137,10 @@
 .skyai-voice-bars.is-active span {
   animation: skyai-voice-eq 0.9s ease-in-out infinite;
 }
+/* Light bars for dark backgrounds (navbar Products → Sky card) */
+.skyai-voice-bars-light span {
+  background-color: var(--skyai-voice-haze);
+}
 /* Calm variant (navbar "Meet Sky" card): slow, low ripple that doesn't pull the eye away from the links */
 .skyai-voice-bars-calm span {
   transform: scaleY(0.35);
@@ -317,11 +321,6 @@
 
 .skyai-voice-who-cta {
   box-shadow: 0 20px 50px -40px color-mix(in srgb, var(--skyai-navy) 45%, transparent);
-}
-
-/* ===== After the call: integration cards ===== */
-.skyai-voice-integration-card {
-  background-color: color-mix(in srgb, var(--root-white-color) 60%, var(--skyai-lavender-bg));
 }
 
 /* ---------- Entrance animations ---------- */

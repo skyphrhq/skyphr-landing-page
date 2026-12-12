@@ -6,7 +6,6 @@ import {
   LuBookOpenCheck,
   LuBriefcase,
   LuCalendarCheck,
-  LuCalendarDays,
   LuCheck,
   LuClock,
   LuDatabase,
@@ -15,12 +14,9 @@ import {
   LuListChecks,
   LuMail,
   LuMessageSquareWarning,
-  LuPhoneCall,
-  LuPlug,
   LuScale,
   LuScissors,
   LuShieldCheck,
-  LuSparkles,
   LuStethoscope,
   LuUserRound,
   LuWrench,
@@ -272,6 +268,18 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
         ],
       },
     },
+  },
+  demoVideo: {
+    id: "sky-demo-video",
+
+    video: {
+      src: "/videos/sky-website-intro-loop.mp4",
+      width: 1920,
+      height: 1080,
+      alt: "Sky answering a business call",
+    },
+    pauseLabel: "Pause video",
+    playLabel: "Play video",
   },
   callFlow: {
     id: "how-a-call-works",
@@ -593,41 +601,6 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
         ],
       },
     ],
-    integrations: {
-      title: "Built on tools you can rely on",
-      description:
-        "Sky is built by Skyphr using proven technologies for voice communication, scheduling, and real-time AI conversations.",
-      items: [
-        {
-          icon: createElement(LuCalendarDays),
-          name: "Cal.com",
-          role: "Scheduling",
-          description:
-            "Sky can check real calendar availability and schedule meetings through Cal.com, helping turn phone conversations into confirmed appointments.",
-        },
-        {
-          icon: createElement(LuPhoneCall),
-          name: "Twilio",
-          role: "Phone Infrastructure",
-          description:
-            "Calls can be routed through a dedicated business phone number using Twilio's communication infrastructure.",
-        },
-        {
-          icon: createElement(LuSparkles),
-          name: "Gemini",
-          role: "AI Conversation",
-          description:
-            "Gemini powers the conversational intelligence that helps Sky understand callers and respond naturally in real time.",
-        },
-        {
-          icon: createElement(LuPlug),
-          name: "Your Business Tools",
-          description:
-            "Already using another calendar, CRM, helpdesk, or business system? Tell us what your team uses and we can evaluate the right integration approach for your AI voice agent.",
-          isOpenEnded: true,
-        },
-      ],
-    },
   },
   trust: {
     id: "trust-and-control",
