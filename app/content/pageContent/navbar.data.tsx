@@ -494,6 +494,16 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
         priority: 0.7,
         dropDown: [],
       },
+      {
+        id: "faq",
+        label: "FAQ",
+        href: "/faq",
+        type: "link",
+        isLink: true,
+        target: "_self",
+        priority: 0.6,
+        dropDown: [],
+      },
     ],
   },
   {

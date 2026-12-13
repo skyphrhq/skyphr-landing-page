@@ -676,3 +676,104 @@ export interface CaseStudyPageDataInterface {
   readyToScale?: ReadyToScaleSectionDataInterface;
   contactUs?: ContactUsSectionInterface;
 }
+
+// ===============================
+// PORTFOLIO LISTING (/portfolio)
+// ===============================
+// One logo in the hero's tech slider; icon is createElement(Si…) in the data file
+export interface PortfolioTechnology {
+  name: string;
+  icon: React.ReactNode;
+}
+
+export interface PortfolioTechSlider {
+  // Screen-reader name of the slider (it has no visible heading)
+  label: string;
+  technologies: PortfolioTechnology[];
+}
+
+// Shared hero (title rows, description, CTAs) + the core tech slider under the CTAs
+export interface PortfolioHeroSection extends HeroSection {
+  techSlider: PortfolioTechSlider;
+}
+
+export interface PortfolioFilter {
+  id: string;
+  label: string;
+}
+
+export interface PortfolioProjectCard {
+  // Case study URL slug (/portfolio/<slug>), as registered in pageData/portfolio/index.ts
+  slug: string;
+  title: string;
+  // Label shown on the card, e.g. "AI & Machine Learning"
+  category: string;
+  // PortfolioFilter ids the project appears under; "All Projects" always shows it
+  filterIds: string[];
+  description: string;
+  technologies: string[];
+  image: ImageOptionsInterface;
+}
+
+export interface PortfolioListingSection {
+  // Anchor the hero's "Explore Our Work" CTA scrolls to
+  id: string;
+  header: SectionHeader;
+  allProjectsLabel: string;
+  // Screen-reader name of the filter button group
+  filtersLabel: string;
+  // Filters with no matching project are not rendered
+  filters: PortfolioFilter[];
+  ctaLabel: string;
+  projects: PortfolioProjectCard[];
+}
+
+export interface PortfolioPageDataInterface {
+  metadata: Metadata;
+  hero: PortfolioHeroSection;
+  listing: PortfolioListingSection;
+  readyToScale: ReadyToScaleSectionDataInterface;
+  contactUs: ContactUsSectionInterface;
+}
+
+// ===============================
+// FAQ PAGE (/faq)
+// ===============================
+// "View full service / product details →" under a category's questions
+export interface FaqPageCategoryLink {
+  label: string;
+  href: string;
+}
+
+// One category: a filter tab, an <h2> and its questions. faqsItems are picked from faq.data.tsx with PickFaqItems
+export interface FaqPageCategory {
+  id: string;
+  label: string;
+  faqsItems: FaqCommonCardData[];
+  link: FaqPageCategoryLink;
+}
+
+export interface FaqPageListingSection {
+  id: string;
+  // Visible label of the search input
+  searchLabel: string;
+  searchPlaceholder: string;
+  // Screen-reader name of the filter tab group
+  filtersLabel: string;
+  allCategoriesLabel: string;
+  // Live-region text; "{count}" is replaced with the number of questions shown
+  resultsLabel: string;
+  emptyState: {
+    title: string;
+    description: string;
+    clearLabel: string;
+  };
+  categories: FaqPageCategory[];
+}
+
+export interface FaqPageDataInterface {
+  metadata: Metadata;
+  hero: HeroSection;
+  listing: FaqPageListingSection;
+  readyToScale: ReadyToScaleSectionDataInterface;
+}

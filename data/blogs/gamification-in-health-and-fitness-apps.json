@@ -58,7 +58,7 @@
             "dateModified": "2026-11-25T09:00:00+05:30",
             "author": {
               "@type": "Person",
-              "@id": "https://skyphr.com/#varun-patel",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
               "jobTitle": "CEO",
               "worksFor": {
@@ -79,19 +79,6 @@
             "articleSection": "Product Design",
             "keywords": "gamification in health and fitness apps, fitness app gamification, health app gamification, fitness app engagement, user retention, wellness app development",
             "inLanguage": "en"
-          },
-          {
-            "@type": "Organization",
-            "@id": "https://skyphr.com/#organization",
-            "name": "Skyphr",
-            "url": "https://skyphr.com",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://skyphr.com/favicon/android-chrome-512x512.png"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/company/skyphr/"
-            ]
           },
           {
             "@type": "BreadcrumbList",

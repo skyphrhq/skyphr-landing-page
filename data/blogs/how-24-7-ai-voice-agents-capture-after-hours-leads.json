@@ -55,13 +55,13 @@
             "dateModified": "2026-12-09",
             "author": {
               "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "Founder"
+              "jobTitle": "Founder",
+              "url": "https://skyphr.com/about-us"
             },
             "publisher": {
-              "@type": "Organization",
-              "name": "Skyphr",
-              "url": "https://skyphr.com"
+              "@id": "https://skyphr.com/#organization"
             },
             "mainEntityOfPage": "https://skyphr.com/blog/how-24-7-ai-voice-agents-capture-after-hours-leads",
             "keywords": "24/7 AI voice agent, AI voice agent for after hours calls, AI phone agent appointment booking, missed call recovery AI voice agent"

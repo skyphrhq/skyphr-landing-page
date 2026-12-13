@@ -61,76 +61,14 @@
               "name": "Bhavini Patel",
               "jobTitle": "Business Development Executive",
               "worksFor": {
-                "@type": "Organization",
-                "name": "Skyphr"
+                "@id": "https://skyphr.com/#organization"
               }
             },
             "publisher": {
-              "@type": "Organization",
-              "name": "Skyphr",
-              "url": "https://skyphr.com",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://skyphr.com/favicon/android-chrome-512x512.png",
-                "width": 512,
-                "height": 512
-              }
+              "@id": "https://skyphr.com/#organization"
             },
             "mainEntityOfPage": "https://skyphr.com/blog/application-modernization-success-stories-reduce-tech-debt",
             "keywords": "application modernization, reduce technical debt, tech debt reduction, legacy application modernization, software modernization case studies"
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is application modernization?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It is the process of updating existing software so it is easier to maintain, scale and change. It can mean upgrading frameworks, refactoring code, changing the architecture or moving to the cloud."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do we need to rewrite our app from scratch?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Rarely. Most successful projects improve what already exists in small steps. A full rewrite is slow and risky, and usually makes sense only when the current system cannot be saved."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How long does application modernization take?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It depends on the size of the app and how much debt it carries. A focused upgrade can take weeks, while large platforms take longer: GitHub's Rails upgrade took 18 months. Incremental work delivers value along the way."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Should we move to microservices?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Not always. Shopify kept a modular monolith, and Segment moved back from microservices. Choose the architecture that fits your team size and product, not the trend."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Will modernization disrupt our users?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It should not. With incremental releases, feature flags and good tests, changes go live gradually. GitHub shipped both of its Rails upgrades with no downtime."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can AI help reduce technical debt?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, especially for repetitive work like version upgrades. Amazon cut average Java upgrades from about 50 developer-days to a few hours. Human review and testing are still essential."
-                }
-              }
-            ]
           }
         ]
       }

@@ -57,20 +57,11 @@
           "name": "Bhavini Patel",
           "jobTitle": "Business Development Executive",
           "worksFor": {
-            "@type": "Organization",
-            "name": "Skyphr"
+            "@id": "https://skyphr.com/#organization"
           }
         },
         "publisher": {
-          "@type": "Organization",
-          "name": "Skyphr",
-          "url": "https://skyphr.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://skyphr.com/favicon/android-chrome-512x512.png",
-            "width": 512,
-            "height": 512
-          }
+          "@id": "https://skyphr.com/#organization"
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-01",

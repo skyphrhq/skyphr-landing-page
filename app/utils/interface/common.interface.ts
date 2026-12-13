@@ -6,8 +6,12 @@ import {
   CaseStudyStack,
   CookieConsentCategoryId,
   CookieConsentDataInterface,
+  FaqPageCategory,
   NavbarLinksInterface,
   NavFeaturedCard,
+  PortfolioProjectCard,
+  PortfolioTechnology,
+  PortfolioTechSlider,
   SkyAiChallengeCard,
   SkyAiChallengesSection,
   SkyAiLensCard,
@@ -757,5 +761,38 @@ export interface SkyVoiceSpotlightBookedTicketInterface {
 }
 
 export interface SkyVoiceSpotlightTypingInterface {
+  className?: string;
+}
+
+export interface PortfolioFilterButtonInterface {
+  label: string;
+  count: number;
+  isActive: boolean;
+  onClick: () => void;
+  className?: string;
+}
+
+export interface PortfolioProjectCardInterface {
+  data: PortfolioProjectCard;
+  ctaLabel: string;
+  className?: string;
+}
+
+export interface PortfolioTechSliderInterface {
+  data: PortfolioTechSlider;
+  className?: string;
+}
+
+export interface PortfolioTechSliderGroupInterface {
+  technologies: PortfolioTechnology[];
+  // The second copy that makes the loop seamless; hidden from screen readers
+  isClone?: boolean;
+}
+
+export interface FaqCategoryGroupInterface {
+  data: FaqPageCategory;
+  // Id of the open question ("<category id>:<question>"), shared by every group so only one answer is open on the page
+  openItemId: string | null;
+  onToggle: (itemId: string) => void;
   className?: string;
 }

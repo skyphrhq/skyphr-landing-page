@@ -1,4 +1,5 @@
 "use client";
+import { COMMON_SECTION_TITLE_FONT_SIZE } from "@/app/utils/constants/common.constant";
 import { CommonSectionHeaderInterface } from "@/app/utils/interface/common.interface";
 import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
@@ -17,7 +18,8 @@ function CommonSectionHeader({
   const titleRows = header?.title?.map((titleRow, rowIndex) => (
     <TitleRow
       className={twMerge(
-        "flex flex-wrap items-center justify-center gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[50px] 2xl:text-[58px] font-bold",
+        "flex flex-wrap items-center justify-center gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) font-bold",
+        COMMON_SECTION_TITLE_FONT_SIZE,
         headerParentClass,
       )}
       key={rowIndex}>
@@ -30,6 +32,7 @@ function CommonSectionHeader({
                 "font-instrument-sans reveal-text-animation",
                 chunk?.variant === "italic" &&
                   "italic! font-bold! font-playfair-display text-(--cta-button-background) px-[0.2em] -mx-[0.2em]",
+                chunk?.variant === "brand" && "font-bold! font-playfair-display text-(--cta-button-background)",
                 chunk?.classNames,
               )}>
               {chunk.text.trim()}

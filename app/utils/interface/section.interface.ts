@@ -5,6 +5,9 @@ import type {
   CaseStudyCardSection,
   CaseStudyHeroSection,
   CaseStudyResultsSection,
+  FaqPageListingSection,
+  PortfolioHeroSection,
+  PortfolioListingSection,
   SkyAiBuiltBySection,
   SkyAiChallengesSection,
   SkyAiHeroSection,
@@ -282,5 +285,25 @@ export interface CaseStudyImpactSectionInterface {
 
 export interface OurProductsSectionInterface {
   data: OurProductsSection;
+  classNames?: string;
+}
+
+export interface PortfolioHeroSectionInterface {
+  data: PortfolioHeroSection;
+  classNames?: string;
+}
+
+export interface PortfolioListingSectionInterface {
+  data: PortfolioListingSection;
+  classNames?: string;
+}
+
+export interface FaqHeroSectionInterface {
+  data: HeroSection;
+  classNames?: string;
+}
+
+export interface FaqListingSectionInterface {
+  data: FaqPageListingSection;
   classNames?: string;
 }

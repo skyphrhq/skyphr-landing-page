@@ -83,10 +83,6 @@ Our developers build, test, and deploy secure, scalable software solutions using
 
 After launch, we continue improving your product through performance optimization, feature enhancements, AI integrations, and ongoing technical support.
 
-## Trusted by Clients Worldwide
-
-Businesses across Europe, North America, and global markets trust Skyphr to deliver scalable software products, SaaS platforms, and AI-powered solutions that drive measurable growth.
-
 ## Our Products
 
 Our AI voice calling agent that handles your business calls 24/7.

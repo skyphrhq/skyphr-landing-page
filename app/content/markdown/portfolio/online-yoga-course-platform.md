@@ -1,46 +1,54 @@
 ---
 title: "Online Yoga Course Platform Case Study | Skyphr"
-description: "Skyphr designed and engineered a mobile-first online course platform for an independent yoga educator. Video courses, free practice, downloadable programs and one-on-one consultations now live in one product."
+description: "Skyphr built a custom online yoga course platform for Kratika Saraswat, with course sales, protected video streaming, Razorpay payments and student management."
 ---
 
-# A Course Platform That Turns Followers into Students
+# A Custom E-Learning Platform That Turns Followers into Students
 
-Skyphr designed and engineered a mobile-first online course platform for an independent yoga educator. Video courses, free practice, downloadable programs and one-on-one consultations now live in one product.
+Skyphr designed and developed a custom online yoga course platform for Kratika Saraswat, transforming her independent teaching business into a complete digital learning experience. The platform combines online course sales, protected video streaming, downloadable PDF programmes, automated Razorpay payments, and student management in one scalable product.
 
 ## Project Info
 
-- **Client:** Kratika Saraswat
-- **Industry:** Health & Wellness, E-Learning
-- **Services:** UI/UX Design, Web Development
-- **Platform:** Mobile-first web
+- **Product:** Custom Online Course Platform
+- **Industry:** Wellness & E-Learning
+- **Services:** UI/UX Design, Web Development, LMS Development
+- **Platform:** Web, Mobile Web
+- **Technology:** Next.js, Node.js, React, PostgreSQL
 
-## The Brief
+## Building an Independent Online Learning Platform
 
-The instructor had an engaged audience but no product of her own. Her teaching was spread across a video channel, social media and a booking link, with no single place to learn, buy and practise.
+Kratika Saraswat wanted to transform her independent yoga teaching business into a digital learning platform. Skyphr developed a custom e-learning solution that brings course discovery, online payments, protected lessons, and student management together under one brand.
 
-- **Own the student journey:** Move discovery, purchase and learning off third-party platforms into one branded product.
-- **Win beginners’ trust:** Let new students meet the teacher and try her style before they spend anything.
-- **Grow without a rebuild:** Support new courses, programs and offers on the same foundation as the catalogue expands.
+- **Own the student journey:** Move course discovery, purchases, and learning experiences from disconnected third-party services into one brand-owned platform, giving the instructor complete control over student relationships and digital course delivery.
+- **Direct Course Monetization:** Create an independent online course platform where students can purchase yoga programmes and downloadable PDF resources directly, without relying on third-party marketplaces or fragmented payment experiences.
+- **Protect Premium Content:** Prevent unauthorised sharing of paid yoga lessons through secure video streaming, signed playback URLs, and verified student access, ensuring that premium learning content remains available to enrolled students.
+- **Improve Student Engagement:** Build a structured learning experience with dedicated course pages, organised lessons, student dashboards, and progress tracking, helping beginners discover programmes and maintain consistency throughout their yoga practice.
+- **Simplify Course Management:** Provide the instructor with a dedicated administration dashboard to create courses, organise lessons, upload videos, manage PDF programmes, update affiliate products, and monitor student enrolments independently.
+- **Build for Future Growth:** Develop a scalable custom e-learning platform that supports additional video courses, digital products, affiliate recommendations, and consultation bookings without requiring a complete platform redevelopment.
 
-## Where Students Were Getting Lost
+## Challenges with Disconnected Learning Experiences
 
-Every hand-off between services was a chance to lose a beginner.
+The existing learning journey involved multiple platforms for discovering courses, making payments, accessing lessons, and contacting the instructor. A centralised online learning platform was needed to simplify these experiences and improve student engagement.
 
-- **Scattered channels:** Free videos, feedback and bookings sat on separate services with no shared home.
-- **No way to sell directly:** There was no catalogue, checkout or protected area to deliver paid lessons.
-- **A long purchase path:** Several redirects separated watching a video from buying a course.
-- **Low trust on mobile:** Beginners arriving on phones had little reason to trust a new teacher.
+- **Scattered Channels:** Course videos, social media content, feedback, and consultation bookings were spread across separate platforms, making it difficult for students to discover programmes and manage their learning journey in one place.
+- **No Direct Course Sales:** There was no unified course catalogue or automated checkout experience. Students needed a straightforward way to purchase yoga programmes and digital resources directly from the instructor.
+- **Complicated Enrolment:** Purchases and course access were handled through disconnected experiences, creating unnecessary steps between payment and learning. Automated enrolment was essential for delivering purchased courses seamlessly.
+- **Unprotected Video Content:** Sharing unlisted video links or downloadable files created risks of unauthorised distribution. Paid yoga lessons required protected video streaming to keep course content accessible to enrolled students.
+- **Limited Student Engagement:** Without structured lessons, progress tracking, and a dedicated student dashboard, learners lacked a consistent way to follow programmes and resume their practice across devices.
+- **Manual Course Management:** The instructor needed an independent administration system to manage courses, videos, PDF programmes, student records, affiliate products, and revenue without depending on developers.
 
-## Inside the Product
+## Inside the Custom Online Learning Platform
 
-Six modules take a visitor from discovery to practice inside one consistent product.
+We developed a connected e-learning ecosystem with dedicated modules for course discovery, student management, digital product sales, and protected content delivery, creating a consistent learning experience across desktop and mobile devices.
 
-- **Course pages:** Curriculum, lesson count, session length and ratings in one scannable view, with a single enrol action.
-- **Enrolment & student area:** Login returns students to the course they chose; lessons stream on any device.
-- **Free practice hub:** Beginner routines from the instructor’s video channel as a no-risk first step.
-- **Consultation booking:** One-on-one sessions booked from the platform, with goals and health considerations shared upfront.
-- **Programs & product shelf:** Downloadable PDF programs and recommended products add revenue beyond video.
-- **Trust & social proof:** Instructor story, teaching principles and student testimonials placed where decisions happen.
+- **Course Pages & Catalogue:** A structured online course catalogue presents yoga programmes through dedicated pages featuring lesson curriculums, session counts, duration, difficulty levels, and preview videos, helping students understand each programme before making a purchase.
+- **Student Dashboard:** A personalised learning dashboard gives students access to purchased courses, downloadable programmes, and account information, creating a centralised space to manage their online learning experience.
+- **Lesson Progress Tracking:** Students can track completed lessons and resume their yoga sessions from where they stopped. This functionality creates a more organised learning journey across mobile and desktop devices.
+- **Free Practice Hub:** A dedicated free practice section introduces beginners to the instructor's teaching approach through accessible video content, helping visitors explore yoga lessons before enrolling in paid programmes.
+- **Consultation Booking:** An integrated consultation experience allows students to discover and book one-on-one sessions with the instructor, bringing personalised guidance and online course purchases into the same digital platform.
+- **Digital PDF Store:** The platform supports downloadable yoga guides, printable programmes, and routine planners, allowing the instructor to sell digital learning resources alongside video-based courses.
+- **Affiliate Product Shelf:** A curated product section showcases recommended yoga mats, blocks, and practice accessories with outbound affiliate tracking, creating additional product discovery opportunities within the platform.
+- **Reviews & Social Proof:** Student testimonials, ratings, and verified course reviews help visitors evaluate programmes before purchasing, creating a transparent experience that builds confidence in the instructor and her courses.
 
 ## How the E-Learning Platform Works
 

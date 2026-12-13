@@ -23,22 +23,22 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
   metadata: {
     title: "Online Yoga Course Platform Case Study | Skyphr",
     description:
-      "Skyphr designed and engineered a mobile-first online course platform for an independent yoga educator. Video courses, free practice, downloadable programs and one-on-one consultations now live in one product.",
+      "Skyphr built a custom online yoga course platform for Kratika Saraswat, with course sales, protected video streaming, Razorpay payments and student management.",
     openGraph: {
       title: "Online Yoga Course Platform Case Study | Skyphr",
       description:
-        "Skyphr designed and engineered a mobile-first online course platform for an independent yoga educator. Video courses, free practice, downloadable programs and one-on-one consultations now live in one product.",
-      images: "/og-image/home-page.png",
+        "Skyphr built a custom online yoga course platform for Kratika Saraswat, with course sales, protected video streaming, Razorpay payments and student management.",
+      images: "/og-image/online-yoga-course-platform.png",
       type: "website",
     },
     twitter: {
       title: "Online Yoga Course Platform Case Study | Skyphr",
       description:
-        "Skyphr designed and engineered a mobile-first online course platform for an independent yoga educator. Video courses, free practice, downloadable programs and one-on-one consultations now live in one product.",
+        "Skyphr built a custom online yoga course platform for Kratika Saraswat, with course sales, protected video streaming, Razorpay payments and student management.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",
-      images: "/og-image/home-page.png",
+      images: "/og-image/online-yoga-course-platform.png",
     },
     alternates: {
       canonical: `${SITE_BASE_URL}/portfolio/online-yoga-course-platform`,

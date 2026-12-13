@@ -1,5 +1,6 @@
 import JsonLd from "@/app/components/JsonLd";
 import { CASE_STUDY_PAGE_DATA_BY_SLUG, getCaseStudyPageData } from "@/app/content/pageContent/pageData/portfolio";
+import { PORTFOLIO_PAGE_DATA } from "@/app/content/pageContent/pageData/portfolio.data";
 import CaseStudyArchitectureSection from "@/app/screens/caseStudyArchitectureSection";
 import CaseStudyCardGridSection from "@/app/screens/caseStudyCardGridSection";
 import CaseStudyHeroSection from "@/app/screens/caseStudyHeroSection";
@@ -13,8 +14,10 @@ import { normalizePageMetadata } from "@/app/utils/seo/metadata";
 import {
   compactSchemas,
   generateBreadcrumbSchema,
+  generateCaseStudySchema,
   generateFaqSchema,
   generateWebPageSchema,
+  getSchemaName,
 } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -55,13 +58,23 @@ async function CaseStudyPage({ params }: CaseStudyPageProps) {
   const path = `/portfolio/${slug}`;
   const title = typeof caseStudyData.metadata.title === "string" ? caseStudyData.metadata.title : "Case Study | Skyphr";
   const description = caseStudyData.metadata.description ?? "";
-  // No /portfolio listing page yet, so the breadcrumb goes straight from Home to the case study
+  // One name per case study: the /portfolio card title, so the breadcrumb, the CreativeWork and the /portfolio ItemList agree
+  const listingProject = PORTFOLIO_PAGE_DATA.listing.projects.find((project) => project.slug === slug);
+  const caseStudyName = listingProject?.title ?? getSchemaName(title);
   const schemas = compactSchemas([
     generateWebPageSchema({ title, description, path }),
+    generateCaseStudySchema({
+      name: caseStudyName,
+      description,
+      path,
+      image: listingProject?.image.imagePath.src ?? "/og-image/home-page.png",
+      keywords: listingProject?.technologies,
+    }),
     caseStudyData.faq ? generateFaqSchema(caseStudyData.faq.faqsItems) : null,
     generateBreadcrumbSchema([
       { name: "Home", path: "/" },
-      { name: title.replace(/\s\|\sSkyphr$/, ""), path },
+      { name: "Portfolio", path: "/portfolio" },
+      { name: caseStudyName, path },
     ]),
   ]);
 
