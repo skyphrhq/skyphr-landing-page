@@ -78,8 +78,8 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
     heroImage: {
       imagePath: GlimpsHeroImage,
       alt: "AI-powered event photo sharing platform with facial recognition and liveness verification",
-      width: 2480,
-      height: 1200,
+      width: 1900,
+      height: 997,
     },
   },
   brief: {

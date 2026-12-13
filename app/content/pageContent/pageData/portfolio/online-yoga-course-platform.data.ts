@@ -67,8 +67,8 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
     heroImage: {
       imagePath: OnlineYogaCoursePlatformHeroImage,
       alt: "A Custom E-Learning Platform That Turns Followers into Students",
-      width: 2480,
-      height: 1200,
+      width: 1900,
+      height: 997,
     },
     projectInfo: {
       title: "Project Info",

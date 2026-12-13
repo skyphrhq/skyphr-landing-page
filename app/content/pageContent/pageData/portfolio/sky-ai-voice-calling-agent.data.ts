@@ -73,8 +73,8 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
     heroImage: {
       imagePath: SkyAiVoiceAgentHeroImage,
       alt: "Sky AI Voice Agent Case Study Hero Image",
-      width: 2480,
-      height: 1200,
+       width: 1900,
+      height: 997,
     },
   },
   brief: {
