@@ -83,9 +83,17 @@ Our developers build, test, and deploy secure, scalable software solutions using
 
 After launch, we continue improving your product through performance optimization, feature enhancements, AI integrations, and ongoing technical support.
 
-## Trusted by Clients Worldwide
+## Our Products
 
-Businesses across Europe, North America, and global markets trust Skyphr to deliver scalable software products, SaaS platforms, and AI-powered solutions that drive measurable growth.
+Our AI voice calling agent that handles your business calls 24/7.
+
+### Every Call Answered. Even When You Can't.
+
+Sky is the AI voice agent built by Skyphr to handle business phone calls 24/7. It answers callers in real time, understands what they need, answers approved questions, qualifies leads, books appointments, and saves every important call detail for your team.
+
+- [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
+- Try Sky: 022 6423 2076
+- [See how Sky works](/ai-voice-agent)
 
 ## Got Questions? We've Got Answers
 

@@ -48,11 +48,20 @@ For LLMs and AI agents, this file summarizes the public Skyphr website and point
 - [About Skyphr](https://skyphr.com/about-us): Company positioning, values, featured work, testimonials, and founder information.
 - [Services](https://skyphr.com/services): Service navigation page for Skyphr's core service offerings.
 - [Hire](https://skyphr.com/hire): Specialist hiring navigation page for developers, designers, and digital product experts.
+- [Portfolio](https://skyphr.com/portfolio): Selected AI, SaaS and custom software projects with links to each case study, plus the technology stack Skyphr builds with.
 - [Blog](https://skyphr.com/blog): Public insights about product development, engineering, AI, and modern web technology.
+- [FAQ](https://skyphr.com/faq): Answers to common questions about working with Skyphr (engagement models, NDAs, support), the Sky AI voice agent, custom AI, web and SaaS development, and hiring developers.
 - [Contact](https://skyphr.com/contact): Project inquiry and consultation page.
 - [Privacy Policy](https://skyphr.com/privacy-policy): Privacy and policy information.
 - [Sitemap](https://skyphr.com/sitemap): Human-readable sitemap.
 - [404 Page](https://skyphr.com/404): Not-found page.
+
+## Case Studies
+
+- [Glimps – AI Event Photo Matching Platform](https://skyphr.com/portfolio/glimps-ai-event-photo-delivery): AI event photo sharing platform (in development) using AWS Rekognition facial recognition, liveness verification and a serverless AWS architecture.
+- [Sky – AI Voice Calling Agent](https://skyphr.com/portfolio/sky-ai-voice-calling-agent): Skyphr's in-house multi-tenant AI voice agent built with FastAPI, Plivo, VideoSDK and OpenAI that answers inbound calls, qualifies leads and books appointments.
+- [Online Yoga Course Platform](https://skyphr.com/portfolio/online-yoga-course-platform): Custom e-learning platform for yoga educator Kratika Saraswat with course sales, protected video streaming, Razorpay payments and student management.
+- [SS Consultants UK – Lead Generation Website](https://skyphr.com/portfolio/ss-consultants-uk-cms-website): Next.js and Payload CMS website for a UK heating services company with a multi-step boiler quote form and SMS-verified leads.
 
 ## Services
 

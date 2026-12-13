@@ -5,6 +5,7 @@ import {
 } from "@/app/content/pageContent/common.data";
 import { HOME_PAGE_FAQ_DATA } from "@/app/content/pageContent/faq.data";
 import { OUR_PROCESS_DATA } from "@/app/content/pageContent/ourProcess.data";
+import { AI_VOICE_AGENT_PAGE_DATA } from "@/app/content/pageContent/pageData/aiVoiceAgent.data";
 import { CLIENT_TESTIMONIAL_DATA } from "@/app/content/pageContent/testimonial.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { CommonPageDataInterface, ContactUsSectionInterface } from "@/app/utils/interface/page.interface";
@@ -163,6 +164,34 @@ export const HOME_PAGE_DATA: CommonPageDataInterface = {
     clientsFeedback: CLIENT_TESTIMONIAL_DATA,
   },
 
+  ourProducts: {
+    header: {
+      title: [
+        [
+          { text: "AI", variant: "italic" },
+          { text: "Voice", variant: "italic" },
+          { text: "Agent" },
+          { text: "for" },
+          { text: "Smarter" },
+        ],
+        [{ text: "Business" }, { text: "Communication" }],
+      ],
+      description: [[{ text: "Meet Sky, an AI-powered voice calling agent that answers business calls 24/7, handles customer enquiries, qualifies leads, and books appointments through natural, automated conversations." }]],
+    },
+    // Every string comes from the /ai-voice-agent page data (and the navbar "Meet Sky" card), so edit it there
+    skySpotlight: {
+      title: AI_VOICE_AGENT_PAGE_DATA.hero.header.title,
+      description: AI_VOICE_AGENT_PAGE_DATA.hero.header.description?.[0]?.[0]?.text ?? "",
+      ctas: AI_VOICE_AGENT_PAGE_DATA.hero.ctas ?? [],
+      pageLink: { label: "See how Sky works", href: "/ai-voice-agent" },
+      liveLabel: AI_VOICE_AGENT_PAGE_DATA.hero.console.statusLabels.live,
+      sky: AI_VOICE_AGENT_PAGE_DATA.hero.console.sky,
+      caller: AI_VOICE_AGENT_PAGE_DATA.hero.console.caller,
+      // The booking half of the English demo call ("Could I speak to someone this week?" → "Done.")
+      script: AI_VOICE_AGENT_PAGE_DATA.hero.console.languages.options[0].script.slice(2),
+      booked: AI_VOICE_AGENT_PAGE_DATA.hero.console.languages.options[0].booked,
+    },
+  },
   faq: {
     header: {
       title: [

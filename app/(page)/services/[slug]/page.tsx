@@ -21,6 +21,7 @@ import {
   generateFaqSchema,
   generateServiceSchema,
   generateWebPageSchema,
+  getSchemaName,
 } from "@/app/utils/seo/schema";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -76,7 +77,7 @@ async function ServicesPage({ params }: HireFromSkyphrProps) {
     generateBreadcrumbSchema([
       { name: "Home", path: "/" },
       { name: "Services", path: "/services" },
-      { name: metadataTitle.replace(/\s\|\sSkyphr$/, ""), path: `/services/${slug}` },
+      { name: getSchemaName(metadataTitle), path: `/services/${slug}` },
     ]),
   ]);
 

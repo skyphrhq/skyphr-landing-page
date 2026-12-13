@@ -43,19 +43,19 @@ function AiVoiceAgentPage() {
       id: "https://skyphr.com/ai-voice-agent#software",
       name: "Sky",
       alternateName: "Sky AI Voice Agent",
+      // Keep in step with the page: inLanguage = the demo's language options in aiVoiceAgent.data.ts (hero.console.languages)
       description:
-        "Multilingual AI voice agent supporting English, Hindi, and Gujarati for 24/7 call answering, lead qualification, appointment booking, CRM integration, and call transcription.",
+        "Multilingual AI voice agent for 24/7 call answering, lead qualification, appointment booking, message taking and call transcription.",
       url: "https://skyphr.com/ai-voice-agent",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Cloud-based (SaaS)",
-      offerUrl: "https://cal.com/skyphr/sky-demo",
-      inLanguage: ["en", "hi", "gu"],
+      inLanguage: ["en", "hi", "es", "fr", "de"],
       featureList: [
         "24/7 AI call answering",
-        "Multilingual support (English, Hindi, Gujarati)",
+        "Multilingual support",
         "Lead qualification",
         "Appointment booking",
-        "CRM integration",
+        "Message taking for staff",
         "Call transcription",
       ],
     }),
@@ -108,9 +108,14 @@ function AiVoiceAgentPage() {
           <p className="font-instrument-sans text-base md:text-lg font-medium text-(--text-main-color)">
             Want to learn how businesses deploy AI voice agents in production?
           </p>
-          <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/blog/ai-voice-agent-for-business">
-            Read Our AI Voice Agent Guide
-          </CTAButton>
+          <div className="flex flex-wrap gap-3">
+            <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/portfolio/sky-ai-voice-calling-agent">
+              See the Case Study
+            </CTAButton>
+            <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/blog/ai-voice-agent-for-business">
+              Read Our AI Voice Agent Guide
+            </CTAButton>
+          </div>
         </div>
       </section>
       {AI_VOICE_AGENT_PAGE_DATA?.faq && (

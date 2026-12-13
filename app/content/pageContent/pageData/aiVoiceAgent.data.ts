@@ -62,7 +62,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       description: [
         [
           {
-            text: "Sky is the AI voice agent built by Skyphr to handle business phone calls 24/7. It answers callers in real time, understands what they need, answers approved questions, qualifies leads, books appointments, and saves every important call detail for your team.",
+            text: "Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.",
           },
         ],
       ],

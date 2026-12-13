@@ -17,6 +17,7 @@ const FeaturedWorks = dynamic(() => import("@/app/screens/common/featuredWorks")
 const AboutSection = dynamic(() => import("@/app/screens/aboutSection"));
 const OurServiceSection = dynamic(() => import("@/app/screens/common/ourServiceSection"));
 const OurProcessSection = dynamic(() => import("@/app/screens/common/ourProcessSection"));
+const OurProductsSection = dynamic(() => import("@/app/screens/ourProductsSection"));
 const FrequentlyAskedQuestions = dynamic(() => import("@/app/screens/common/frequentlyAskedQuestions"));
 const OurInsightsSection = dynamic(() => import("@/app/screens/common/ourInsightsSection"));
 const ReadyToScaleSection = dynamic(() => import("@/app/screens/readyToScaleSection"));
@@ -68,6 +69,11 @@ export default function Home() {
           <OurServiceSection data={HOME_PAGE_DATA.services} />
         </section>
       )}
+      {HOME_PAGE_DATA?.ourProducts && (
+        <section className="w-full h-auto">
+          <OurProductsSection data={HOME_PAGE_DATA.ourProducts} classNames="pb-0! md:pb-0! xl:pb-0!" />
+        </section>
+      )}
       {HOME_PAGE_DATA?.process && (
         <section className="w-full h-auto">
           <OurProcessSection data={HOME_PAGE_DATA.process} classNames="pb-0! md:pb-0! xl:pb-0!" />
@@ -78,6 +84,7 @@ export default function Home() {
           <ClientTestimonial classNames="py-0! md:py-0! xl:py-0!" data={HOME_PAGE_DATA.testimonials} />
         </section>
       )} */}
+
       {HOME_PAGE_DATA?.faq && (
         <section className="w-full h-auto overflow-hidden">
           <FrequentlyAskedQuestions data={HOME_PAGE_DATA.faq} />

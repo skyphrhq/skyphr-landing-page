@@ -1,9 +1,17 @@
 import {
   BlogPostData,
+  CaseStudyCard,
+  CaseStudyKeyResult,
+  CaseStudyProjectInfo,
+  CaseStudyStack,
   CookieConsentCategoryId,
   CookieConsentDataInterface,
+  FaqPageCategory,
   NavbarLinksInterface,
   NavFeaturedCard,
+  PortfolioProjectCard,
+  PortfolioTechnology,
+  PortfolioTechSlider,
   SkyAiChallengeCard,
   SkyAiChallengesSection,
   SkyAiLensCard,
@@ -23,6 +31,7 @@ import {
   SkyVoiceParticipant,
   SkyVoiceScriptLine,
   SkyVoiceSpeaker,
+  SkyVoiceSpotlight,
   SkyVoiceWhoForSection,
 } from "@/app/utils/interface/data.interface";
 import {
@@ -656,5 +665,134 @@ export interface SkyVoiceDemoVideoInterface {
   data: VideoOptionsInterface;
   pauseLabel: string;
   playLabel: string;
+  className?: string;
+}
+
+// Left-aligned <h2> + description used by every case study section below the hero
+export interface CaseStudySectionHeaderInterface {
+  header: SectionHeader;
+  className?: string;
+  headerParentClass?: string;
+  descriptionClass?: string;
+  // Render all title rows as lines of a single <h2> (default: one <h2> per row)
+  isSingleHeading?: boolean;
+  h2ParentClass?: string;
+}
+
+export interface CaseStudyInfoCardInterface {
+  data: CaseStudyCard;
+  className?: string;
+}
+
+export interface CaseStudyKeyResultCardInterface {
+  data: CaseStudyKeyResult;
+  className?: string;
+}
+
+export interface CaseStudyProjectInfoCardInterface {
+  data: CaseStudyProjectInfo;
+  className?: string;
+}
+
+export interface CaseStudyStackCardInterface {
+  data: CaseStudyStack;
+  className?: string;
+}
+
+// One step of the "How It Fits Together" flow; `isLast` hides the connector under the last node
+export interface CaseStudyFlowStepCardInterface {
+  data: CaseStudyCard;
+  index: number;
+  isLast?: boolean;
+  className?: string;
+}
+
+export interface CaseStudyOutcomeCardInterface {
+  data: CaseStudyCard;
+  index: number;
+  className?: string;
+}
+
+export interface CaseStudyIconCardInterface {
+  data: CaseStudyCard;
+  index: number;
+  theme?: "LIGHT" | "DARK";
+  className?: string;
+}
+
+// One step of the Development Approach timeline; `side` puts the card left or right of the centre line on desktop
+export interface CaseStudyTimelineStepCardInterface {
+  data: CaseStudyCard;
+  index: number;
+  side: "LEFT" | "RIGHT";
+  className?: string;
+}
+
+// Business Impact bento card; `isFeatured` is the large brand-blue card
+export interface CaseStudyImpactCardInterface {
+  data: CaseStudyCard;
+  index: number;
+  isFeatured?: boolean;
+  className?: string;
+}
+
+// Home "Our Products": the live Sky voice agent card
+export interface SkyVoiceSpotlightCardInterface {
+  data: SkyVoiceSpotlight;
+  className?: string;
+}
+
+// Orb with ripple rings and wave bars at the top of the spotlight's call panel
+export interface SkyVoiceSpotlightOrbInterface {
+  sky: SkyVoiceParticipant;
+  liveLabel: string;
+  className?: string;
+}
+
+export interface SkyVoiceSpotlightBubbleInterface {
+  line: SkyVoiceScriptLine;
+  name: string;
+  className?: string;
+}
+
+export interface SkyVoiceSpotlightBookedTicketInterface {
+  data: SkyVoiceSpotlight["booked"];
+  className?: string;
+}
+
+export interface SkyVoiceSpotlightTypingInterface {
+  className?: string;
+}
+
+export interface PortfolioFilterButtonInterface {
+  label: string;
+  count: number;
+  isActive: boolean;
+  onClick: () => void;
+  className?: string;
+}
+
+export interface PortfolioProjectCardInterface {
+  data: PortfolioProjectCard;
+  ctaLabel: string;
+  className?: string;
+}
+
+export interface PortfolioTechSliderInterface {
+  data: PortfolioTechSlider;
+  className?: string;
+}
+
+export interface PortfolioTechSliderGroupInterface {
+  technologies: PortfolioTechnology[];
+  // The second copy that makes the loop seamless; hidden from screen readers
+  isClone?: boolean;
+}
+
+export interface FaqCategoryGroupInterface {
+  data: FaqPageCategory;
+  // Id of the open question ("<category id>:<question>"), shared by every group so only one answer is open on the page
+  openItemId: string | null;
+  onToggle: (itemId: string) => void;
   className?: string;
 }

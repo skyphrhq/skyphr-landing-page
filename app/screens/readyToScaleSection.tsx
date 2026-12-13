@@ -74,7 +74,7 @@ function ReadyToScaleSection({ data, classNames, headingSize = "DEFAULT" }: Read
               ))}
             </div>
 
-            <div className="w-full flex items-center justify-center gap-6 max-w-xl mx-auto pt-10">
+            <div className="w-full flex flex-wrap items-center justify-center gap-4 sm:gap-6 max-w-xl mx-auto pt-10">
               {data?.ctas?.map((button, index) => (
                 <CTAButton
                   key={index}

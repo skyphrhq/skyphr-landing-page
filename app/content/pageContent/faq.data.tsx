@@ -41,6 +41,17 @@ export const FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
+    question: "Who owns the source code and intellectual property after the project is completed?",
+    answer: (
+      <p>
+        Upon full payment of the agreed project milestones,{" "}
+        <span className="font-semibold">100% of the custom source code, design assets, and intellectual property</span>{" "}
+        created for your project are transferred directly to you. We transfer all repositories, cloud credentials, and
+        documentation so your team has complete ownership with <span className="font-semibold">zero vendor lock-in</span>.
+      </p>
+    ),
+  },
+  {
     question: "How much does a project cost?",
     answer: (
       <p>
@@ -1574,6 +1585,303 @@ export const ENTERPRISE_APP_DEVELOPMENT_FAQ_DATA: FaqCommonCardData[] = [
     answer: (
       <p>
         Yes. We can continue supporting, maintaining, optimizing, and scaling enterprise applications as business requirements evolve.
+      </p>
+    ),
+  },
+];
+export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What type of platform did Skyphr build for Kratika Yoga?",
+    answer: (
+      <p>
+        Skyphr developed a custom e-learning platform combining online yoga courses, protected video streaming, downloadable PDF programmes, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
+      </p>
+    ),
+  },
+  {
+    question: "Why choose custom LMS development instead of a course marketplace?",
+    answer: (
+      <p>
+        Custom LMS development provides greater control over branding, student relationships, course management, and payment experiences. It also gives independent educators more ownership over their digital learning business.
+      </p>
+    ),
+  },
+  {
+    question: "How are paid yoga course videos protected?",
+    answer: (
+      <p>
+        Cloudflare Stream uses signed, time-limited HLS playback tokens. The Node.js backend verifies student authentication and enrolment before generating playback access, helping prevent unauthorised video viewing and link sharing.
+      </p>
+    ),
+  },
+  {
+    question: "Does the platform support UPI payments?",
+    answer: (
+      <p>
+        Yes. Razorpay Checkout supports UPI, debit and credit cards, net banking, and other supported payment methods, while server-side webhook verification connects successful transactions with automated course enrolment.
+      </p>
+    ),
+  },
+  {
+    question: "Can students track their course progress?",
+    answer: (
+      <p>
+        Yes. The student learning portal tracks completed lessons and provides access to enrolled programmes, allowing students to resume their yoga practice across desktop and mobile devices.
+      </p>
+    ),
+  },
+  {
+    question: "Can the instructor manage courses independently?",
+    answer: (
+      <p>
+        Yes. The custom instructor dashboard supports course creation, lesson organisation, video uploads, PDF management, affiliate products, and learner and revenue monitoring without requiring routine developer assistance.
+      </p>
+    ),
+  },
+  {
+    question: "What technologies power the platform?",
+    answer: (
+      <p>
+        The platform uses Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma ORM, and Tailwind CSS, alongside Razorpay for payments, Cloudflare Stream for video delivery, and Cloudinary for media management.
+      </p>
+    ),
+  },
+  {
+    question: "Can this LMS architecture be used for other industries?",
+    answer: (
+      <p>
+        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organisations that want to sell and deliver digital learning programmes.
+      </p>
+    ),
+  },
+];
+export const SS_CONSULTANTS_UK_CMS_WEBSITE_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What technologies were used to build the SS Consultants UK website?",
+    answer: (
+      <p>
+        Skyphr used Next.js 16, React 19, TypeScript, Payload CMS 3 and PostgreSQL. The website also integrates Twilio, Ideal Postcodes, Resend and Cloudflare R2 for its quote workflow, notifications and media delivery.
+      </p>
+    ),
+  },
+  {
+    question: "Why was Payload CMS selected for this project?",
+    answer: (
+      <p>
+        Payload CMS provides a flexible content management system within the Next.js and TypeScript ecosystem. It allows the client to manage service pages, FAQs, testimonials, galleries and website settings through a central dashboard.
+      </p>
+    ),
+  },
+  {
+    question: "How does the boiler quote form work?",
+    answer: (
+      <p>
+        The multi-step form collects property and boiler information, uses Ideal Postcodes for UK address lookup and requires the customer to verify their mobile number through a Twilio SMS passcode before submission.
+      </p>
+    ),
+  },
+  {
+    question: "How does the website support local SEO?",
+    answer: (
+      <p>
+        The website includes dedicated pages for six heating services, along with dynamic metadata, canonical URLs, contextual FAQs and XML sitemap functionality. These elements create a technical and content foundation for local search visibility.
+      </p>
+    ),
+  },
+  {
+    question: "Can the client update website content without a developer?",
+    answer: (
+      <p>
+        Yes. The Payload CMS dashboard allows the internal team to edit service information, pricing callouts, FAQs, customer testimonials, installation photos and global website settings.
+      </p>
+    ),
+  },
+  {
+    question: "How are customer enquiries managed?",
+    answer: (
+      <p>
+        Quote submissions and general enquiries are stored through the CMS workflow. Staff can review the submitted details and update each lead&apos;s status through New, Contacted and Closed.
+      </p>
+    ),
+  },
+  {
+    question: "Why use Next.js for a lead generation website?",
+    answer: (
+      <p>
+        Next.js supports reusable page components, pre-rendered content, dynamic metadata and performance-focused frontend development. These capabilities make it suitable for scalable marketing and lead generation websites.
+      </p>
+    ),
+  },
+  {
+    question: "Which heating services are included on the website?",
+    answer: (
+      <p>
+        The website includes dedicated pages for boiler installation, boiler servicing, boiler repairs, underfloor heating, powerflushing and central heating systems.
+      </p>
+    ),
+  },
+];
+export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What is the Sky AI Voice Agent?",
+    answer: (
+      <p>
+        Sky is an AI voice calling platform built by Skyphr. It acts as an autonomous phone receptionist for inbound business calls, helping answer enquiries, qualify leads, manage appointments and transfer callers to human staff when required.
+      </p>
+    ),
+  },
+  {
+    question: "How does an AI voice agent handle inbound business calls?",
+    answer: (
+      <p>
+        An AI voice agent connects a telephone call to a real-time voice processing workflow. In Sky, Plivo handles telephony routing and VideoSDK supports the real-time voice pipeline, allowing the system to interact with callers through conversation.
+      </p>
+    ),
+  },
+  {
+    question: "Can Sky qualify leads automatically?",
+    answer: (
+      <p>
+        Yes. Sky uses OpenAI-powered structured extraction to process completed call transcripts and identify available lead information, including caller name, phone number, email, company, project scope and budget.
+      </p>
+    ),
+  },
+  {
+    question: "Can the AI receptionist book appointments during a call?",
+    answer: (
+      <p>
+        Yes. Sky integrates with Cal.com to check live availability and support appointment booking, rescheduling and cancellation during the call. HMAC-verified webhooks help synchronise booking updates with the platform.
+      </p>
+    ),
+  },
+  {
+    question: "Can an AI voice agent transfer a call to a human?",
+    answer: (
+      <p>
+        Yes. Sky supports live warm call transfers. When a caller requests a team member or a configured escalation condition applies, the system can transfer the active call to a human phone line with relevant context.
+      </p>
+    ),
+  },
+  {
+    question: "Does Sky provide call transcripts and AI summaries?",
+    answer: (
+      <p>
+        Yes. Completed calls can generate timestamped transcripts, concise AI-generated summaries and outcome labels. Business owners can review and filter call records through the client dashboard.
+      </p>
+    ),
+  },
+  {
+    question: "How does Sky keep different businesses' data separate?",
+    answer: (
+      <p>
+        Sky uses a multi-tenant architecture with tenant-level isolation across its 31 database models and scoped API authorisation. Its security implementation also includes JWT authentication, Argon2id password hashing and administrator TOTP two-factor authentication.
+      </p>
+    ),
+  },
+  {
+    question: "What technologies were used to build Sky?",
+    answer: (
+      <p>
+        The documented stack includes Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, Next.js 15, React 19, Vite, Plivo, VideoSDK, OpenAI, Cal.com and Procrastinate, alongside the platform&apos;s hosting, notification, security and testing tools.
+      </p>
+    ),
+  },
+  {
+    question: "Does Sky include a dashboard for business owners?",
+    answer: (
+      <p>
+        Yes. The Next.js client dashboard provides access to call activity, transcripts, AI summaries, lead management, calendar bookings, agent settings and usage analytics.
+      </p>
+    ),
+  },
+  {
+    question: "Can Sky support multiple businesses on one platform?",
+    answer: (
+      <p>
+        Yes. Sky is designed as a multi-tenant B2B SaaS platform. Each business can have its own provisioned phone numbers, agent configuration, knowledge base, calendar integration, alert rules and usage tracking.
+      </p>
+    ),
+  },
+  {
+    question: "What happens to tasks after a call ends?",
+    answer: (
+      <p>
+        Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarisation, structured lead extraction, notifications, CSV report generation, booking synchronisation and usage rollups.
+      </p>
+    ),
+  },
+  {
+    question: "Can Sky be used as a custom AI receptionist for a service business?",
+    answer: (
+      <p>
+        Sky is built for service-business inbound call workflows, including answering enquiries, capturing lead details, scheduling appointments and escalating calls to human staff. Businesses can explore the live product to assess its fit for their call-handling requirements.
+      </p>
+    ),
+  },
+];
+
+export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What is Glimps and how does its AI photo matching platform work?",
+    answer: (
+      <p>
+        Glimps is an AI-powered event photo sharing platform that uses facial recognition to help guests find their photographs. Guests scan an event QR code, complete selfie liveness verification and receive a personalised gallery based on facial matching.
+      </p>
+    ),
+  },
+  {
+    question: "Which AI technology powers the Glimps photo matching system?",
+    answer: (
+      <p>
+        Glimps uses AWS Rekognition for face detection, indexing and similarity-based searches across event galleries. AWS Amplify Liveness is integrated into the guest verification workflow.
+      </p>
+    ),
+  },
+  {
+    question: "How does facial recognition development help automate event photography?",
+    answer: (
+      <p>
+        Facial recognition can automate photo identification by detecting and matching faces across large image collections. This reduces the need for manual tagging and helps photographers deliver personalised event galleries.
+      </p>
+    ),
+  },
+  {
+    question: "How does Glimps prevent fake selfie verification?",
+    answer: (
+      <p>
+        The platform integrates AWS Amplify Liveness to verify live human presence during selfie capture. This helps reduce spoofing attempts involving printed photographs or images displayed on another device.
+      </p>
+    ),
+  },
+  {
+    question: "Do guests need to download an application to access their photographs?",
+    answer: (
+      <p>
+        No. Guests can scan the event QR code and access the mobile-first web application through their browser. They can complete verification, view matched photographs and download their images without installing a separate app.
+      </p>
+    ),
+  },
+  {
+    question: "How does the platform handle thousands of event photographs?",
+    answer: (
+      <p>
+        Glimps uses direct-to-cloud uploads through Cloudflare R2 and asynchronous processing through AWS Lambda and SQS. AWS Rekognition handles face indexing and matching across event-specific collections.
+      </p>
+    ),
+  },
+  {
+    question: "How does Glimps protect guest biometric information?",
+    answer: (
+      <p>
+        The supplied architecture automatically deletes guest reference selfies after face search completes. It also supports gallery expiration settings and optional PIN protection for private events.
+      </p>
+    ),
+  },
+  {
+    question: "Can Skyphr build similar AI-powered SaaS applications?",
+    answer: (
+      <p>
+        Yes. Skyphr provides AI development, custom software development, SaaS application development and cloud engineering services. The team can engineer solutions involving computer vision, AI integrations, automation and scalable application architecture.
       </p>
     ),
   },

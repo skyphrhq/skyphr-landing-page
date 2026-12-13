@@ -4,10 +4,9 @@
 @import "./blogRichText.css";
 
 @theme {
-  --breakpoint-xs: 491px;
-  --breakpoint-xmd: 1092px;
-  /* Same width where .skyphr-container switches to its desktop width */
-  --breakpoint-xlg: 1200px;
+  --breakpoint-xs: 30.6875rem;
+  --breakpoint-xmd: 68.25rem;
+  --breakpoint-xlg: 75rem;
 }
 
 :root {
@@ -20,6 +19,8 @@
   --text-main-color: #0f0f0f;
   --text-white-color: #f2f2f2;
   --about-us-card-bg: #f5f5f5;
+  /* Case study flow: a passed step's number fill and rail progress, the brand blue's complement so it pops on both */
+  --flow-step-active-bg: #ff5c35;
   --placeholder-color: #9ca3af;
   --active-link-bg: #3846da;
   --active-hover-link-bg: #e3e3e3;

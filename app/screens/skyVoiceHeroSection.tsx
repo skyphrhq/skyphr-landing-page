@@ -46,10 +46,10 @@ function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface)
                   return (
                     <span
                       className={twMerge(
-                        "font-instrument-sans reveal-animation",
+                        "font-instrument-sans reveal-animation px-2",
                         chunk?.classNames,
                         chunk?.variant === "italic" &&
-                          "italic font-bold! font-playfair-display skyai-voice-headline-accent px-2",
+                          "italic font-bold! font-playfair-display skyai-voice-headline-accent ",
                       )}
                       key={index}>
                       {chunk.text}

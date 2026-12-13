@@ -62,12 +62,16 @@
             "dateModified": "2026-11-04T09:00:00+05:30",
             "author": {
               "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
               "jobTitle": "Founder",
-              "url": "https://www.linkedin.com/in/varun-patel-aa465828b/",
+              "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
-              }
+              },
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+              ]
             },
             "publisher": {
               "@id": "https://skyphr.com/#organization"
@@ -79,16 +83,6 @@
             "articleSection": "AI",
             "keywords": "questions to ask when implementing AI, AI implementation checklist, AI readiness assessment, AI adoption strategy, implementing AI in business, questions to ask an AI vendor, AI project planning",
             "inLanguage": "en"
-          },
-          {
-            "@type": "Organization",
-            "@id": "https://skyphr.com/#organization",
-            "name": "Skyphr",
-            "url": "https://skyphr.com",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://skyphr.com/favicon/android-chrome-512x512.png"
-            }
           },
           {
             "@type": "BreadcrumbList",
@@ -110,59 +104,6 @@
                 "position": 3,
                 "name": "Questions to Ask When Implementing AI",
                 "item": "https://skyphr.com/blog/questions-to-ask-when-implementing-ai"
-              }
-            ]
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is the first step in implementing AI in a business?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Pick one specific problem that costs your business real time or money, and decide how you'll measure success. Choosing the tool comes after that, not before."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How much does it cost to implement AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It depends on the scope. A focused pilot on one workflow costs far less than a company-wide platform. Plan for ongoing costs too, such as model usage, hosting and improvements, not just the initial build."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How long does an AI implementation take?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A pilot on a single workflow can often go live in a few weeks. Larger systems with several integrations take longer, mostly depending on how ready your data is."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do we need a lot of data to implement AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Not always. Many modern AI systems work well with your existing documents, FAQs and records. What matters more is that the data is accurate, current and accessible."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is it better to build custom AI or buy an off-the-shelf tool?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Off-the-shelf tools are quick to start and fine for general tasks. For customer-facing or core workflows, custom AI usually fits your rules, systems and data far better. Many businesses combine both."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How do we keep our data safe when implementing AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Use business-grade AI services with clear data protection terms, control access by role and log every interaction. Keep sensitive data out of free consumer tools, and check which data protection laws apply to you."
-                }
               }
             ]
           }

@@ -259,6 +259,12 @@ Your customer conversations and lead information are valuable business data. Sky
 
 In practice: Your leads, your conversations, and your follow-up process remain part of your business workflow.
 
+Want to learn how businesses deploy AI voice agents in production?
+
+[See the Case Study](/portfolio/sky-ai-voice-calling-agent)
+
+[Read Our AI Voice Agent Guide](/blog/ai-voice-agent-for-business)
+
 ## Got Questions? We've Got Answers
 
 Everything you need to know before starting your project with Skyphr
