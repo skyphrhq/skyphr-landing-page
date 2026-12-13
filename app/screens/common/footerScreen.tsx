@@ -4,6 +4,7 @@ import SkyphrWhiteLogo from "@/app/assets/logo/skyphr-logo-transparent-white.web
 import CookiePreferencesButton from "@/app/components/cookiePreferencesButton";
 import { EXTRA_PAGE_LINKS_DATA, NAVBAR_LINKS_DATA } from "@/app/content/pageContent/navbar.data";
 import { SOCIAL_LINKS } from "@/app/content/pageContent/socilaLinks.data";
+import { FindNavItem } from "@/app/utils/helpers/helper";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -64,8 +65,15 @@ const buildFooterLinkGroups = (): FooterGroup[] => {
       : []),
   ];
 
+  const topLevelPages = NAVBAR_LINKS_DATA.filter((page) => page.dropDown.length === 0);
+  // The Company dropdown's own pages (About Us, Blog); its product category is the "Products" column
+  const companyDropdownPages =
+    FindNavItem(NAVBAR_LINKS_DATA, "company")?.dropDown.filter((page) => page.isLink && page.dropDown.length === 0) ??
+    [];
   const companyLinks = [
-    ...NAVBAR_LINKS_DATA.filter((page) => page.dropDown.length === 0),
+    ...topLevelPages.filter((page) => page.type !== "listing"),
+    ...companyDropdownPages,
+    ...topLevelPages.filter((page) => page.type === "listing"),
     ...EXTRA_PAGE_LINKS_DATA,
   ].filter((page) => !EXCLUDED_COMPANY_HREFS.has(page.href));
 

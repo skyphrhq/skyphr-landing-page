@@ -3,7 +3,7 @@
 import ProcessStepCard from "@/app/components/processStepCard";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import { COMMON_SECTION_PADDING, COMMON_SECTION_TITLE_FONT_SIZE } from "@/app/utils/constants/common.constant";
 import { DevelopmentProcessSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import { Fragment, useRef } from "react";
@@ -40,40 +40,45 @@ function DevelopmentProcessSection({ data, classNames }: DevelopmentProcessSecti
       <div className="skyphr-container flex items-stretch flex-col gap-10 lg:flex-row lg:gap-16 xl:gap-20">
         <div className="lg:sticky top-30 self-start w-full lg:w-1/2">
           {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
-          <h2 className="flex flex-col">
-            {data.header.title.map((titleRow, rowIndex) => (
-              <span
-                className="flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[45px]"
-                key={rowIndex}>
-                {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
-                {titleRow.map((chunk, index) => (
-                  <Fragment key={index}>
-                    <span
-                      className={twMerge(
-                        "font-instrument-sans",
-                        chunk.variant === "italic" &&
-                          "italic! font-bold! font-playfair-display text-(--cta-button-background)",
-                        chunk.classNames,
-                      )}>
-                      {chunk.text.trim()}
-                    </span>{" "}
-                  </Fragment>
-                ))}
-              </span>
-            ))}
-          </h2>
-
-          {data.header.description?.map((description, index) => (
-            <p
-              className="mt-5 max-w-140 font-instrument-sans text-base leading-7 text-(--text-secondary-color) md:text-lg"
-              key={index}>
-              {description.map((chunk, chunkIndex) => (
-                <span className={twMerge(chunk.classNames)} key={chunkIndex}>
-                  {chunk.text}
+          <div className="w-full xmd:max-w-[90%]">
+            <h2 className="flex flex-col">
+              {data.header.title.map((titleRow, rowIndex) => (
+                <span
+                  className={twMerge(
+                    "flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color)",
+                    COMMON_SECTION_TITLE_FONT_SIZE,
+                  )}
+                  key={rowIndex}>
+                  {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
+                  {titleRow.map((chunk, index) => (
+                    <Fragment key={index}>
+                      <span
+                        className={twMerge(
+                          "font-instrument-sans",
+                          chunk.variant === "italic" &&
+                            "italic! font-bold! font-playfair-display text-(--cta-button-background)",
+                          chunk.classNames,
+                        )}>
+                        {chunk.text.trim()}
+                      </span>{" "}
+                    </Fragment>
+                  ))}
                 </span>
               ))}
-            </p>
-          ))}
+            </h2>
+
+            {data.header.description?.map((description, index) => (
+              <p
+                className="mt-5 max-w-140 font-instrument-sans text-base leading-7 text-(--text-secondary-color) md:text-lg"
+                key={index}>
+                {description.map((chunk, chunkIndex) => (
+                  <span className={twMerge(chunk.classNames)} key={chunkIndex}>
+                    {chunk.text}
+                  </span>
+                ))}
+              </p>
+            ))}
+          </div>
         </div>
 
         <div className="grow w-full lg:w-1/2">

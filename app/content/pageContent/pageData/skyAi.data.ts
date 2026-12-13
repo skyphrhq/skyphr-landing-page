@@ -379,8 +379,8 @@ export const SKY_AI_PAGE_DATA: SkyAiPageDataInterface = {
       ],
 
       stack: [
-        { label: "Gemini", icon: createElement(SiGooglegemini) },
-        { label: "Speech AI", icon: createElement(PiWaveformBold) },
+        { label: "OpenAI", icon: createElement(SiOpenai) },
+        { label: "VideoSDK", icon: createElement(PiWaveformBold) },
         { label: "Cal.com", icon: createElement(HiOutlineCalendarDays) },
         { label: "Call transcripts", icon: createElement(HiOutlineDocumentText) },
       ],

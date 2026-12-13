@@ -1,0 +1,82 @@
+"use client";
+import CaseStudyProjectInfoCard from "@/app/components/caseStudyProjectInfoCard";
+import { gsap } from "@/app/lib/gsap";
+import { HERO_REVEAL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { CaseStudyHeroSectionInterface } from "@/app/utils/interface/section.interface";
+import { useGSAP } from "@gsap/react";
+import Image from "next/image";
+import { Fragment, useRef } from "react";
+import { twMerge } from "tailwind-merge";
+
+function CaseStudyHeroSection({ data, classNames }: CaseStudyHeroSectionInterface) {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  // The <h1> is the LCP element: it only rises (`.skyphr-hero-rise`, never hidden); the rest fades in
+  useGSAP(
+    () => {
+      gsap.to(gsap.utils.toArray(".skyphr-hero-rise, .skyphr-hero-fade"), HERO_REVEAL_ANIMATION);
+    },
+    { scope: containerRef },
+  );
+
+  return (
+    <div className={twMerge("relative w-full h-auto bg-(--root-white-color) pt-30 md:pt-42 xl:pt-50", classNames)}>
+      <div ref={containerRef} className="skyphr-container">
+        {/* Title on the left, project info card on the right, both sitting on the same bottom line */}
+        <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between lg:gap-12">
+          <div className="lg:max-w-[58%] xl:w-[65%]">
+            <h1 className="skyphr-hero-rise font-instrument-sans text-4xl font-bold leading-[1.08] tracking-tight text-(--text-main-color) md:text-5xl xl:text-[64px]">
+              {data.header.title.map((titleRow, rowIndex) => (
+                <span key={rowIndex} className="block">
+                  {/* The trailing " " keeps real word spaces in the HTML */}
+                  {titleRow.map((chunk, index) => (
+                    <Fragment key={index}>
+                      <span
+                        className={twMerge(
+                          chunk.variant === "brand" && "text-(--cta-button-background)",
+                          chunk.classNames,
+                        )}>
+                        {chunk.text.trim()}
+                      </span>{" "}
+                    </Fragment>
+                  ))}
+                </span>
+              ))}
+            </h1>
+            {data.header.description?.map((description, index) => (
+              <p
+                key={index}
+                className="skyphr-hero-fade max-w-[80%] pt-6 font-inter text-base leading-7 text-pretty text-(--text-secondary-color) md:text-lg xl:text-xl md:leading-8">
+                {description.map((chunk) => chunk.text).join(" ")}
+              </p>
+            ))}
+          </div>
+
+          {data.projectInfo && data.projectInfo.items.length > 0 && (
+            <CaseStudyProjectInfoCard
+              data={data.projectInfo}
+              className="skyphr-hero-fade lg:w-85 lg:shrink-0 xl:w-[35%]"
+            />
+          )}
+        </div>
+
+        {data.heroImage && (
+          <div className="skyphr-hero-fade mt-10 overflow-hidden rounded-2xl bg-(--about-us-card-bg) md:mt-14 lg:rounded-3xl">
+            <Image
+              src={data.heroImage.imagePath}
+              alt={data.heroImage.alt}
+              title={data.heroImage.alt}
+              width={data.heroImage.width}
+              height={data.heroImage.height}
+              loading={data.heroImage.loading || "eager"}
+              priority
+              className={twMerge("w-full h-auto object-cover", data.heroImage.className)}
+            />
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default CaseStudyHeroSection;

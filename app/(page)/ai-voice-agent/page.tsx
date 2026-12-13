@@ -6,9 +6,11 @@ import ContactUsSection from "@/app/screens/contactUsSection";
 import ReadyToScaleSection from "@/app/screens/readyToScaleSection";
 import SkyVoiceAfterCallSection from "@/app/screens/skyVoiceAfterCallSection";
 import SkyVoiceCallFlowSection from "@/app/screens/skyVoiceCallFlowSection";
+import SkyVoiceDemoVideoSection from "@/app/screens/skyVoiceDemoVideoSection";
 import SkyVoiceHeroSection from "@/app/screens/skyVoiceHeroSection";
 import SkyVoiceTrustSection from "@/app/screens/skyVoiceTrustSection";
 import SkyVoiceWhoForSection from "@/app/screens/skyVoiceWhoForSection";
+import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
 import { normalizePageMetadata } from "@/app/utils/seo/metadata";
 import {
   compactSchemas,
@@ -41,19 +43,19 @@ function AiVoiceAgentPage() {
       id: "https://skyphr.com/ai-voice-agent#software",
       name: "Sky",
       alternateName: "Sky AI Voice Agent",
+      // Keep in step with the page: inLanguage = the demo's language options in aiVoiceAgent.data.ts (hero.console.languages)
       description:
-        "Multilingual AI voice agent supporting English, Hindi, and Gujarati for 24/7 call answering, lead qualification, appointment booking, CRM integration, and call transcription.",
+        "Multilingual AI voice agent for 24/7 call answering, lead qualification, appointment booking, message taking and call transcription.",
       url: "https://skyphr.com/ai-voice-agent",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Cloud-based (SaaS)",
-      offerUrl: "https://cal.com/skyphr/sky-demo",
-      inLanguage: ["en", "hi", "gu"],
+      inLanguage: ["en", "hi", "es", "fr", "de"],
       featureList: [
         "24/7 AI call answering",
-        "Multilingual support (English, Hindi, Gujarati)",
+        "Multilingual support",
         "Lead qualification",
         "Appointment booking",
-        "CRM integration",
+        "Message taking for staff",
         "Call transcription",
       ],
     }),
@@ -71,6 +73,14 @@ function AiVoiceAgentPage() {
       {AI_VOICE_AGENT_PAGE_DATA?.hero && (
         <section className="w-full h-auto">
           <SkyVoiceHeroSection data={AI_VOICE_AGENT_PAGE_DATA.hero} />
+        </section>
+      )}
+      {AI_VOICE_AGENT_PAGE_DATA?.demoVideo && (
+        <section className="w-full h-auto">
+          <SkyVoiceDemoVideoSection
+            data={AI_VOICE_AGENT_PAGE_DATA.demoVideo}
+            classNames={`${COMMON_SECTION_PADDING} pb-0! md:pb-0! xl:pb-0!`}
+          />
         </section>
       )}
       {AI_VOICE_AGENT_PAGE_DATA?.callFlow && (
@@ -98,9 +108,14 @@ function AiVoiceAgentPage() {
           <p className="font-instrument-sans text-base md:text-lg font-medium text-(--text-main-color)">
             Want to learn how businesses deploy AI voice agents in production?
           </p>
-          <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/blog/ai-voice-agent-for-business">
-            Read Our AI Voice Agent Guide
-          </CTAButton>
+          <div className="flex flex-wrap gap-3">
+            <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/portfolio/sky-ai-voice-calling-agent">
+              See the Case Study
+            </CTAButton>
+            <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/blog/ai-voice-agent-for-business">
+              Read Our AI Voice Agent Guide
+            </CTAButton>
+          </div>
         </div>
       </section>
       {AI_VOICE_AGENT_PAGE_DATA?.faq && (

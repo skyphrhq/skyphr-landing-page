@@ -62,20 +62,13 @@
             },
             "author": {
               "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
               "jobTitle": "CEO",
-              "url": "https://skyphr.com"
+              "url": "https://skyphr.com/about-us"
             },
             "publisher": {
-              "@type": "Organization",
-              "name": "Skyphr",
-              "url": "https://skyphr.com",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://skyphr.com/favicon/android-chrome-512x512.png",
-                "width": 512,
-                "height": 512
-              }
+              "@id": "https://skyphr.com/#organization"
             },
             "datePublished": "2026-11-01",
             "dateModified": "2026-11-01",
@@ -86,60 +79,6 @@
             "keywords": "sovereign cloud, what is a sovereign cloud, sovereign cloud India, data sovereignty, data localisation, data residency, sovereign cloud vs public cloud, DPDP Act cloud compliance",
             "articleSection": "Cloud and Data Security",
             "inLanguage": "en"
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "https://skyphr.com/blog/what-is-a-sovereign-cloud#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Is a sovereign cloud the same as a private cloud?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. A private cloud is dedicated to one organisation but can be hosted anywhere. A sovereign cloud is about jurisdiction and control. It can be public, private or hybrid, as long as data and operations stay under local law."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Does India require all data to be stored in India?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Not as a general rule. The DPDP Act allows transfers abroad unless the government restricts a country, and those rules are expected to apply from May 2027. Sector rules, such as RBI's payment data rules and MeitY rules for government workloads, do require local storage. Check with your legal advisor for your specific case."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is a sovereign cloud more expensive?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It can cost more than a standard public cloud for the same resources. But it often costs less than the alternatives: losing regulated contracts, paying penalties or migrating in a hurry later. A hybrid setup keeps costs down by using sovereign hosting only where it is needed."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can AWS, Azure or Google Cloud be a sovereign cloud?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "They offer local regions in India and sovereign offerings in some markets, such as the AWS European Sovereign Cloud. Whether they meet your requirements depends on your sector, your customers and the laws involved. Indian providers with MeitY empanelment are another option."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do small businesses and startups need a sovereign cloud?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Not always. If you handle sensitive personal, financial or health data, or sell to government or regulated clients, it is worth planning for early. Building with sovereignty in mind from day one is much cheaper than retrofitting it later."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I run AI workloads on a sovereign cloud?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. Many sovereign providers now offer GPUs and AI services. You can also host open-source models in-country, so prompts and customer data never leave your jurisdiction."
-                }
-              }
-            ]
           }
         ]
       }

@@ -300,7 +300,7 @@ export const RAG_DEVELOPMENT_SERVICE_PAGE_DATA: CommonPageDataInterface = {
           { text: "Our" },
           { text: "RAG", variant: "italic" },
           { text: "Development", variant: "italic" },
-          { text: "Process", variant: "italic" },
+          { text: "Process" },
         ],
       ],
       description: [

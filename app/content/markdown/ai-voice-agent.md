@@ -11,7 +11,7 @@ Sky is the AI voice agent built by Skyphr to handle business phone calls 24/7. I
 
 [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
 
-[Try Sky: +91 22 6423 2076](tel:+912264232076)
+[Try Sky: 022 6423 2076](tel:+912264232076)
 
 ### Live Call Demo
 
@@ -219,15 +219,6 @@ When a caller wants to schedule a meeting, Sky can connect with your scheduling 
 - Confirmation can be sent to the caller
 - Helps reduce scheduling friction and double bookings
 
-### Built on tools you can rely on
-
-Sky is built by Skyphr using proven technologies for voice communication, scheduling, and real-time AI conversations.
-
-- **Cal.com (Scheduling):** Sky can check real calendar availability and schedule meetings through Cal.com, helping turn phone conversations into confirmed appointments.
-- **Twilio (Phone Infrastructure):** Calls can be routed through a dedicated business phone number using Twilio's communication infrastructure.
-- **Gemini (AI Conversation):** Gemini powers the conversational intelligence that helps Sky understand callers and respond naturally in real time.
-- **Your Business Tools:** Already using another calendar, CRM, helpdesk, or business system? Tell us what your team uses and we can evaluate the right integration approach for your AI voice agent.
-
 ## A Voice Agent You Stay in Control Of
 
 Sky talks to your customers on behalf of your business, so its conversations need to follow your rules. Your business controls what Sky knows, what it can say, what it can do, and when it should hand a conversation to your team.
@@ -267,6 +258,12 @@ In practice: “If you identify a better answer or update your business informat
 Your customer conversations and lead information are valuable business data. Skyphr is designed so your call records and lead information can be used by your team for follow-up, operations, and customer management.
 
 In practice: Your leads, your conversations, and your follow-up process remain part of your business workflow.
+
+Want to learn how businesses deploy AI voice agents in production?
+
+[See the Case Study](/portfolio/sky-ai-voice-calling-agent)
+
+[Read Our AI Voice Agent Guide](/blog/ai-voice-agent-for-business)
 
 ## Got Questions? We've Got Answers
 

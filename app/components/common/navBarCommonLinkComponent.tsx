@@ -32,7 +32,7 @@ export function NavBarCommonLinkComponent({
   const navContent = (
     <>
       <span>{item?.label}</span>
-      {hasDropdown ? <FaChevronDown className="skyphr-nav-chevron-down text-xs shrink-0 transition-transform" /> : null}
+      {hasDropdown ? <FaChevronDown aria-hidden="true" className="skyphr-nav-chevron-down text-xs shrink-0 transition-transform" /> : null}
     </>
   );
   const navLinkClassName = twMerge(

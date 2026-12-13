@@ -1,3 +1,4 @@
+import { NEW_TAB_SR_LABEL } from "@/app/utils/constants/common.constant";
 import { IsNavItemActive } from "@/app/utils/helpers/helper";
 import { NavMegaPanelLinkInterface } from "@/app/utils/interface/common.interface";
 import Link from "next/link";
@@ -23,6 +24,7 @@ function NavMegaPanelLink({ item, pathname, onNavigate, className }: NavMegaPane
   const linkContent = (
     <>
       {item?.label}
+      {item?.target === "_blank" ? <span className="sr-only"> {NEW_TAB_SR_LABEL}</span> : null}
       {hasDescription ? (
         <span className="block pt-0.5 text-sm font-normal text-(--text-secondary-color)">{item?.description}</span>
       ) : null}

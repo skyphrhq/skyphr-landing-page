@@ -13,6 +13,7 @@ import type {
   FaqCommonCardData,
   FeaturedWorkInterface,
   OurServiceCardDataArrayInterface,
+  SkyVoiceSpotlight,
 } from "@/app/utils/interface/data.interface";
 import { Metadata } from "next";
 import { StaticImageData } from "next/image";
@@ -84,6 +85,12 @@ export interface HeroSection {
   header: SectionHeader;
   ctas?: CTA[];
   trustedBy?: string[];
+}
+
+// Home "Our Products" section: header + the live Sky voice agent card
+export interface OurProductsSection {
+  header: SectionHeader;
+  skySpotlight: SkyVoiceSpotlight;
 }
 
 export interface AboutSection {
@@ -241,6 +248,7 @@ export interface CommonPageDataInterface {
   about?: AboutSection;
   services?: ServicesSection;
   process?: ProcessSection;
+  ourProducts?: OurProductsSection;
   testimonials?: TestimonialSection;
   faq?: FAQSection;
   ourInsights?: OurInsightsSection;
