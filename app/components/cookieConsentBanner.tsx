@@ -1,6 +1,6 @@
 "use client";
 
-import CTAButton from "@/app/components/common/ctaButton";
+import Button from "@/app/components/common/button";
 import CookieConsentToggle from "@/app/components/cookieConsentToggle";
 import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
 import { CookieConsentBannerInterface, CookieConsentChoices } from "@/app/utils/interface/common.interface";
@@ -23,8 +23,10 @@ function CookieConsentBanner({
   const [isCustomising, setIsCustomising] = useState(isCustomisingByDefault);
   const [draftChoices, setDraftChoices] = useState<CookieConsentChoices>(initialChoices);
 
-  // Accept and Reject share one style and size, so neither is nudged (consent must be free and unambiguous)
-  const choiceButtonClassName = "w-full min-w-0 flex-1 justify-center pr-10";
+  // Accept and Reject get different colours but the same size, weight and position, so neither is hidden
+  // or nudged (DPDP: consent must be free and unambiguous, rejecting as easy as accepting)
+  const buttonBaseClassName =
+    "w-full min-h-11 rounded-full border px-5 py-2.5 font-instrument-sans text-sm sm:text-base font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background)";
 
   return (
     <div
@@ -94,21 +96,35 @@ function CookieConsentBanner({
 
       <div className="flex flex-col gap-3 pt-5">
         <div className="flex flex-col xs:flex-row gap-3">
-          <CTAButton btnStyle="CTA_SECONDARY" theme="DARK" className={choiceButtonClassName} onClick={onRejectAll}>
+          <Button
+            type="button"
+            onClick={onRejectAll}
+            className={twMerge(
+              buttonBaseClassName,
+              "flex-1 bg-(--root-white-color) text-(--text-main-color) border-(--root-black-color) hover:bg-(--about-us-card-bg)",
+            )}>
             {data.rejectAllLabel}
-          </CTAButton>
-          <CTAButton btnStyle="CTA_SECONDARY" theme="DARK" className={choiceButtonClassName} onClick={onAcceptAll}>
+          </Button>
+          <Button
+            type="button"
+            onClick={onAcceptAll}
+            className={twMerge(
+              buttonBaseClassName,
+              "flex-1 bg-(--cta-button-background) text-(--root-white-color) border-(--cta-button-background) hover:bg-(--bg-blue-shade) hover:border-(--bg-blue-shade)",
+            )}>
             {data.acceptAllLabel}
-          </CTAButton>
+          </Button>
         </div>
         {isCustomising ? (
-          <CTAButton
-            btnStyle="CTA_SECONDARY"
-            theme="LIGHT"
-            className="w-full min-w-0 justify-center pr-10"
-            onClick={() => onSave(draftChoices)}>
+          <Button
+            type="button"
+            onClick={() => onSave(draftChoices)}
+            className={twMerge(
+              buttonBaseClassName,
+              "bg-(--root-black-color) text-(--root-white-color) border-(--root-black-color) hover:bg-(--text-main-color)",
+            )}>
             {data.saveLabel}
-          </CTAButton>
+          </Button>
         ) : (
           <button
             type="button"

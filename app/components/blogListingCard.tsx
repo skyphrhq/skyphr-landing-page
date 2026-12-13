@@ -16,7 +16,7 @@ function BlogListingCard({ data, readMoreLabel, featuredLabel, className }: Blog
       href={`/blog/${data.slug}`}
       title={listing.title}
       className={twMerge(
-        "group/blog-card h-full flex flex-col overflow-hidden bg-(--root-white-color) border border-(--border-color) transition-colors duration-300 hover:border-(--cta-button-background) focus-visible:outline-2 focus-visible:outline-(--cta-button-background) reveal-animation",
+        "group/blog-card self-stretch flex flex-col overflow-hidden bg-(--root-white-color) border border-(--border-color) transition-colors duration-300 hover:border-(--cta-button-background) focus-visible:outline-2 focus-visible:outline-(--cta-button-background) reveal-animation",
         COMMON_BORDER_RADIUS,
         className,
       )}>

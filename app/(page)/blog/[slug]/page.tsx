@@ -49,11 +49,12 @@ async function BlogDetailPage({ params }: BlogDetailPageProps) {
       <BlogArticleScreen data={blogPageData} />
       {HOME_PAGE_DATA?.readyToScale && (
         <section className="w-full h-auto overflow-hidden">
-          <ReadyToScaleSection data={HOME_PAGE_DATA.readyToScale} />
+          {/* Compact headings: the post's <h1> stays the largest heading on the page */}
+          <ReadyToScaleSection data={HOME_PAGE_DATA.readyToScale} headingSize="COMPACT" />
         </section>
       )}
       <section className="w-full h-auto overflow-hidden">
-        <ContactUsSection data={COMMON_CONTACT_US_SECTION_DATA} />
+        <ContactUsSection data={COMMON_CONTACT_US_SECTION_DATA} headingSize="COMPACT" />
       </section>
     </>
   );

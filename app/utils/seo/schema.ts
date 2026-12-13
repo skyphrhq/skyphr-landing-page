@@ -2,32 +2,13 @@ import { FOUNDER_PERSON_DATA } from "@/app/content/pageContent/pageData/founder.
 import { GOOGLE_MAPS_URL, SAME_AS_URLS, SITE_ALTERNATE_NAMES } from "@/app/content/pageContent/socilaLinks.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { ParseBlogFaqs } from "@/app/utils/helpers/blogContent";
+import { GetNodeText } from "@/app/utils/helpers/helper";
 import type { BlogPostData, FaqCommonCardData } from "@/app/utils/interface/data.interface";
-import { isValidElement, type ReactNode } from "react";
+import { type ReactNode } from "react";
 
 export type JsonLd = Record<string, unknown>;
 
-const textFromNode = (node: ReactNode): string => {
-  if (node === null || node === undefined || typeof node === "boolean") {
-    return "";
-  }
-
-  if (typeof node === "string" || typeof node === "number") {
-    return String(node);
-  }
-
-  if (Array.isArray(node)) {
-    return node.map(textFromNode).join(" ");
-  }
-
-  if (isValidElement<{ children?: ReactNode }>(node)) {
-    return textFromNode(node.props.children);
-  }
-
-  return "";
-};
-
-const cleanText = (value: ReactNode) => textFromNode(value).replace(/\s+/g, " ").trim();
+const cleanText = (value: ReactNode) => GetNodeText(value).replace(/\s+/g, " ").trim();
 
 export const absoluteSchemaUrl = (path: string) => {
   if (/^https?:\/\//.test(path)) {
@@ -36,6 +17,9 @@ export const absoluteSchemaUrl = (path: string) => {
 
   return `${SITE_BASE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 };
+
+// Page title → entity name: the part before the first "|" ("RAG Development Services | Retrieval-Augmented Generation | Skyphr" → "RAG Development Services")
+export const getSchemaName = (title: string) => title.split("|")[0].trim();
 
 export const ORGANIZATION_ID = `${SITE_BASE_URL}/#organization`;
 export const FOUNDER_PERSON_ID = `${SITE_BASE_URL}/about-us#varun-patel`;
@@ -57,7 +41,7 @@ export const generateOrganizationSchema = (): JsonLd => ({
   },
   image: absoluteSchemaUrl("/og-image/home-page.png"),
   description:
-    "Skyphr is a digital product, software, and AI engineering company in Ahmedabad, India, offering UI/UX design, website development, custom software, SaaS product development, AI agents and integrations, and Shopify/e-commerce development.",
+    "Skyphr is a digital product, software, and AI engineering company in Ahmedabad, India, offering UI/UX design, website development, custom software, SaaS product development, and AI agents and integrations.",
   // Inline the founder so pages without the About page's Person node (e.g. the homepage) still resolve the name
   founder: {
     "@type": "Person",
@@ -106,7 +90,6 @@ export const generateOrganizationSchema = (): JsonLd => ({
     "Custom software development",
     "SaaS product development",
     "AI agents and AI integrations",
-    "Shopify and e-commerce development",
   ],
   hasMap: GOOGLE_MAPS_URL,
   sameAs: SAME_AS_URLS,
@@ -136,6 +119,18 @@ export const generateBreadcrumbSchema = (items: { name: string; path: string }[]
   })),
 });
 
+// A listing page's entries (e.g. the case studies on /portfolio), in the order they're shown
+export const generateItemListSchema = (items: { name: string; path: string }[]): JsonLd => ({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: items.map((item, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: item.name,
+    url: absoluteSchemaUrl(item.path),
+  })),
+});
+
 export const generateServiceSchema = ({
   name,
   description,
@@ -148,13 +143,48 @@ export const generateServiceSchema = ({
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": `${absoluteSchemaUrl(path)}#service`,
-  name: name.replace(/\s*\|\s*Skyphr$/i, "").trim(),
+  name: getSchemaName(name),
   description,
   url: absoluteSchemaUrl(path),
   provider: {
     "@id": `${SITE_BASE_URL}/#organization`,
   },
   areaServed: "Worldwide",
+});
+
+// /portfolio/<slug>: the case study itself, linked to its WebPage node and to Skyphr as the creator
+export const generateCaseStudySchema = ({
+  name,
+  description,
+  path,
+  image,
+  keywords,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  image: string;
+  keywords?: string[];
+}): JsonLd => ({
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": `${absoluteSchemaUrl(path)}#case-study`,
+  name,
+  description,
+  url: absoluteSchemaUrl(path),
+  image: absoluteSchemaUrl(image),
+  genre: "Case study",
+  inLanguage: "en-US",
+  ...(keywords?.length ? { keywords: keywords.join(", ") } : {}),
+  creator: {
+    "@id": ORGANIZATION_ID,
+  },
+  publisher: {
+    "@id": ORGANIZATION_ID,
+  },
+  mainEntityOfPage: {
+    "@id": `${absoluteSchemaUrl(path)}#webpage`,
+  },
 });
 
 export const generateFaqSchema = (faqs: FaqCommonCardData[]): JsonLd | null => {
@@ -309,7 +339,6 @@ export const generateSoftwareApplicationSchema = ({
   url,
   applicationCategory = "BusinessApplication",
   operatingSystem = "Cloud-based (SaaS)",
-  offerUrl,
   featureList,
   inLanguage,
 }: {
@@ -320,7 +349,6 @@ export const generateSoftwareApplicationSchema = ({
   url: string;
   applicationCategory?: string;
   operatingSystem?: string;
-  offerUrl?: string;
   featureList?: string[];
   inLanguage?: string[];
 }): JsonLd => ({
@@ -334,17 +362,7 @@ export const generateSoftwareApplicationSchema = ({
   applicationCategory,
   operatingSystem,
   ...(inLanguage ? { inLanguage } : {}),
-  ...(offerUrl
-    ? {
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-          description: "Contact for pricing",
-          url: offerUrl,
-        },
-      }
-    : {}),
+  // No `offers`: Sky has no public price, and an Offer with price "0" is shown by Google as "Free"
   creator: {
     "@id": ORGANIZATION_ID,
   },

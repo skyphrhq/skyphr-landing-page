@@ -81,6 +81,16 @@ Tell us about the process, product, or business problem you want to improve. We�
 
 [Book a Free AI Consultation](https://cal.com/skyphr/30min)
 
+## Meet Sky, Our 24/7 AI Voice Calling Agent
+
+See how Sky answers calls, qualifies leads, and books appointments automatically.
+
+[Explore Sky Voice Agent](/ai-voice-agent)
+
+[Book Sky Demo](https://cal.com/skyphr/sky-demo)
+
+[See the Case Study](/portfolio/sky-ai-voice-calling-agent)
+
 ## Why most AI projects never make it to production
 
 Many AI initiatives fail to move beyond the prototype stage. The challenge is often not the AI model itself, but the data, integrations, infrastructure, reliability, security, and cost controls surrounding it.
@@ -115,11 +125,11 @@ Built in-house by Skyphr, Sky is an AI voice agent designed to handle real busin
 - Multilingual — Switches between languages during conversations
 - Real bookings — Connected to Cal.com
 
-Built with: Gemini · Speech AI · Cal.com · Call transcripts
+Built with: OpenAI · VideoSDK · Cal.com · Call transcripts
 
 [Let Sky answer your calls](/ai-voice-agent)
 
-[Try Sky: +91 22 6423 2076](tel:+912264232076)
+[Try Sky: 022 6423 2076](tel:+912264232076)
 
 ### SkyLens, AI website audit
 

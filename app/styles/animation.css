@@ -189,3 +189,24 @@
     transform: none;
   }
 }
+
+/* ===== Navbar product card (SkyLens): a scan line sweeping over the audit bars ===== */
+@keyframes skyphr-nav-card-scan {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}
+.skyphr-nav-card-scan-line {
+  transform: translateX(-100%);
+}
+.skyphr-nav-card-scan.is-active .skyphr-nav-card-scan-line {
+  animation: skyphr-nav-card-scan 2.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skyphr-nav-card-scan.is-active .skyphr-nav-card-scan-line {
+    animation: none;
+  }
+}

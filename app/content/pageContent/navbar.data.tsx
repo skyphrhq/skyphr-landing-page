@@ -1,4 +1,6 @@
 import { NavbarLinksInterface } from "@/app/utils/interface/data.interface";
+import { LuScanSearch } from "react-icons/lu";
+import { PiWaveformBold } from "react-icons/pi";
 
 export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
   {
@@ -12,9 +14,10 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
     dropDown: [],
   },
   {
-    id: "about",
-    label: "About",
-    href: "/about-us",
+    id: "work",
+    label: "Work",
+    // Portfolio hub; each project gets its own /portfolio/<name> page
+    href: "/portfolio",
     type: "link",
     isLink: true,
     target: "_self",
@@ -411,9 +414,9 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
     ],
   },
   {
-    id: "our-products",
-    label: "Our Products",
-    // Dropdown trigger only: there is no products page
+    id: "products",
+    label: "Products",
+    // Dropdown trigger only: there is no products page. One card category, so the panel has no tab rail
     href: "#",
     type: "link",
     isLink: false,
@@ -421,25 +424,84 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
     priority: 0.8,
     dropDown: [
       {
-        id: "skylens",
-        label: "SkyLens",
-        description: "Website audit tool",
-        href: "https://lens.skyphr.com",
+        id: "our-products",
+        label: "Our Products",
+        // Category only: there is no products page. Its pane shows a card per product
+        href: "#",
         type: "link",
-        isLink: true,
-        target: "_blank",
+        isLink: false,
+        target: "_self",
         priority: 0.8,
-        dropDown: [],
+        panelLayout: "CARDS",
+        dropDown: [
+          {
+            id: "sky",
+            label: "Sky",
+            description: "AI voice calling agent that handles your business calls 24/7.",
+            href: "/ai-voice-agent",
+            type: "link",
+            isLink: true,
+            target: "_self",
+            priority: 0.8,
+            icon: PiWaveformBold,
+            cardTheme: "NIGHT",
+            dropDown: [],
+          },
+          {
+            id: "skylens",
+            label: "SkyLens",
+            description: "AI website audit tool that analyzes your site's performance, SEO and UX.",
+            href: "https://lens.skyphr.com",
+            type: "link",
+            isLink: true,
+            target: "_blank",
+            priority: 0.8,
+            icon: LuScanSearch,
+            cardTheme: "INDIGO",
+            dropDown: [],
+          },
+        ],
       },
+    ],
+  },
+  {
+    id: "company",
+    label: "Company",
+    // Dropdown trigger only: there is no company page. A flat list, so it opens the compact dropdown
+    href: "#",
+    type: "link",
+    isLink: false,
+    target: "_self",
+    priority: 0.8,
+    dropDown: [
       {
-        id: "sky",
-        label: "Sky",
-        description: "AI voice calling agent",
-        href: "/ai-voice-agent",
+        id: "about",
+        label: "About Us",
+        href: "/about-us",
         type: "link",
         isLink: true,
         target: "_self",
         priority: 0.8,
+        dropDown: [],
+      },
+      {
+        id: "blog",
+        label: "Blog",
+        href: "/blog",
+        type: "link",
+        isLink: true,
+        target: "_self",
+        priority: 0.7,
+        dropDown: [],
+      },
+      {
+        id: "faq",
+        label: "FAQ",
+        href: "/faq",
+        type: "link",
+        isLink: true,
+        target: "_self",
+        priority: 0.6,
         dropDown: [],
       },
     ],
@@ -448,20 +510,11 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
     id: "contact",
     label: "Contact",
     href: "/contact",
-    type: "link",
+    // "listing": reached from the Contact Us button in the navbar, so it isn't repeated in the link row
+    type: "listing",
     isLink: true,
     target: "_self",
     priority: 0.8,
-    dropDown: [],
-  },
-  {
-    id: "blog",
-    label: "Blog",
-    href: "/blog",
-    type: "link",
-    isLink: true,
-    target: "_self",
-    priority: 0.7,
     dropDown: [],
   },
   {

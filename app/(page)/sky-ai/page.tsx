@@ -89,6 +89,9 @@ function SkyAiPage() {
               rel="noopener noreferrer">
               Book Sky Demo
             </CTAButton>
+            <CTAButton btnStyle="CTA_SECONDARY" theme="LIGHT" href="/portfolio/sky-ai-voice-calling-agent">
+              See the Case Study
+            </CTAButton>
           </div>
         </div>
       </section>

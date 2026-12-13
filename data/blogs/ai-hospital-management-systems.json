@@ -64,7 +64,7 @@
             },
             "author": {
               "@type": "Person",
-              "@id": "https://skyphr.com/#varun-patel",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
               "jobTitle": "CEO",
               "worksFor": {
@@ -76,19 +76,7 @@
               ]
             },
             "publisher": {
-              "@type": "Organization",
-              "@id": "https://skyphr.com/#organization",
-              "name": "Skyphr",
-              "url": "https://skyphr.com",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://skyphr.com/favicon/android-chrome-512x512.png",
-                "width": 512,
-                "height": 512
-              },
-              "sameAs": [
-                "https://www.linkedin.com/company/skyphr"
-              ]
+              "@id": "https://skyphr.com/#organization"
             },
             "articleSection": "AI in Healthcare",
             "keywords": [

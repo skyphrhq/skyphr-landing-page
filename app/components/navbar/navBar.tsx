@@ -164,12 +164,26 @@ function NavBarComponent() {
   });
 
   return (
+    <>
+    {/* Dims the page under an open desktop panel so the content behind it doesn't compete with the menu. Below xmd
+        the drawer has its own overlay. A click on it closes the panel through the outside-click handler above */}
+    <div
+      aria-hidden="true"
+      className={twMerge(
+        "fixed inset-0 z-9998 hidden xmd:block bg-(--root-black-color)/15 backdrop-blur-[2px] transition-opacity duration-300",
+        openPanelId ? "opacity-100" : "pointer-events-none opacity-0",
+      )}
+    />
     <nav
       ref={navBarContainer}
-      className="w-full max-w-full top-0 left-1/2 -translate-x-1/2 fixed z-9999 bg-transparent border-b border-b-(--border-color) skyphr-navbar-main-wrapper">
+      className={twMerge(
+        "w-full max-w-full top-0 left-1/2 -translate-x-1/2 fixed z-9999 bg-transparent border-b border-b-(--border-color) skyphr-navbar-main-wrapper transition-[background-color] duration-300",
+        // Solid while a desktop panel is open, so the backdrop above dims only the page, never the navbar itself
+        openPanelId && "xmd:bg-(--root-white-color)",
+      )}>
       <div className="w-full skyphr-container h-auto backdrop-blur-[1px] relative z-2">
         <div className="py-2.5 xl:py-5 navbar-inner-wrapper  flex items-center justify-between px-0!">
-          <Link href="/" title="Skyphr Home" aria-label="Skyphr home" className="cursor-pointer skyphr-navbar-logo-wrapper -ml-3.75">
+          <Link href="/" title="Skyphr Home" aria-label="Skyphr home" className="cursor-pointer skyphr-navbar-logo-wrapper -ml-3.75 shrink-0">
             <Image
               width={180}
               height={40}
@@ -219,7 +233,7 @@ function NavBarComponent() {
               data-lenis-prevent
               data-lenis-prevent-touch
               data-lenis-prevent-wheel
-              className="w-full grow skyphr-navbar-links-wrapper">
+              className="w-full grow skyphr-navbar-links-wrapper xmd:px-4">
               <ul className="w-full flex items-center justify-center gap-2 skyphr-nav-links-wrapper-list">
                 <SkyAiNavPill pathname={pathname} onNavigate={handleNavigate} />
                 {NAVBAR_LINKS_DATA?.map((item) => {
@@ -243,10 +257,22 @@ function NavBarComponent() {
                 })}
               </ul>
             </div>
-            <div className="w-fit skyphr-nav-cta-btn-wrapper">
+            <div className="w-fit flex items-center gap-3 skyphr-nav-cta-btn-wrapper">
+              {/* One clear primary action (Book a Call); Contact Us is the quieter outline button next to it.
+                  min-w-[170px]: both the same width, instead of the 270px a primary button gets elsewhere.
+                  xmd:max-xl:hidden: from 1092px to 1279px the logo, links and both buttons don't fit on one row, so
+                  Contact Us is dropped there (it stays in the footer and the mobile drawer) */}
               <CTAButton
                 btnStyle="CTA_SECONDARY"
-                className="reveal ml-auto"
+                theme="LIGHT"
+                className="reveal ml-auto xmd:max-xl:hidden"
+                href="/contact"
+                onClick={handleNavigate}>
+                Contact Us
+              </CTAButton>
+              <CTAButton
+                btnStyle="CTA_PRIMARY"
+                className="reveal min-w-[170px]"
                 href="https://cal.com/skyphr/30min"
                 target="_blank"
                 rel="noopener noreferrer">
@@ -266,6 +292,7 @@ function NavBarComponent() {
       </div>
       <span className="w-full h-full absolute blur-2xl inset-0 opacity-20 bg-(--root-white-color) z-1 origin-center bg-animation-element"></span>
     </nav>
+    </>
   );
 }
 

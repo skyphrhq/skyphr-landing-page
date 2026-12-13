@@ -1,14 +1,20 @@
 import {
   CommonPageDataInterface,
+  ContactUsSectionInterface,
   CTA,
   DevelopmentProcessStep,
+  FAQSection,
   HeroSection,
   ImageOptionsInterface,
+  ReadyToScaleSectionDataInterface,
   SectionHeader,
+  TextChunk,
+  VideoOptionsInterface,
 } from "@/app/utils/interface/page.interface";
 import type { CMSImageData } from "@/types/type";
 import type { Metadata } from "next";
 import { StaticImageData } from "next/image";
+import type { IconType } from "react-icons";
 
 // Promo card shown beside the link columns of a mega panel (never in a compact dropdown)
 export interface NavFeaturedCard {
@@ -33,6 +39,12 @@ export interface NavbarLinksInterface {
   dropDown: NavbarLinksInterface[];
   target?: "_blank" | "_self";
   featured?: NavFeaturedCard;
+  // Mega panel category only: CARDS shows its links as product cards (NavProductCard) instead of a link list
+  panelLayout?: "LINKS" | "CARDS";
+  // Shown on the link's product card when its category uses panelLayout: "CARDS"
+  icon?: IconType;
+  // Product card look: NIGHT = deep night gradient + live voice wave (Sky), INDIGO = brand-blue gradient + scan bars
+  cardTheme?: "NIGHT" | "INDIGO";
 }
 
 // ===============================
@@ -402,6 +414,22 @@ export interface SkyVoiceHeroSection extends HeroSection {
   stackNote?: string;
 }
 
+// Home "Our Products" card for Sky: copy, CTAs and the call snippet are taken from AI_VOICE_AGENT_PAGE_DATA,
+// so the card never drifts from the /ai-voice-agent page
+export interface SkyVoiceSpotlight {
+  title: TextChunk[][];
+  description: string;
+  // Book a demo (primary) + call Sky (tel:)
+  ctas: CTA[];
+  pageLink: { label: string; href: string };
+  liveLabel: string;
+  sky: SkyVoiceParticipant;
+  caller: SkyVoiceParticipant;
+  // Replayed on a loop: each line appears in turn (Sky "types" first), then the booked ticket
+  script: SkyVoiceScriptLine[];
+  booked: SkyVoiceLanguage["booked"];
+}
+
 // "What happens in 90 seconds": one call, split into timed steps, each with its own stage visual
 export interface SkyVoiceCallFlowStep {
   time: string;
@@ -492,20 +520,10 @@ export interface SkyVoiceAfterCallCard extends SkyVoiceInfoCardData {
   points: string[];
 }
 
-export interface SkyVoiceIntegration {
-  icon: React.ReactNode;
-  name: string;
-  // Small pill next to the name; the open-ended "Your tools" card has none
-  role?: string;
-  description: string;
-  isOpenEnded?: boolean;
-}
-
 export interface SkyVoiceAfterCallSection {
   id?: string;
   header: SectionHeader;
   cards: SkyVoiceAfterCallCard[];
-  integrations: { title: string; description: string; items: SkyVoiceIntegration[] };
 }
 
 export interface SkyVoiceTrustPrinciple extends SkyVoiceInfoCardData {
@@ -519,8 +537,19 @@ export interface SkyVoiceTrustSection {
   principles: SkyVoiceTrustPrinciple[];
 }
 
+// Product video right after the /ai-voice-agent hero: a card that grows to fill the screen on scroll (1200px and up)
+export interface SkyVoiceDemoVideoSection {
+  id?: string;
+  // Leave out until the file is in public/videos/: the card then shows only its gradient
+  video?: VideoOptionsInterface;
+  // Screen-reader / tooltip text of the pause-play button
+  pauseLabel: string;
+  playLabel: string;
+}
+
 export interface AiVoiceAgentPageDataInterface extends Omit<CommonPageDataInterface, "hero"> {
   hero: SkyVoiceHeroSection;
+  demoVideo?: SkyVoiceDemoVideoSection;
   callFlow?: SkyVoiceCallFlowSection;
   whoFor?: SkyVoiceWhoForSection;
   afterCall?: SkyVoiceAfterCallSection;
@@ -560,4 +589,191 @@ export interface ContactFormPrivacyNoticeDataInterface {
   linkLabel: string;
   href: string;
   suffix: string;
+}
+
+// ===============================
+// CASE STUDY (/portfolio/<slug>)
+// ===============================
+export interface CaseStudyHeroSection {
+  // Rows of the <h1>; `variant: "brand"` colours a word brand blue ("Students")
+  header: SectionHeader;
+  // Wide product shot under the title; the section renders without it
+  heroImage?: ImageOptionsInterface;
+  // "Project info" card on the right of the title (Client, Industry, Services...); hidden when empty
+  projectInfo?: CaseStudyProjectInfo;
+}
+
+export interface CaseStudyProjectInfoItem {
+  label: string;
+  value: string;
+}
+
+export interface CaseStudyProjectInfo {
+  title: string;
+  items: CaseStudyProjectInfoItem[];
+}
+
+export interface CaseStudyCard {
+  title: string;
+  description: string;
+  // Brand-blue card, e.g. the last step of "How It Fits Together"
+  isHighlighted?: boolean;
+  // Icon tile on icon cards (security, technologies): createElement(LuShieldCheck) in the data file
+  icon?: React.ReactNode;
+}
+
+// Heading + description + a grid of cards: The Brief, Where Students Were Getting Lost, Inside the Product
+export interface CaseStudyCardSection {
+  id: string;
+  header: SectionHeader;
+  cards: CaseStudyCard[];
+}
+
+export interface CaseStudyStack {
+  title: string;
+  items: string[];
+}
+
+// "How It Fits Together": the flow from content to student, then the stack it's built with
+export interface CaseStudyArchitectureSection {
+  id: string;
+  header: SectionHeader;
+  steps: CaseStudyCard[];
+  stack: CaseStudyStack;
+}
+
+// Dark headline card of the results ("98" / "Mobile performance score")
+export interface CaseStudyKeyResult {
+  value: string;
+  label: string;
+}
+
+export interface CaseStudyResultsSection {
+  id: string;
+  header: SectionHeader;
+  // Shown first, as the dark card; leave it out until there's a real, measured number
+  keyResult?: CaseStudyKeyResult;
+  cards: CaseStudyCard[];
+}
+
+export interface CaseStudyPageDataInterface {
+  metadata: Metadata;
+  hero: CaseStudyHeroSection;
+  brief: CaseStudyCardSection;
+  challenges: CaseStudyCardSection;
+  product: CaseStudyCardSection;
+  architecture: CaseStudyArchitectureSection;
+  results: CaseStudyResultsSection;
+  // Dark icon cards (Technical Engineering & Security)
+  security?: CaseStudyCardSection;
+  // Numbered vertical timeline (Development Approach)
+  approach?: CaseStudyCardSection;
+  // Light icon cards (Technology & Development Expertise)
+  technologies?: CaseStudyCardSection;
+  // Bento grid, the first card is the large brand-blue one (Business Impact)
+  impact?: CaseStudyCardSection;
+  faq?: FAQSection;
+  readyToScale?: ReadyToScaleSectionDataInterface;
+  contactUs?: ContactUsSectionInterface;
+}
+
+// ===============================
+// PORTFOLIO LISTING (/portfolio)
+// ===============================
+// One logo in the hero's tech slider; icon is createElement(Si…) in the data file
+export interface PortfolioTechnology {
+  name: string;
+  icon: React.ReactNode;
+}
+
+export interface PortfolioTechSlider {
+  // Screen-reader name of the slider (it has no visible heading)
+  label: string;
+  technologies: PortfolioTechnology[];
+}
+
+// Shared hero (title rows, description, CTAs) + the core tech slider under the CTAs
+export interface PortfolioHeroSection extends HeroSection {
+  techSlider: PortfolioTechSlider;
+}
+
+export interface PortfolioFilter {
+  id: string;
+  label: string;
+}
+
+export interface PortfolioProjectCard {
+  // Case study URL slug (/portfolio/<slug>), as registered in pageData/portfolio/index.ts
+  slug: string;
+  title: string;
+  // Label shown on the card, e.g. "AI & Machine Learning"
+  category: string;
+  // PortfolioFilter ids the project appears under; "All Projects" always shows it
+  filterIds: string[];
+  description: string;
+  technologies: string[];
+  image: ImageOptionsInterface;
+}
+
+export interface PortfolioListingSection {
+  // Anchor the hero's "Explore Our Work" CTA scrolls to
+  id: string;
+  header: SectionHeader;
+  allProjectsLabel: string;
+  // Screen-reader name of the filter button group
+  filtersLabel: string;
+  // Filters with no matching project are not rendered
+  filters: PortfolioFilter[];
+  ctaLabel: string;
+  projects: PortfolioProjectCard[];
+}
+
+export interface PortfolioPageDataInterface {
+  metadata: Metadata;
+  hero: PortfolioHeroSection;
+  listing: PortfolioListingSection;
+  readyToScale: ReadyToScaleSectionDataInterface;
+  contactUs: ContactUsSectionInterface;
+}
+
+// ===============================
+// FAQ PAGE (/faq)
+// ===============================
+// "View full service / product details →" under a category's questions
+export interface FaqPageCategoryLink {
+  label: string;
+  href: string;
+}
+
+// One category: a filter tab, an <h2> and its questions. faqsItems are picked from faq.data.tsx with PickFaqItems
+export interface FaqPageCategory {
+  id: string;
+  label: string;
+  faqsItems: FaqCommonCardData[];
+  link: FaqPageCategoryLink;
+}
+
+export interface FaqPageListingSection {
+  id: string;
+  // Visible label of the search input
+  searchLabel: string;
+  searchPlaceholder: string;
+  // Screen-reader name of the filter tab group
+  filtersLabel: string;
+  allCategoriesLabel: string;
+  // Live-region text; "{count}" is replaced with the number of questions shown
+  resultsLabel: string;
+  emptyState: {
+    title: string;
+    description: string;
+    clearLabel: string;
+  };
+  categories: FaqPageCategory[];
+}
+
+export interface FaqPageDataInterface {
+  metadata: Metadata;
+  hero: HeroSection;
+  listing: FaqPageListingSection;
+  readyToScale: ReadyToScaleSectionDataInterface;
 }

@@ -65,7 +65,11 @@ function AboutUsPage() {
       )}
       {ABOUT_US_PAGE_DATA?.featuredWorks && (
         <section className="w-full h-auto">
-          <FeaturedWorks data={ABOUT_US_PAGE_DATA.featuredWorks} classNames={`${COMMON_SECTION_PADDING} pt-0! md:pt-0! xl:pt-0!`} showShadow={false} />
+          <FeaturedWorks
+            data={ABOUT_US_PAGE_DATA.featuredWorks}
+            classNames={`${COMMON_SECTION_PADDING} pt-0! md:pt-0! xl:pt-0!`}
+            showShadow={false}
+          />
         </section>
       )}
       {/* {ABOUT_US_PAGE_DATA?.testimonials && (
@@ -75,7 +79,10 @@ function AboutUsPage() {
       )} */}
       {ABOUT_US_PAGE_DATA?.ourTeam && (
         <section className="w-full h-auto overflow-hidden">
-          <OurTeamSection data={ABOUT_US_PAGE_DATA.ourTeam} />
+          <OurTeamSection
+            data={ABOUT_US_PAGE_DATA.ourTeam}
+            classNames={`pb-0! md:pb-0! xl:pb-0!`}
+          />
         </section>
       )}
       {HOME_PAGE_DATA?.readyToScale && (

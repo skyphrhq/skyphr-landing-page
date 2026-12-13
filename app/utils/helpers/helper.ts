@@ -1,6 +1,7 @@
 import { NAVBAR_LINKS_DATA } from "@/app/content/pageContent/navbar.data";
 import { PHONE_NUMBER_FORMATE } from "@/app/utils/constants/numberFormate.constants";
-import { NavbarLinksInterface } from "@/app/utils/interface/data.interface";
+import { FaqCommonCardData, NavbarLinksInterface } from "@/app/utils/interface/data.interface";
+import { isValidElement, type ReactNode } from "react";
 
 export const CreateScrollTrigger = ({
   trigger,
@@ -48,6 +49,16 @@ export const NormalizePath = (path: string) => {
   }
 
   return path.replace(/\/$/, "");
+};
+
+// The nav item with this id at any depth (e.g. "our-products" inside Company), or undefined
+export const FindNavItem = (items: NavbarLinksInterface[], id: string): NavbarLinksInterface | undefined => {
+  for (const item of items) {
+    if (item.id === id) return item;
+    const found = FindNavItem(item.dropDown ?? [], id);
+    if (found) return found;
+  }
+  return undefined;
 };
 
 export const IsNavItemActive = (item: NavbarLinksInterface, pathname: string) => {
@@ -105,3 +116,37 @@ export const GetServiceNavLinks = (groupId: string) =>
   NAVBAR_LINKS_DATA.find((link) => link.id === "services")
     ?.dropDown.find((group) => group.id === groupId)
     ?.dropDown.filter((link) => link.isLink) ?? [];
+
+// Plain text of a ReactNode (FAQ answers are JSX): used for JSON-LD answers and for searching answers on /faq
+export const GetNodeText = (node: ReactNode): string => {
+  if (node === null || node === undefined || typeof node === "boolean") {
+    return "";
+  }
+
+  if (typeof node === "string" || typeof node === "number") {
+    return String(node);
+  }
+
+  if (Array.isArray(node)) {
+    return node.map(GetNodeText).join(" ");
+  }
+
+  if (isValidElement<{ children?: ReactNode }>(node)) {
+    return GetNodeText(node.props.children);
+  }
+
+  return "";
+};
+
+// FAQ entries picked by question from an existing faq.data.tsx array, in the order given, so a page reuses the copy
+// instead of duplicating it. A question that no longer exists fails the build rather than silently dropping out.
+export const PickFaqItems = (items: FaqCommonCardData[], questions: string[]): FaqCommonCardData[] =>
+  questions.map((question) => {
+    const item = items.find((faq) => faq.question.trim() === question);
+
+    if (!item) {
+      throw new Error(`PickFaqItems: no FAQ with the question "${question}"`);
+    }
+
+    return { ...item, question: item.question.trim() };
+  });

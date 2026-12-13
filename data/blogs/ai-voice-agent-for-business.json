@@ -65,78 +65,17 @@
             "keywords": "AI voice agent for business, AI voice agent, AI receptionist, AI phone agent, AI call answering service, 24/7 call answering, automated appointment booking, conversational AI",
             "author": {
               "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
               "jobTitle": "CEO",
               "worksFor": {
-                "@type": "Organization",
-                "name": "Skyphr",
-                "url": "https://skyphr.com"
-              }
+                "@id": "https://skyphr.com/#organization"
+              },
+              "url": "https://skyphr.com/about-us"
             },
             "publisher": {
-              "@type": "Organization",
-              "name": "Skyphr",
-              "url": "https://skyphr.com",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://skyphr.com/favicon/android-chrome-512x512.png",
-                "width": 512,
-                "height": 512
-              }
+              "@id": "https://skyphr.com/#organization"
             }
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Can an AI voice agent answer my business phone?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. It connects to your existing business number or a new one and answers calls just like a receptionist, around the clock."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Will callers know they're talking to AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Modern voice agents sound natural, but we recommend being transparent. Most callers care far more about getting a fast, helpful answer."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How much does an AI receptionist cost?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "It depends on call volume, integrations and how custom the agent is. A custom build usually costs far less over a year than an additional full-time hire."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is an AI voice agent worth it for a small business?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "If missed calls cost you customers, usually yes. Small teams often benefit most, because every missed call matters more."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can it transfer calls to a human?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. You decide when the agent should escalate, and it passes the caller to your team with the conversation context."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How long does it take to set up?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A focused setup can go live in a few weeks, depending on integrations and the number of call flows."
-                }
-              }
-            ]
           }
         ]
       }

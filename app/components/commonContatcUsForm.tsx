@@ -311,7 +311,7 @@ function CommonContactUsForm() {
           error={formErrors.message}
         />
 
-        <div className="mt-2 relative">
+        <div className="mt-2 relative border border-dashed rounded-xl border-(--cta-button-background)">
           <label
             htmlFor="uploadFile"
             className="w-full rounded-xl bg-gray-50 border border-gray-100 p-6 flex flex-col items-start justify-start text-center cursor-pointer hover:bg-gray-100 transition-colors border-dashed">

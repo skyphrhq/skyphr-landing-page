@@ -1,5 +1,6 @@
 import { UIComponent as BlogHero } from "@/app/components/blog/blogHero";
 import { UIComponent as BlogsSideBar } from "@/app/components/blog/blogsSideBar";
+import { UIComponent as CodeBlock } from "@/app/components/blog/codeBlock";
 import { UIComponent as ComparisonTable } from "@/app/components/blog/comparisonTable";
 import { UIComponent as FaqSection } from "@/app/components/blog/faqSection";
 import { UIComponent as TextSection } from "@/app/components/blog/textSection";
@@ -14,6 +15,7 @@ type BlogSectionComponent = ComponentType<Record<string, unknown>>;
 const BLOG_SECTION_COMPONENTS: Record<string, BlogSectionComponent> = {
   "Blog Hero": BlogHero as unknown as BlogSectionComponent,
   "Text Section": TextSection as unknown as BlogSectionComponent,
+  "Code Block": CodeBlock as unknown as BlogSectionComponent,
   "Comparison Table": ComparisonTable as unknown as BlogSectionComponent,
   "FAQ Section": FaqSection as unknown as BlogSectionComponent,
   "Blogs Sidebar": BlogsSideBar as unknown as BlogSectionComponent,
