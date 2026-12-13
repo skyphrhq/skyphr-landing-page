@@ -399,3 +399,47 @@
     transition: none;
   }
 }
+
+/* ---------- Home hero: Sky spotlight card (skyVoiceSpotlightCard.tsx) ---------- */
+/* Faint blueprint grid, faded out towards the edges */
+.skyai-voice-spotlight-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--root-white-color) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--root-white-color) 6%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse at 75% 35%, black 10%, transparent 70%);
+  mask-image: radial-gradient(ellipse at 75% 35%, black 10%, transparent 70%);
+}
+/* Rings that ripple out of Sky's orb, like a call ringing */
+.skyai-voice-spotlight-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--skyai-voice-haze) 55%, transparent);
+  opacity: 0;
+  animation: skyai-voice-spotlight-ripple 3.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+/* Older transcript lines fade out at the top as new ones push them up */
+.skyai-voice-spotlight-fade {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 22%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 22%);
+}
+.skyai-voice-spotlight-typing span {
+  animation: skyai-voice-blink 1s ease-in-out infinite;
+}
+@keyframes skyai-voice-spotlight-ripple {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skyai-voice-spotlight-ring,
+  .skyai-voice-spotlight-typing span {
+    animation: none;
+  }
+}

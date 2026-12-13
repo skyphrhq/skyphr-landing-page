@@ -1,10 +1,14 @@
 import {
   CommonPageDataInterface,
+  ContactUsSectionInterface,
   CTA,
   DevelopmentProcessStep,
+  FAQSection,
   HeroSection,
   ImageOptionsInterface,
+  ReadyToScaleSectionDataInterface,
   SectionHeader,
+  TextChunk,
   VideoOptionsInterface,
 } from "@/app/utils/interface/page.interface";
 import type { CMSImageData } from "@/types/type";
@@ -410,6 +414,22 @@ export interface SkyVoiceHeroSection extends HeroSection {
   stackNote?: string;
 }
 
+// Home "Our Products" card for Sky: copy, CTAs and the call snippet are taken from AI_VOICE_AGENT_PAGE_DATA,
+// so the card never drifts from the /ai-voice-agent page
+export interface SkyVoiceSpotlight {
+  title: TextChunk[][];
+  description: string;
+  // Book a demo (primary) + call Sky (tel:)
+  ctas: CTA[];
+  pageLink: { label: string; href: string };
+  liveLabel: string;
+  sky: SkyVoiceParticipant;
+  caller: SkyVoiceParticipant;
+  // Replayed on a loop: each line appears in turn (Sky "types" first), then the booked ticket
+  script: SkyVoiceScriptLine[];
+  booked: SkyVoiceLanguage["booked"];
+}
+
 // "What happens in 90 seconds": one call, split into timed steps, each with its own stage visual
 export interface SkyVoiceCallFlowStep {
   time: string;
@@ -569,4 +589,90 @@ export interface ContactFormPrivacyNoticeDataInterface {
   linkLabel: string;
   href: string;
   suffix: string;
+}
+
+// ===============================
+// CASE STUDY (/portfolio/<slug>)
+// ===============================
+export interface CaseStudyHeroSection {
+  // Rows of the <h1>; `variant: "brand"` colours a word brand blue ("Students")
+  header: SectionHeader;
+  // Wide product shot under the title; the section renders without it
+  heroImage?: ImageOptionsInterface;
+  // "Project info" card on the right of the title (Client, Industry, Services...); hidden when empty
+  projectInfo?: CaseStudyProjectInfo;
+}
+
+export interface CaseStudyProjectInfoItem {
+  label: string;
+  value: string;
+}
+
+export interface CaseStudyProjectInfo {
+  title: string;
+  items: CaseStudyProjectInfoItem[];
+}
+
+export interface CaseStudyCard {
+  title: string;
+  description: string;
+  // Brand-blue card, e.g. the last step of "How It Fits Together"
+  isHighlighted?: boolean;
+  // Icon tile on icon cards (security, technologies): createElement(LuShieldCheck) in the data file
+  icon?: React.ReactNode;
+}
+
+// Heading + description + a grid of cards: The Brief, Where Students Were Getting Lost, Inside the Product
+export interface CaseStudyCardSection {
+  id: string;
+  header: SectionHeader;
+  cards: CaseStudyCard[];
+}
+
+export interface CaseStudyStack {
+  title: string;
+  items: string[];
+}
+
+// "How It Fits Together": the flow from content to student, then the stack it's built with
+export interface CaseStudyArchitectureSection {
+  id: string;
+  header: SectionHeader;
+  steps: CaseStudyCard[];
+  stack: CaseStudyStack;
+}
+
+// Dark headline card of the results ("98" / "Mobile performance score")
+export interface CaseStudyKeyResult {
+  value: string;
+  label: string;
+}
+
+export interface CaseStudyResultsSection {
+  id: string;
+  header: SectionHeader;
+  // Shown first, as the dark card; leave it out until there's a real, measured number
+  keyResult?: CaseStudyKeyResult;
+  cards: CaseStudyCard[];
+}
+
+export interface CaseStudyPageDataInterface {
+  metadata: Metadata;
+  hero: CaseStudyHeroSection;
+  brief: CaseStudyCardSection;
+  challenges: CaseStudyCardSection;
+  product: CaseStudyCardSection;
+  architecture: CaseStudyArchitectureSection;
+  results: CaseStudyResultsSection;
+  // Dark icon cards (Technical Engineering & Security)
+  security?: CaseStudyCardSection;
+  // Numbered vertical timeline (Development Approach)
+  approach?: CaseStudyCardSection;
+  // Light icon cards (Technology & Development Expertise)
+  technologies?: CaseStudyCardSection;
+  // Bento grid, the first card is the large brand-blue one (Business Impact)
+  impact?: CaseStudyCardSection;
+  faq?: FAQSection;
+  readyToScale?: ReadyToScaleSectionDataInterface;
+  contactUs?: ContactUsSectionInterface;
 }

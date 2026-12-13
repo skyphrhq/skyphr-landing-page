@@ -46,7 +46,7 @@ function ContactUsSection({ data, classNames, headingSize = "DEFAULT" }: Contact
             <div className="flex flex-col md:flex-row lg:flex-col items-stretch lg:items-start justify-stretch gap-8">
               <div
                 className={twMerge(
-                  "contact-card bg-linear-to-br from-[#3846da] via-[#4f5de8] to-[#6d7bfa] w-full p-6 xl:p-10 xl:px-14 lg:h-1/2 grow relative",
+                  "contact-card bg-linear-to-br from-[#3846da] via-[#4f5de8] to-[#6d7bfa] w-full p-6 xl:p-10 xl:px-14 lg:h-1/2 grow relative group overflow-hidden",
                   COMMON_BORDER_RADIUS,
                 )}>
                 <div className="w-full h-full flex flex-col items-start justify-center">
@@ -76,7 +76,7 @@ function ContactUsSection({ data, classNames, headingSize = "DEFAULT" }: Contact
                   src={SkyphrWhiteIcon}
                   width={200}
                   height={200}
-                  className="absolute right-5 bottom-[-20%] opacity-20"
+                  className="absolute right-5 bottom-[-20%] opacity-20 group-hover:opacity-40 transition-opacity duration-500"
                   alt="Skyphr logo"
                   title="Skyphr logo"
                 />

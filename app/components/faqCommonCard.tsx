@@ -1,9 +1,18 @@
 "use client";
 
+import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
 import { FaqCommonCardInterface } from "@/app/utils/interface/common.interface";
 import { twMerge } from "tailwind-merge";
 
-function FaqCommonCard({ question, answer, isOpen, onToggle, index, variant = "CARD", className }: FaqCommonCardInterface) {
+function FaqCommonCard({
+  question,
+  answer,
+  isOpen,
+  onToggle,
+  index,
+  variant = "CARD",
+  className,
+}: FaqCommonCardInterface) {
   // LINE: no background or box, just a bottom border between questions (blog posts, where cards look too heavy)
   const isLine = variant === "LINE";
 
@@ -14,7 +23,8 @@ function FaqCommonCard({ question, answer, isOpen, onToggle, index, variant = "C
         isLine
           ? "border-b border-(--border-color)"
           : twMerge(
-              "rounded-lg border bg-(--about-us-card-bg)",
+              "border bg-(--about-us-card-bg)",
+              COMMON_BORDER_RADIUS,
               isOpen ? "border-(--cta-button-background)" : "border-(--border-color)",
             ),
         className,
@@ -59,7 +69,9 @@ function FaqCommonCard({ question, answer, isOpen, onToggle, index, variant = "C
         }`}>
         <div className="overflow-hidden min-h-0">
           <div className={isLine ? "pb-4 md:pb-5" : "px-4 pb-4 md:px-6 md:pb-5"}>
-            {!isLine && <span className="w-full h-px border border-dashed border-(--border-color) block mb-4 md:mb-5"></span>}
+            {!isLine && (
+              <span className="w-full h-px border border-dashed border-(--border-color) block mb-4 md:mb-5"></span>
+            )}
 
             <div className="text-(--text-secondary-color) text-sm md:text-base font-inter leading-relaxed">
               {answer}

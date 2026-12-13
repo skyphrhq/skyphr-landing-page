@@ -1,29 +1,10 @@
 import type {
-  AboutSection,
-  ContactUsSectionInterface,
-  DeliveryApproachSectionData,
-  DevelopmentProcessSectionData,
-  FAQSection,
-  FeaturedWorkDataInterface,
-  FeaturesIncludeSectionData,
-  HeroSection,
-  IndustriesServeSectionData,
-  OurApproachInterface,
-  OurInsightsSection,
-  OurTeamSectionInterface as OurTeamSectionDataInterface,
-  OurValuesInterface,
-  ProcessSection,
-  ReadyToScaleSectionDataInterface,
-  ServicesSection,
-  TechnologyStackSectionData,
-  TestimonialSection,
-  UseCaseSectionData,
-  WhyChooseSectionData,
-  WhatWeBuildSectionData,
-} from "@/app/utils/interface/page.interface";
-import type {
   BlogListingSection,
   BlogPostData,
+  CaseStudyArchitectureSection,
+  CaseStudyCardSection,
+  CaseStudyHeroSection,
+  CaseStudyResultsSection,
   SkyAiBuiltBySection,
   SkyAiChallengesSection,
   SkyAiHeroSection,
@@ -37,6 +18,30 @@ import type {
   SkyVoiceTrustSection,
   SkyVoiceWhoForSection,
 } from "@/app/utils/interface/data.interface";
+import type {
+  AboutSection,
+  ContactUsSectionInterface,
+  DeliveryApproachSectionData,
+  DevelopmentProcessSectionData,
+  FAQSection,
+  FeaturedWorkDataInterface,
+  FeaturesIncludeSectionData,
+  HeroSection,
+  IndustriesServeSectionData,
+  OurApproachInterface,
+  OurInsightsSection,
+  OurProductsSection,
+  OurTeamSectionInterface as OurTeamSectionDataInterface,
+  OurValuesInterface,
+  ProcessSection,
+  ReadyToScaleSectionDataInterface,
+  ServicesSection,
+  TechnologyStackSectionData,
+  TestimonialSection,
+  UseCaseSectionData,
+  WhatWeBuildSectionData,
+  WhyChooseSectionData,
+} from "@/app/utils/interface/page.interface";
 
 export interface HeroSectionElementInterface {
   data: HeroSection;
@@ -233,5 +238,49 @@ export interface BlogListingSectionInterface {
 
 export interface BlogArticleScreenInterface {
   data: BlogPostData;
+  classNames?: string;
+}
+
+export interface CaseStudyHeroSectionInterface {
+  data: CaseStudyHeroSection;
+  classNames?: string;
+}
+
+// Layout is chosen by the page, not the data: 3 or 4 cards per row, white or grey band
+export interface CaseStudyCardGridSectionInterface {
+  data: CaseStudyCardSection;
+  columns?: 3 | 4 | 5 | 6;
+  tone?: "WHITE" | "GREY";
+  // PLAIN: text card; ICON_LIGHT / ICON_DARK: numbered card with the card's icon tile
+  cardStyle?: "PLAIN" | "ICON_LIGHT" | "ICON_DARK";
+  classNames?: string;
+}
+
+export interface CaseStudyArchitectureSectionInterface {
+  data: CaseStudyArchitectureSection;
+  tone?: "WHITE" | "GREY";
+  classNames?: string;
+}
+
+export interface CaseStudyResultsSectionInterface {
+  data: CaseStudyResultsSection;
+  tone?: "WHITE" | "GREY";
+  classNames?: string;
+}
+
+export interface CaseStudyTimelineSectionInterface {
+  data: CaseStudyCardSection;
+  tone?: "WHITE" | "GREY";
+  classNames?: string;
+}
+
+export interface CaseStudyImpactSectionInterface {
+  data: CaseStudyCardSection;
+  tone?: "WHITE" | "GREY";
+  classNames?: string;
+}
+
+export interface OurProductsSectionInterface {
+  data: OurProductsSection;
   classNames?: string;
 }

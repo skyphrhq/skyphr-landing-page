@@ -1578,3 +1578,69 @@ export const ENTERPRISE_APP_DEVELOPMENT_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
 ];
+export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What type of platform did Skyphr build for Kratika Yoga?",
+    answer: (
+      <p>
+        Skyphr developed a custom e-learning platform combining online yoga courses, protected video streaming, downloadable PDF programmes, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
+      </p>
+    ),
+  },
+  {
+    question: "Why choose custom LMS development instead of a course marketplace?",
+    answer: (
+      <p>
+        Custom LMS development provides greater control over branding, student relationships, course management, and payment experiences. It also gives independent educators more ownership over their digital learning business.
+      </p>
+    ),
+  },
+  {
+    question: "How are paid yoga course videos protected?",
+    answer: (
+      <p>
+        Cloudflare Stream uses signed, time-limited HLS playback tokens. The Node.js backend verifies student authentication and enrolment before generating playback access, helping prevent unauthorised video viewing and link sharing.
+      </p>
+    ),
+  },
+  {
+    question: "Does the platform support UPI payments?",
+    answer: (
+      <p>
+        Yes. Razorpay Checkout supports UPI, debit and credit cards, net banking, and other supported payment methods, while server-side webhook verification connects successful transactions with automated course enrolment.
+      </p>
+    ),
+  },
+  {
+    question: "Can students track their course progress?",
+    answer: (
+      <p>
+        Yes. The student learning portal tracks completed lessons and provides access to enrolled programmes, allowing students to resume their yoga practice across desktop and mobile devices.
+      </p>
+    ),
+  },
+  {
+    question: "Can the instructor manage courses independently?",
+    answer: (
+      <p>
+        Yes. The custom instructor dashboard supports course creation, lesson organisation, video uploads, PDF management, affiliate products, and learner and revenue monitoring without requiring routine developer assistance.
+      </p>
+    ),
+  },
+  {
+    question: "What technologies power the platform?",
+    answer: (
+      <p>
+        The platform uses Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma ORM, and Tailwind CSS, alongside Razorpay for payments, Cloudflare Stream for video delivery, and Cloudinary for media management.
+      </p>
+    ),
+  },
+  {
+    question: "Can this LMS architecture be used for other industries?",
+    answer: (
+      <p>
+        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organisations that want to sell and deliver digital learning programmes.
+      </p>
+    ),
+  },
+];
