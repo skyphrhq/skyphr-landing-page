@@ -132,7 +132,7 @@ function NavBarComponent() {
         ease: "power4.inOut",
         scrollTrigger: {
           trigger: document.body,
-          start: "top -100",
+          start: "top -10",
           toggleActions: "play none none reverse",
         },
       });
@@ -142,7 +142,7 @@ function NavBarComponent() {
         ease: "power4.inOut",
         scrollTrigger: {
           trigger: document.body,
-          start: "top -100",
+          start: "top -20",
           toggleActions: "play none none reverse",
         },
       });
