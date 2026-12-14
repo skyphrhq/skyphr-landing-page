@@ -2,6 +2,7 @@
 import CaseStudyProjectInfoCard from "@/app/components/caseStudyProjectInfoCard";
 import { gsap } from "@/app/lib/gsap";
 import { HERO_REVEAL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { CaseStudyHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
@@ -27,20 +28,22 @@ function CaseStudyHeroSection({ data, classNames }: CaseStudyHeroSectionInterfac
           <div className="lg:max-w-[58%] xl:w-[65%]">
             <h1 className="skyphr-hero-rise font-instrument-sans text-4xl font-bold leading-[1.08] tracking-tight text-(--text-main-color) md:text-5xl xl:text-[64px]">
               {data.header.title.map((titleRow, rowIndex) => (
-                <span key={rowIndex} className="block">
-                  {/* The trailing " " keeps real word spaces in the HTML */}
-                  {titleRow.map((chunk, index) => (
-                    <Fragment key={index}>
-                      <span
-                        className={twMerge(
-                          chunk.variant === "brand" && "text-(--cta-button-background)",
-                          chunk.classNames,
-                        )}>
-                        {chunk.text.trim()}
-                      </span>{" "}
-                    </Fragment>
-                  ))}
-                </span>
+                <Fragment key={rowIndex}>
+                  <span className={twMerge("block", MOBILE_TITLE_FLOW.ROW)}>
+                    {/* The trailing " " keeps real word spaces in the HTML */}
+                    {titleRow.map((chunk, index) => (
+                      <Fragment key={index}>
+                        <span
+                          className={twMerge(
+                            chunk.variant === "brand" && "text-(--cta-button-background)",
+                            chunk.classNames,
+                          )}>
+                          {chunk.text.trim()}
+                        </span>{" "}
+                      </Fragment>
+                    ))}
+                  </span>{" "}
+                </Fragment>
               ))}
             </h1>
             {data.header.description?.map((description, index) => (

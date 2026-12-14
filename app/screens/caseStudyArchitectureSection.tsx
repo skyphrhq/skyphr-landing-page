@@ -109,7 +109,7 @@ function CaseStudyArchitectureSection({ data, tone = "GREY", classNames }: CaseS
           <CaseStudySectionHeader
             header={data.header}
             className="px-0! pb-0! md:pb-0! w-full! xmd:max-w-[90%] m-0!"
-            h2ParentClass="items-start"
+            h2ParentClass="items-start max-md:text-start"
             headerParentClass="justify-start gap-y-0 leading-tight lg:gap-y-1"
             descriptionClass="mx-0 max-w-140 text-left text-(--text-secondary-color) xl:text-lg"
           />

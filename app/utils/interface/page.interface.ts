@@ -124,6 +124,16 @@ export interface OurInsightsSection {
   header: SectionHeader;
   readMoreLabel: string;
   featuredLabel: string;
+  cta?: CTA; // "Explore Insights" button under the cards, links to /blog
+}
+
+// The cards are the newest case studies from the /portfolio listing (passed to the section as `projects`)
+export interface LatestCaseStudiesSection {
+  header: SectionHeader;
+  // Link label on each card, e.g. "View Case Study"
+  ctaLabel: string;
+  // "Explore All Case Studies" button under the cards, links to /portfolio
+  cta?: CTA;
 }
 
 export interface ReadyToScaleSectionDataInterface {
@@ -249,6 +259,7 @@ export interface CommonPageDataInterface {
   services?: ServicesSection;
   process?: ProcessSection;
   ourProducts?: OurProductsSection;
+  latestCaseStudies?: LatestCaseStudiesSection;
   testimonials?: TestimonialSection;
   faq?: FAQSection;
   ourInsights?: OurInsightsSection;

@@ -3,9 +3,10 @@ import CTAButton from "@/app/components/common/ctaButton";
 import SkyVoiceCallConsole from "@/app/components/skyVoiceCallConsole";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { SkyVoiceHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { LuArrowRight } from "react-icons/lu";
 import { twMerge } from "tailwind-merge";
 
@@ -37,26 +38,32 @@ function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface)
 
       <div className="skyphr-container">
         <div className="mx-auto flex max-w-295 flex-col items-center text-center">
-          <h1 className="flex flex-col items-center justify-center gap-2">
+          <h1 className={twMerge("flex flex-col items-center justify-center gap-2", MOBILE_TITLE_FLOW.HEADING)}>
             {data?.header?.title?.map((titleRow, rowIndex) => (
-              <span
-                className="font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[75px] 2xl:text-[92px] font-bold text-(--text-main-color)"
-                key={rowIndex}>
-                {titleRow?.map((chunk, index) => {
-                  return (
-                    <span
-                      className={twMerge(
-                        "font-instrument-sans reveal-animation px-2",
-                        chunk?.classNames,
-                        chunk?.variant === "italic" &&
-                          "italic font-bold! font-playfair-display skyai-voice-headline-accent ",
-                      )}
-                      key={index}>
-                      {chunk.text}
-                    </span>
-                  );
-                })}
-              </span>
+              <Fragment key={rowIndex}>
+                <span
+                  className={twMerge(
+                    "font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[75px] 2xl:text-[92px] font-bold text-(--text-main-color)",
+                    MOBILE_TITLE_FLOW.ROW,
+                  )}>
+                  {titleRow?.map((chunk, index) => {
+                    return (
+                      <span
+                        className={twMerge(
+                          "font-instrument-sans reveal-animation px-2",
+                          // Chunks have no spaces between them, so below md each must be its own inline-block or the row can't wrap
+                          MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
+                          chunk?.classNames,
+                          chunk?.variant === "italic" &&
+                            "italic font-bold! font-playfair-display skyai-voice-headline-accent ",
+                        )}
+                        key={index}>
+                        {chunk.text}
+                      </span>
+                    );
+                  })}
+                </span>{" "}
+              </Fragment>
             ))}
           </h1>
 

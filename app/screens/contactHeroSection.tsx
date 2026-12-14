@@ -3,10 +3,11 @@ import HumanRoboHand from "@/app/assets/webp/skyphr-robo-human-hand.webp";
 import CTAButton from "@/app/components/common/ctaButton";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { ContactHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
 function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHeroSectionInterface) {
@@ -35,27 +36,32 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
           ref={animationContainer}
           className="w-ful h-full relative z-20 flex flex-col items-center max-w-4xl mx-auto justify-center">
           {/* One <h1> per page: title rows are block spans inside it, not separate <h1>s */}
-          <h1 className="flex flex-col items-center justify-center leading-[1.1]">
+          <h1 className={twMerge("flex flex-col items-center justify-center leading-[1.1] max-md:text-center", MOBILE_TITLE_FLOW.HEADING)}>
             {data?.header?.title?.map((title, rowIndex) => {
               return (
-                <span
-                  className="block font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)"
-                  key={rowIndex}>
-                  {title?.map((chunk, index) => {
-                    return (
-                      <span
-                        className={twMerge(
-                          "font-instrument-sans reveal-animation",
-                          chunk?.classNames,
-                          "reveal-animation",
-                          chunk?.variant === "italic" && "italic font-semibold font-playfair-display text-(--cta-button-background)",
-                        )}
-                        key={index}>
-                        {chunk.text}
-                      </span>
-                    );
-                  })}
-                </span>
+                <Fragment key={rowIndex}>
+                  <span
+                    className={twMerge(
+                      "block font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)",
+                      MOBILE_TITLE_FLOW.ROW,
+                    )}>
+                    {title?.map((chunk, index) => {
+                      return (
+                        <span
+                          className={twMerge(
+                            "font-instrument-sans reveal-animation",
+                            chunk?.classNames,
+                            "reveal-animation",
+                            chunk?.variant === "italic" && "italic font-semibold font-playfair-display text-(--cta-button-background)",
+                            chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                          )}
+                          key={index}>
+                          {chunk.text}
+                        </span>
+                      );
+                    })}
+                  </span>{" "}
+                </Fragment>
               );
             })}
           </h1>

@@ -7,7 +7,7 @@ description: "Deploy an AI voice agent that answers calls 24/7, qualifies leads,
 
 Sky is live in beta
 
-Sky is the AI voice agent built by Skyphr to handle business phone calls 24/7. It answers callers in real time, understands what they need, answers approved questions, qualifies leads, books appointments, and saves every important call detail for your team.
+Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs. Responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.
 
 [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
 

@@ -90,9 +90,9 @@ export const HOME_PAGE_DATA: CommonPageDataInterface = {
     header: {
       title: [
         [
-          { text: "Skyphr Builds Scalable" },
-          { text: "Digital Products & AI Systems", variant: "italic" },
-          { text: "for Modern Businesses" },
+          { text: "An Engineering-First Studio" },
+          { text: "Built for Speed, Scale &", variant: "italic" },
+          { text: "Real Business Outcomes" },
         ],
       ],
       description: [
@@ -207,6 +207,24 @@ export const HOME_PAGE_DATA: CommonPageDataInterface = {
     },
     faqsItems: HOME_PAGE_FAQ_DATA,
   },
+  latestCaseStudies: {
+    header: {
+      title: [[{ text: "Our Latest" }], [{ text: "Case " }, { text: "Studies", variant: "italic" }]],
+      description: [
+        [
+          {
+            text: "See how we turn ideas into AI products, SaaS platforms, and custom software that solve real business problems, from first sketch to launch and beyond.",
+          },
+        ],
+      ],
+    },
+    ctaLabel: "View Case Study",
+    cta: {
+      label: "Explore All Case Studies",
+      href: "/portfolio",
+      variant: "CTA_PRIMARY",
+    },
+  },
   ourInsights: {
     header: {
       title: [[{ text: "Insights That Build" }], [{ text: "Better " }, { text: "Products", variant: "italic" }]],
@@ -220,6 +238,11 @@ export const HOME_PAGE_DATA: CommonPageDataInterface = {
     },
     readMoreLabel: "Read article",
     featuredLabel: "Featured",
+    cta: {
+      label: "Explore Insights",
+      href: "/blog",
+      variant: "CTA_PRIMARY",
+    },
   },
   readyToScale: {
     header: {

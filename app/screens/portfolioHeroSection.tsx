@@ -4,6 +4,7 @@ import HeroBgAbstract from "@/app/components/heroBgAbstract";
 import PortfolioTechSlider from "@/app/components/portfolioTechSlider";
 import { gsap } from "@/app/lib/gsap";
 import { HERO_REVEAL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { PortfolioHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import { Fragment, useRef } from "react";
@@ -33,21 +34,24 @@ function PortfolioHeroSection({ data, classNames }: PortfolioHeroSectionInterfac
         <div className="mx-auto flex max-w-5xl flex-col items-center text-center">
           <h1 className="font-instrument-sans text-4xl font-bold leading-[1.08] tracking-tight text-(--text-main-color) md:text-5xl xl:text-[64px] 2xl:text-[72px]">
             {data.header.title.map((titleRow, rowIndex) => (
-              <span key={rowIndex} className="skyphr-hero-rise block">
-                {/* The trailing " " keeps real word spaces in the HTML */}
-                {titleRow.map((chunk, index) => (
-                  <Fragment key={index}>
-                    <span
-                      className={twMerge(
-                        chunk.variant === "italic" &&
-                          "italic font-semibold font-playfair-display text-(--cta-button-background)",
-                        chunk.classNames,
-                      )}>
-                      {chunk.text.trim()}
-                    </span>{" "}
-                  </Fragment>
-                ))}
-              </span>
+              <Fragment key={rowIndex}>
+                <span className={twMerge("skyphr-hero-rise block", MOBILE_TITLE_FLOW.ROW)}>
+                  {/* The trailing " " keeps real word spaces in the HTML */}
+                  {titleRow.map((chunk, index) => (
+                    <Fragment key={index}>
+                      <span
+                        className={twMerge(
+                          chunk.variant === "italic" &&
+                            "italic font-semibold font-playfair-display text-(--cta-button-background)",
+                          chunk.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                          chunk.classNames,
+                        )}>
+                        {chunk.text.trim()}
+                      </span>{" "}
+                    </Fragment>
+                  ))}
+                </span>{" "}
+              </Fragment>
             ))}
           </h1>
 
