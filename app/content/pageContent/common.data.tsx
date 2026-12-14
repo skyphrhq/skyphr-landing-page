@@ -1,6 +1,6 @@
+import ApplicationEngineeringListingIMG from "@/app/assets/webp/application-engineering-listing.webp";
 import AiDevelopmentAutomationListingIMG from "@/app/assets/webp/artificial-intelligence-&-automation-listing.webp";
 import CustomSoftwareDevelopmentListingIMG from "@/app/assets/webp/custom-software-engineering-listing.webp";
-import ApplicationEngineeringListingIMG from "@/app/assets/webp/application-engineering-listing.webp";
 import MockupFive from "@/app/assets/webp/mockup-five.webp";
 import MockupFour from "@/app/assets/webp/mockup-four.webp";
 import MockupOne from "@/app/assets/webp/mockup-one.webp";
@@ -137,7 +137,7 @@ export const ABOUT_US_INFO_CARD_DATA: AboutUsCardsDataArrayInterface[] = [
     direction: "BOTTOM_LEFT",
     icon: <FaClock className="text-lg md:text-xl text-(--text-main-color)" />,
     count: 4,
-    label: "Years Building Scalable Digital Producnets",
+    label: "Years Building Scalable Digital Products",
   },
   {
     direction: "BOTTOM_RIGHT",
