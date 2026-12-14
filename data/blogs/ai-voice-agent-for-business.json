@@ -51,7 +51,7 @@
         "@graph": [
           {
             "@type": "BlogPosting",
-            "headline": "AI Voice Agent for Business: How It Works, What It Costs You Not to Have One",
+            "headline": "AI Voice Agent for Business: How It Works and What It Costs You Not to Have One",
             "description": "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI.",
             "datePublished": "2026-10-08",
             "dateModified": "2026-10-08",
@@ -104,7 +104,7 @@
     {
       "type": "Blog Hero",
       "data": {
-        "title": "AI Voice Agent for Business: How It Works, What It Costs You Not to Have One",
+        "title": "AI Voice Agent for Business: How It Works and What It Costs You Not to Have One",
         "excerpt": "Missed calls mean lost customers. An AI voice agent answers every call 24/7, holds natural conversations, books appointments and captures leads automatically, even at 2 a.m. In this guide, learn how AI voice agents work, how they compare to IVR, the best use cases by industry, and what to check before you invest in one for your business.",
         "authorName": "Varun Patel",
         "authorRole": "CEO",
@@ -113,7 +113,7 @@
           "url": "./public/blog/images/hero/ai-voice-agent-for-business-hero.webp",
           "width": 1900,
           "height": 997,
-          "alt": "AI Voice Agent for Business: How It Works, What It Costs You Not to Have One"
+          "alt": "AI Voice Agent for Business: How It Works and What It Costs You Not to Have One"
         }
       }
     },

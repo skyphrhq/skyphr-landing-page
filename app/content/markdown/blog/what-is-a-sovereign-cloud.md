@@ -25,11 +25,11 @@ It usually rests on three pillars:
 - **Operational sovereignty.** The infrastructure is run and supported by vetted local staff, under local law.
 - **Technical sovereignty.** You control the encryption keys and access logs, and you can move your workloads out if you need to.
 
-The key point: a sovereign cloud is not just about where the server sits. A data centre in Mumbai run by a company that must answer to a foreign government is "local", but not fully sovereign. Laws like the US CLOUD
+The key point: a sovereign cloud is not just about where the server sits. A data center in Mumbai run by a company that must answer to a foreign government is "local", but not fully sovereign. Laws like the US CLOUD
 
 Act let authorities request data from US providers even when it is stored abroad. Sovereignty is about whose rules apply, not just whose soil.
 
-You'll also hear related terms like data residency, data localisation, in-country cloud or government community cloud. Data residency answers "where is my data?" Sovereignty answers "who controls it?"
+You'll also hear related terms like data residency, data localization, in-country cloud or government community cloud. Data residency answers "where is my data?" Sovereignty answers "who controls it?"
 
 ## Sovereign cloud vs public cloud: what's the difference?
 
@@ -43,7 +43,7 @@ Best for	General apps, global reach	Regulated, sensitive or public-sector data
 ## How does a sovereign cloud work? A typical data journey
 
 1. A customer submits data through your app, such as a health record, payment detail or ID document.
-2. The data is stored only in data centres inside the country, including backups.
+2. The data is stored only in data centers inside the country, including backups.
 3. It is encrypted with keys that you hold, not the cloud provider.
 4. Only approved, locally based staff can access the systems that run it.
 5. Every access is logged, and you can audit those logs at any time.
@@ -62,7 +62,7 @@ Sovereign cloud has moved from a niche government topic to a mainstream business
 
 ## 6 benefits of a sovereign cloud for your business
 
-1. **Easier regulatory compliance.** Meeting data localisation and data protection rules is simpler when the platform is built for them.
+1. **Easier regulatory compliance.** Meeting data localization and data protection rules is simpler when the platform is built for them.
 2. **Lower legal risk.** Your data stays out of reach of foreign laws and cross-border data requests.
 3. **Access to regulated contracts.** Government, banking, and healthcare deals often require in-country hosting to even qualify.
 4. **More customer trust.** "Your data never leaves India" is a strong, simple promise in sales conversations.
@@ -82,8 +82,8 @@ Then add the risk side: the cost of a forced migration if a client or regulator 
 - **Government and public sector:** citizen services, records and e-governance platforms.
 - **Banking, fintech and insurance:** payment data, KYC records and transaction systems.
 - **Healthcare:** patient records, diagnostics, telemedicine and hospital management systems.
-- **Defence and aerospace:** sensitive engineering, supply-chain and operational data.
-- **Education and edtech:** student records and exam data, especially for government programmes.
+- **Defense and aerospace:** sensitive engineering, supply-chain and operational data.
+- **Education and edtech:** student records and exam data, especially for government programs.
 - **Legal and consulting firms:** client files and confidential case documents.
 - **SaaS companies:** selling into regulated industries or regions with strict data rules.
 - **AI products:** training data, model hosting and inference logs that contain personal data.
@@ -93,7 +93,7 @@ Then add the risk side: the cost of a forced migration if a client or regulator 
 Before you invest, ask these questions:
 
 - **Where exactly is the data stored?** Check primary storage, backups and disaster recovery sites. All of them should be in-country.
-- **Which laws does the provider fall under?** A local data centre owned by a foreign company may still face foreign legal requests.
+- **Which laws does the provider fall under?** A local data center owned by a foreign company may still face foreign legal requests.
 - **Who holds the encryption keys?** Ideally you do, through your own key management.
 - **Who can access the systems?** Ask where support staff are based and how access is approved and logged.
 - **Is it certified?** Look for MeitY empanelment for government work, plus ISO 27001 and SOC 2.
@@ -117,7 +117,7 @@ Building AI into a regulated product? Our [custom AI agents and integrations](ht
 ## Frequently asked questions
 
 Is a sovereign cloud the same as a private cloud?
-No. A private cloud is dedicated to one organisation but can be hosted anywhere. A sovereign cloud is about jurisdiction and control. It can be public, private, or hybrid, as long as data and operations stay under local law.
+No. A private cloud is dedicated to one organization but can be hosted anywhere. A sovereign cloud is about jurisdiction and control. It can be public, private, or hybrid, as long as data and operations stay under local law.
 
 Does India require all data to be stored in India?
 Not as a general rule. The DPDP Act allows transfers abroad unless the government restricts a country, and those rules are expected to apply from May 2027. Sector rules, such as RBI's payment data rules and MeitY rules for government workloads, do require local storage. Check with your legal advisor for your specific case.

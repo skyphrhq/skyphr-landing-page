@@ -149,7 +149,7 @@ We continuously refine experiences using feedback, analytics, and user behavior 
 
 The principles behind every design decision, ensuring we create meaningful digital experiences that deliver business value.
 
-### Design With Purpose
+### Design with Purpose
 
 Every screen, interaction, and workflow should solve a real problem. We focus on creating experiences that serve both users and business objectives.
 

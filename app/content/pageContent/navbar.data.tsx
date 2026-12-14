@@ -53,7 +53,7 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
         dropDown: [
           {
             id: "rag-development-services",
-            label: "Rag Development Services",
+            label: "RAG Development Services",
             href: "/services/rag-development-services",
             type: "link",
             isLink: true,
@@ -197,7 +197,7 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
         dropDown: [
           {
             id: "ui-ux-design",
-            label: "UI UX Design",
+            label: "UI/UX Design",
             href: "/services/ui-ux-design",
             type: "link",
             isLink: true,

@@ -8,6 +8,7 @@ import type {
   FaqPageListingSection,
   PortfolioHeroSection,
   PortfolioListingSection,
+  PortfolioProjectCard,
   SkyAiBuiltBySection,
   SkyAiChallengesSection,
   SkyAiHeroSection,
@@ -31,6 +32,7 @@ import type {
   FeaturesIncludeSectionData,
   HeroSection,
   IndustriesServeSectionData,
+  LatestCaseStudiesSection,
   OurApproachInterface,
   OurInsightsSection,
   OurProductsSection,
@@ -79,6 +81,12 @@ export interface FrequentlyAskedQuestionsInterface {
 export interface OurInsightsSectionInterface {
   data: OurInsightsSection;
   posts: BlogPostData[];
+  classNames?: string;
+}
+
+export interface LatestCaseStudiesSectionInterface {
+  data: LatestCaseStudiesSection;
+  projects: PortfolioProjectCard[];
   classNames?: string;
 }
 

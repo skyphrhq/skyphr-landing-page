@@ -28,7 +28,7 @@ Our expertise spans SaaS development, AI-powered applications, workflow automati
 
 ## The Values That Drive Us
 
-The principles that guide every decision we make from product strategy and design to engineering and delivery. These values help us build meaningful digital experiences and long-lasting partnerships.
+The principles that guide every decision we make, from product strategy and design to engineering and delivery. These values help us build meaningful digital experiences and long-lasting partnerships.
 
 ### Clarity Over Complexity
 

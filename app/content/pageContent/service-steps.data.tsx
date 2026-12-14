@@ -185,7 +185,7 @@ export const SAAS_DEVELOPMENT_SERVICE_STEPS_WE_FOLLOW: OurStepsDataInterface[] =
   {
     num: "04",
     title: "Launch & Growth",
-    desc: "We help launch confidently while continuously optimizing for user feedback, business performance, and growth opportunities.",
+    desc: "We help you launch confidently while continuously optimizing for user feedback, business performance, and growth opportunities.",
     icon: <FaRocket className="w-4 h-4 md:w-6 md:h-6 text-gray-800" />,
     iconBgColor: "bg-indigo-50",
     numBgColor: "bg-indigo-100",
@@ -198,7 +198,7 @@ export const SAAS_DEVELOPMENT_SERVICE_STEPS_WE_FOLLOW: OurStepsDataInterface[] =
 export const HIRE_REACT_JS_DEVELOPER: OurStepsDataInterface[] = [
   {
     num: "01",
-    title: "Build For Scale",
+    title: "Build for Scale",
     desc: "We architect React applications that support future growth without requiring expensive rewrites.",
     icon: <FaRegCompass className="w-4 h-4 md:w-6 md:h-6 text-gray-800" />,
     iconBgColor: "bg-purple-50",

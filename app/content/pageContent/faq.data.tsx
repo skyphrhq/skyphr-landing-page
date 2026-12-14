@@ -77,8 +77,8 @@ export const FAQ_DATA: FaqCommonCardData[] = [
         page or{" "}
         <a
           href="https://cal.com/skyphr/30min"
-          title="Book A Call"
-          aria-label="Book A Call"
+          title="Book a Call"
+          aria-label="Book a Call"
           rel="noopener noreferrer"
           target="_blank"
           className="font-semibold underline cursor-pointer">
@@ -188,7 +188,7 @@ export const SKY_AI_PAGE_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
-    question: " What AI development services do you provide?",
+    question: "What AI development services do you provide?",
     answer: (
       <p>
         Our <span className="font-semibold">AI development</span> services include
@@ -656,26 +656,26 @@ export const HIRE_GSAP_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
 
 export const HIRE_FULL_STACK_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
   {
-    question: "What is a Full Stack Developer?",
+    question: "What is a full-stack developer?",
     answer: (
       <p>
-        A Full Stack Developer works across both{" "}
+        A full-stack developer works across both{" "}
         <span className="font-semibold">front-end and back-end development</span>, handling user interfaces, databases,
         APIs, server-side logic, and application deployment.
       </p>
     ),
   },
   {
-    question: "Why should I hire Full Stack Developers?",
+    question: "Why should I hire full-stack developers?",
     answer: (
       <p>
-        Hiring Full Stack Developers helps reduce development complexity, improve collaboration, accelerate delivery,
+        Hiring full-stack developers helps reduce development complexity, improve collaboration, accelerate delivery,
         and lower overall <span className="font-semibold">development costs</span>.
       </p>
     ),
   },
   {
-    question: "What technologies do your Full Stack Developers specialize in?",
+    question: "What technologies do your full-stack developers specialize in?",
     answer: (
       <p>
         Our developers work with{" "}
@@ -688,7 +688,7 @@ export const HIRE_FULL_STACK_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
-    question: "Can I hire a dedicated Full Stack Developer?",
+    question: "Can I hire a dedicated full-stack developer?",
     answer: (
       <p>
         Yes. We offer dedicated developer engagement models where resources work{" "}
@@ -697,7 +697,7 @@ export const HIRE_FULL_STACK_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
-    question: "Do you provide Full Stack Developers for SaaS development?",
+    question: "Do you provide full-stack developers for SaaS development?",
     answer: (
       <p>
         Absolutely. We specialize in <span className="font-semibold">SaaS application development</span>, multi-tenant
@@ -709,13 +709,13 @@ export const HIRE_FULL_STACK_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can your developers work with our existing team?",
     answer: (
       <p>
-        Yes. Our Full Stack Developers can seamlessly integrate with your internal engineering, product, and design
+        Yes. Our full-stack developers can seamlessly integrate with your internal engineering, product, and design
         teams.
       </p>
     ),
   },
   {
-    question: "How quickly can we onboard a Full Stack Developer?",
+    question: "How quickly can we onboard a full-stack developer?",
     answer: (
       <p>
         Depending on project requirements, developers can typically be onboarded within{" "}
@@ -901,7 +901,7 @@ export const HIRE_NODE_JS_DEVELOPER_FAQ_DATA: FaqCommonCardData[] = [
     answer: (
       <p>
         We build SaaS platforms, enterprise applications, REST APIs, GraphQL services, real-time applications,
-        e-commerce platforms, and <span className="font-semibold">microservices architectures</span>.
+        eCommerce platforms, and <span className="font-semibold">microservices architectures</span>.
       </p>
     ),
   },
@@ -1594,7 +1594,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "What type of platform did Skyphr build for Kratika Yoga?",
     answer: (
       <p>
-        Skyphr developed a custom e-learning platform combining online yoga courses, protected video streaming, downloadable PDF programmes, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
+        Skyphr developed a custom e-learning platform combining online yoga courses, protected video streaming, downloadable PDF programs, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
       </p>
     ),
   },
@@ -1610,7 +1610,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "How are paid yoga course videos protected?",
     answer: (
       <p>
-        Cloudflare Stream uses signed, time-limited HLS playback tokens. The Node.js backend verifies student authentication and enrolment before generating playback access, helping prevent unauthorised video viewing and link sharing.
+        Cloudflare Stream uses signed, time-limited HLS playback tokens. The Node.js backend verifies student authentication and enrollment before generating playback access, helping prevent unauthorized video viewing and link sharing.
       </p>
     ),
   },
@@ -1618,7 +1618,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "Does the platform support UPI payments?",
     answer: (
       <p>
-        Yes. Razorpay Checkout supports UPI, debit and credit cards, net banking, and other supported payment methods, while server-side webhook verification connects successful transactions with automated course enrolment.
+        Yes. Razorpay Checkout supports UPI, debit and credit cards, net banking, and other supported payment methods, while server-side webhook verification connects successful transactions with automated course enrollment.
       </p>
     ),
   },
@@ -1626,7 +1626,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can students track their course progress?",
     answer: (
       <p>
-        Yes. The student learning portal tracks completed lessons and provides access to enrolled programmes, allowing students to resume their yoga practice across desktop and mobile devices.
+        Yes. The student learning portal tracks completed lessons and provides access to enrolled programs, allowing students to resume their yoga practice across desktop and mobile devices.
       </p>
     ),
   },
@@ -1634,7 +1634,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can the instructor manage courses independently?",
     answer: (
       <p>
-        Yes. The custom instructor dashboard supports course creation, lesson organisation, video uploads, PDF management, affiliate products, and learner and revenue monitoring without requiring routine developer assistance.
+        Yes. The custom instructor dashboard supports course creation, lesson organization, video uploads, PDF management, affiliate products, and learner and revenue monitoring without requiring routine developer assistance.
       </p>
     ),
   },
@@ -1650,7 +1650,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can this LMS architecture be used for other industries?",
     answer: (
       <p>
-        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organisations that want to sell and deliver digital learning programmes.
+        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organizations that want to sell and deliver digital learning programs.
       </p>
     ),
   },
@@ -1750,7 +1750,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can the AI receptionist book appointments during a call?",
     answer: (
       <p>
-        Yes. Sky integrates with Cal.com to check live availability and support appointment booking, rescheduling and cancellation during the call. HMAC-verified webhooks help synchronise booking updates with the platform.
+        Yes. Sky integrates with Cal.com to check live availability and support appointment booking, rescheduling and cancellation during the call. HMAC-verified webhooks help synchronize booking updates with the platform.
       </p>
     ),
   },
@@ -1774,7 +1774,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
     question: "How does Sky keep different businesses' data separate?",
     answer: (
       <p>
-        Sky uses a multi-tenant architecture with tenant-level isolation across its 31 database models and scoped API authorisation. Its security implementation also includes JWT authentication, Argon2id password hashing and administrator TOTP two-factor authentication.
+        Sky uses a multi-tenant architecture with tenant-level isolation across its 31 database models and scoped API authorization. Its security implementation also includes JWT authentication, Argon2id password hashing and administrator TOTP two-factor authentication.
       </p>
     ),
   },
@@ -1806,7 +1806,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
     question: "What happens to tasks after a call ends?",
     answer: (
       <p>
-        Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarisation, structured lead extraction, notifications, CSV report generation, booking synchronisation and usage rollups.
+        Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarization, structured lead extraction, notifications, CSV report generation, booking synchronization and usage rollups.
       </p>
     ),
   },
@@ -1825,7 +1825,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
     question: "What is Glimps and how does its AI photo matching platform work?",
     answer: (
       <p>
-        Glimps is an AI-powered event photo sharing platform that uses facial recognition to help guests find their photographs. Guests scan an event QR code, complete selfie liveness verification and receive a personalised gallery based on facial matching.
+        Glimps is an AI-powered event photo sharing platform that uses facial recognition to help guests find their photographs. Guests scan an event QR code, complete selfie liveness verification and receive a personalized gallery based on facial matching.
       </p>
     ),
   },
@@ -1841,7 +1841,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
     question: "How does facial recognition development help automate event photography?",
     answer: (
       <p>
-        Facial recognition can automate photo identification by detecting and matching faces across large image collections. This reduces the need for manual tagging and helps photographers deliver personalised event galleries.
+        Facial recognition can automate photo identification by detecting and matching faces across large image collections. This reduces the need for manual tagging and helps photographers deliver personalized event galleries.
       </p>
     ),
   },

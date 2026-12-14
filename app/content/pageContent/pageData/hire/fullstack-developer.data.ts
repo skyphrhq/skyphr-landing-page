@@ -74,12 +74,12 @@ export const FULLSTACK_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
           "Build multi-tenant SaaS applications designed for scalability, reliability, subscription management, and long-term growth.",
       },
       {
-        title: "Front-End Development",
+        title: "Frontend Development",
         description:
           "Create responsive, interactive, and modern user experiences using leading JavaScript frameworks and UI technologies.",
       },
       {
-        title: "Back-End Development",
+        title: "Backend Development",
         description:
           "Develop secure APIs, business logic, database architecture, authentication systems, and integrations that power mission-critical applications.",
       },
@@ -177,7 +177,7 @@ export const FULLSTACK_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
     },
     groups: [
       {
-        title: "Front-End Technologies",
+        title: "Frontend Technologies",
         technologies: [
           { name: "React.js" },
           { name: "Next.js" },
@@ -191,7 +191,7 @@ export const FULLSTACK_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
         ],
       },
       {
-        title: "Back-End Technologies",
+        title: "Backend Technologies",
         technologies: [
           { name: "Node.js" },
           { name: "Express.js" },
@@ -257,11 +257,11 @@ export const FULLSTACK_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
           "Our experts design scalable application architecture, technology stack selection, and development roadmap.",
       },
       {
-        title: "UI/UX & Front-End Development",
+        title: "UI/UX & Frontend Development",
         description: "Create intuitive user experiences and responsive interfaces aligned with business objectives.",
       },
       {
-        title: "Back-End Engineering",
+        title: "Backend Engineering",
         description: "Develop APIs, business logic, databases, authentication systems, and integrations.",
       },
       {

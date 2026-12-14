@@ -291,17 +291,17 @@ Our engineers build scalable software architectures that support performance, se
 
 ### Launch & Growth
 
-We help launch confidently while continuously optimizing for user feedback, business performance, and growth opportunities.
+We help you launch confidently while continuously optimizing for user feedback, business performance, and growth opportunities.
 
 ## The Values That Drive Every SaaS Product We Build
 
-The principles that guide every SAAS development project we deliver.
+The principles that guide every SaaS development project we deliver.
 
 ### Clarity Over Complexity
 
 The best software feels effortless. We focus on creating intuitive experiences and streamlined workflows that reduce friction and improve usability.
 
-### Built For Scale
+### Built for Scale
 
 Every architecture decision is made with future growth in mind, ensuring your platform can support increasing users, transactions, and business complexity.
 

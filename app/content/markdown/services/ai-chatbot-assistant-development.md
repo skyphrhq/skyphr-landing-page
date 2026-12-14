@@ -179,7 +179,7 @@ AI assistants can be continuously improved using conversation insights, user fee
 
 ## Industries We Serve
 
-We build AI chatbot and assistant solutions for SaaS, technology, e-commerce, finance, education, healthcare, professional services, real estate, and other growing industries.
+We build AI chatbot and assistant solutions for SaaS, technology, eCommerce, finance, education, healthcare, professional services, real estate, and other growing industries.
 
 ### SaaS & Technology
 

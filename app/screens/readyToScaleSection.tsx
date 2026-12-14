@@ -6,11 +6,13 @@ import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation
 import {
   COMMON_BORDER_RADIUS,
   COMMON_SECTION_PADDING,
+  COMMON_SECTION_TITLE_FONT_SIZE,
   COMPACT_SECTION_HEADING_CLASS,
+  MOBILE_TITLE_FLOW,
 } from "@/app/utils/constants/common.constant";
 import { ReadyToScaleSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
 function ReadyToScaleSection({ data, classNames, headingSize = "DEFAULT" }: ReadyToScaleSectionInterface) {
@@ -39,25 +41,35 @@ function ReadyToScaleSection({ data, classNames, headingSize = "DEFAULT" }: Read
             ref={animationContainer}
             className="w-ful h-full relative z-20 flex flex-col items-center lg:max-w-4xl mx-auto justify-center">
             <div className="w-full h-auto flex flex-col items-center justify-center gap-5">
-              <div className="flex flex-col items-center justify-center gap-2 lg:gap-4">
+              {/* Below md the rows flow inline as one sentence, so the title wraps by word instead of stacking per row */}
+              <div
+                className={twMerge(
+                  "flex flex-col items-center justify-center gap-2 lg:gap-4 max-md:text-center",
+                  MOBILE_TITLE_FLOW.HEADING,
+                )}>
                 {data?.header?.title?.map((text, index) => (
-                  <h2
-                    key={index}
-                    className={twMerge(
-                      "reveal-text-animation font-instrument-sans text-3xl md:text-4xl text-center lg:text-5xl font-bold tracking-tight text-(--text-main-color) flex flex-row items-center justify-center gap-2 lg:gap-4",
-                      headingSize === "COMPACT" && COMPACT_SECTION_HEADING_CLASS,
-                    )}>
-                    {text?.map((word, wordIndex) => (
-                      <span
-                        key={wordIndex}
-                        className={twMerge(
-                          `${word?.variant === "italic" ? "font-playfair-display italic font-semibold text-(--cta-button-background)!" : ""}`,
-                          word?.classNames,
-                        )}>
-                        {word?.text}
-                      </span>
-                    ))}
-                  </h2>
+                  <Fragment key={index}>
+                    <h2
+                      className={twMerge(
+                        "reveal-text-animation font-instrument-sans text-center font-bold tracking-tight text-(--text-main-color) flex flex-row items-center justify-center gap-2.5 lg:gap-4",
+                        COMMON_SECTION_TITLE_FONT_SIZE,
+                        MOBILE_TITLE_FLOW.ROW,
+                        headingSize === "COMPACT" && COMPACT_SECTION_HEADING_CLASS,
+                      )}>
+                      {text?.map((word, wordIndex) => (
+                        <Fragment key={wordIndex}>
+                          <span
+                            className={twMerge(
+                              `${word?.variant === "italic" ? "font-playfair-display italic font-semibold text-(--cta-button-background)!" : ""}`,
+                              word?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                              word?.classNames,
+                            )}>
+                            {word?.text.trim()}
+                          </span>{" "}
+                        </Fragment>
+                      ))}
+                    </h2>{" "}
+                  </Fragment>
                 ))}
               </div>
 

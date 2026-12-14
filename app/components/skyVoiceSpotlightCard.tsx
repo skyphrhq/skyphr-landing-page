@@ -5,7 +5,7 @@ import SkyVoiceSpotlightBubble from "@/app/components/skyVoiceSpotlightBubble";
 import SkyVoiceSpotlightOrb from "@/app/components/skyVoiceSpotlightOrb";
 import SkyVoiceSpotlightTyping from "@/app/components/skyVoiceSpotlightTyping";
 import { gsap, ScrollTrigger } from "@/app/lib/gsap";
-import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
+import { COMMON_BORDER_RADIUS, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { SkyVoiceSpotlightCardInterface } from "@/app/utils/interface/common.interface";
 import { useGSAP } from "@gsap/react";
 import Link from "next/link";
@@ -90,7 +90,11 @@ function SkyVoiceSpotlightCard({ data, className }: SkyVoiceSpotlightCardInterfa
         COMMON_BORDER_RADIUS,
         className,
       )}>
-      <div className={twMerge("relative overflow-hidden  bg-linear-to-br from-(--skyai-night-start) via-(--skyai-navy) to-(--skyai-night-end) ", COMMON_BORDER_RADIUS)}>
+      <div
+        className={twMerge(
+          "relative overflow-hidden  bg-linear-to-br from-(--skyai-night-start) via-(--skyai-navy) to-(--skyai-night-end) ",
+          COMMON_BORDER_RADIUS,
+        )}>
         <div aria-hidden="true" className="skyai-voice-spotlight-grid absolute inset-0" />
         <span
           aria-hidden="true"
@@ -100,9 +104,14 @@ function SkyVoiceSpotlightCard({ data, className }: SkyVoiceSpotlightCardInterfa
         <div className="relative grid grid-cols-[minmax(0,1fr)] gap-10 p-5 sm:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-12 xl:p-14">
           {/* Pitch */}
           <div className="flex flex-col items-start text-left">
-            <h2 className="flex flex-col font-instrument-sans text-[34px] font-bold leading-[1.05] tracking-tight text-(--root-white-color) sm:text-5xl xl:text-6xl">
+            <h2
+              className={twMerge(
+                "flex flex-col font-instrument-sans font-bold leading-[1.05] tracking-tight text-(--root-white-color)",
+                "text-[24px] md:text-[28px] lg:text-[30px] xmd:text-[42px] xl:text-[45px] 2xl:text-[50px]",
+                MOBILE_TITLE_FLOW.HEADING,
+              )}>
               {data.title.map((row, rowIndex) => (
-                <span key={rowIndex} className="block">
+                <span key={rowIndex} className={twMerge("block", MOBILE_TITLE_FLOW.ROW)}>
                   {row.map((chunk, index) => (
                     <span
                       key={index}

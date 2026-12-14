@@ -86,8 +86,8 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
     heroImage: {
       imagePath: SSConsultantsUKCMSWebsiteHeroImage,
       alt: "A High-Performance Website for Heating Service Lead Generation",
-      width: 2480,
-      height: 1200,
+      width: 1900,
+      height: 997,
     },
   },
   brief: {

@@ -129,8 +129,8 @@ export const FAQ_PAGE_DATA: FaqPageDataInterface = {
         label: "Hiring Developers",
         faqsItems: [
           ...PickFaqItems(HIRE_FULL_STACK_DEVELOPER_FAQ_DATA, [
-            "Can I hire a dedicated Full Stack Developer?",
-            "How quickly can we onboard a Full Stack Developer?",
+            "Can I hire a dedicated full-stack developer?",
+            "How quickly can we onboard a full-stack developer?",
             "Can your developers work with our existing team?",
           ]),
           ...PickFaqItems(HIRE_REACT_JS_DEVELOPER_FAQ_DATA, ["How do you ensure code quality?"]),

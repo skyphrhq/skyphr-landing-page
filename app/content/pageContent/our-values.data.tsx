@@ -43,7 +43,7 @@ export const OUR_VALUES_CARD_DATA: OurValueCardInterface[] = [
 export const UI_UX_SERVICE_VALUES_CARD_DATA: OurValueCardInterface[] = [
   {
     id: 1,
-    title: "Design With Purpose",
+    title: "Design with Purpose",
     description:
       "Every screen, interaction, and workflow should solve a real problem. We focus on creating experiences that serve both users and business objectives.",
     icon: <FiLayers className="text-2xl" />,
@@ -205,7 +205,7 @@ export const SAAS_DEVELOPMENT_SERVICE_VALUES_CARD_DATA: OurValueCardInterface[] 
   },
   {
     id: 2,
-    title: "Built For Scale",
+    title: "Built for Scale",
     description:
       "Every architecture decision is made with future growth in mind, ensuring your platform can support increasing users, transactions, and business complexity.",
     icon: <FiTrendingUp className="text-2xl" />,
@@ -321,7 +321,7 @@ export const HIRE_REACT_JS_DEVELOPER_VALUES_CARDS: OurValueCardInterface[] = [
   },
   {
     id: 2,
-    title: "Built For Scale",
+    title: "Built for Scale",
     description:
       "Every architecture decision is made with future growth in mind, ensuring your platform can support increasing users, transactions, and business complexity.",
     icon: <FiTrendingUp className="text-2xl" />,

@@ -76,13 +76,13 @@
     }
   },
   "listing": {
-    "title": "Generative AI for CEOs: 10 Things You Should Know.",
+    "title": "Generative AI for CEOs: 10 Things You Should Know",
     "description": "Generative AI is now a leadership decision. Learn how it works, where it pays back, the risks to manage and how to choose your first AI project.",
     "image": {
       "url": "./public/blog/images/generative-ai-for-ceos-1200x630.webp",
       "width": 1200,
       "height": 630,
-      "alt": "Generative AI for CEOs: 10 Things You Should Know."
+      "alt": "Generative AI for CEOs: 10 Things You Should Know"
     },
     "authorName": "Bhavini Patel",
     "date": "",
@@ -93,7 +93,7 @@
       "type": "Blog Hero",
       "data": {
         "title": "Generative AI for CEOs: 10 Things You Should Know Before You Invest",
-        "excerpt": "AI is on every board agenda. Generative AI can draft, summarise, answer customers and automate hours of manual work, but it also brings new risks and costs. In this guide, learn what generative AI is, how it compares to traditional automation, the 10 things every CEO should know, and how to choose your first AI project.",
+        "excerpt": "AI is on every board agenda. Generative AI can draft, summarize, answer customers and automate hours of manual work, but it also brings new risks and costs. In this guide, learn what generative AI is, how it compares to traditional automation, the 10 things every CEO should know, and how to choose your first AI project.",
         "authorName": "Bhavini Patel",
         "authorRole": "Business Development Executive",
         "publishedAt": "2-11-2026",
@@ -114,21 +114,21 @@
     {
       "type": "Text Section",
       "data": {
-        "content": "<p>Your board asks about your AI strategy. A competitor announces an AI feature. Your team is already pasting company data into free chatbots. Generative AI is no longer a future topic. It is a decision sitting on your desk right now.</p><p></p><p>Generative AI for business can write, summarise, answer questions and automate work that used to take hours of human effort. It also brings new risks, new costs and a lot of noise. This guide explains what generative AI is and how it differs from traditional automation. It also covers the 10 things every CEO should know, where it delivers the most value and how to choose the right first project.</p><p></p><p>At Skyphr, we build generative AI solutions through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a>, our AI engineering division. We also run our own AI products, like Sky, our AI voice agent, and SkyLens, our website audit tool. Everything here comes from real deployment, not theory.</p>"
+        "content": "<p>Your board asks about your AI strategy. A competitor announces an AI feature. Your team is already pasting company data into free chatbots. Generative AI is no longer a future topic. It is a decision sitting on your desk right now.</p><p></p><p>Generative AI for business can write, summarize, answer questions and automate work that used to take hours of human effort. It also brings new risks, new costs and a lot of noise. This guide explains what generative AI is and how it differs from traditional automation. It also covers the 10 things every CEO should know, where it delivers the most value and how to choose the right first project.</p><p></p><p>At Skyphr, we build generative AI solutions through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a>, our AI engineering division. We also run our own AI products, like Sky, our AI voice agent, and SkyLens, our website audit tool. Everything here comes from real deployment, not theory.</p>"
       }
     },
     {
       "type": "Text Section",
       "data": {
         "heading": "What is generative AI?",
-        "content": "<p>Generative AI is a type of artificial intelligence that creates new content, such as text, images, code, or speech, from simple instructions.</p><p></p><p>In a business setting, it usually has three layers:</p><ul><li><p><strong>The model.</strong> A large language model (LLM) such as GPT, Claude, or Gemini understands and generates language.</p></li><li><p><strong>Your data.</strong> Documents, product details, policies, and customer history make the answers specific to your company.</p></li><li><p><strong>The workflow.</strong> Connections to your CRM, helpdesk or ERP let it act, not just answer.</p></li></ul><p></p><p>Once connected, generative AI can draft a proposal, answer a customer enquiry, summarise a 40-page contract, qualify a lead or write the first version of code. The real value comes from the workflow, not the chatbot.</p><p></p><p>You'll also hear it called GenAI, LLM-powered automation or AI copilots. When it takes actions on its own, it's usually called an AI agent.</p>"
+        "content": "<p>Generative AI is a type of artificial intelligence that creates new content, such as text, images, code, or speech, from simple instructions.</p><p></p><p>In a business setting, it usually has three layers:</p><ul><li><p><strong>The model.</strong> A large language model (LLM) such as GPT, Claude, or Gemini understands and generates language.</p></li><li><p><strong>Your data.</strong> Documents, product details, policies, and customer history make the answers specific to your company.</p></li><li><p><strong>The workflow.</strong> Connections to your CRM, helpdesk or ERP let it act, not just answer.</p></li></ul><p></p><p>Once connected, generative AI can draft a proposal, answer a customer enquiry, summarize a 40-page contract, qualify a lead or write the first version of code. The real value comes from the workflow, not the chatbot.</p><p></p><p>You'll also hear it called GenAI, LLM-powered automation or AI copilots. When it takes actions on its own, it's usually called an AI agent.</p>"
       }
     },
     {
       "type": "Comparison Table",
       "data": {
         "heading": "Generative AI vs traditional automation: what's the difference?",
-        "table": "Aspect\tTraditional automation\tGenerative AI\nInput\tStructured data, fixed forms\tNatural language, documents, images\nRules\tHard-coded if/then logic\tFollows instructions and context\nNew situations\tBreaks on exceptions\tAdapts within your guardrails\nOutput\tSame result every time\tDrafts, answers, summaries, decisions\nBest for\tRepetitive, predictable tasks\tLanguage-heavy, judgement-based work"
+        "table": "Aspect\tTraditional automation\tGenerative AI\nInput\tStructured data, fixed forms\tNatural language, documents, images\nRules\tHard-coded if/then logic\tFollows instructions and context\nNew situations\tBreaks on exceptions\tAdapts within your guardrails\nOutput\tSame result every time\tDrafts, answers, summaries, decisions\nBest for\tRepetitive, predictable tasks\tLanguage-heavy, judgment-based work"
       }
     },
     {
@@ -156,7 +156,7 @@
       "type": "Text Section",
       "data": {
         "heading": "Best generative AI use cases by business function",
-        "content": "<ul><li><p><strong>Customer support:</strong> answering enquiries 24/7, drafting replies and summarising tickets.</p></li><li><p><strong>Sales:</strong> qualifying leads, personalising outreach and drafting proposals.</p></li><li><p><strong>Marketing:</strong> first drafts of blogs, ads, product descriptions and social posts in your brand voice.</p></li><li><p><strong>Operations:</strong> summarising reports and extracting data from invoices and documents.</p></li><li><p><strong>HR:</strong> screening CVs, answering policy questions and onboarding new hires.</p></li><li><p><strong>Finance and legal:</strong> reviewing contracts, flagging risks and preparing summaries.</p></li><li><p><strong>Product and engineering:</strong> code assistance, test writing, and documentation.</p></li></ul><p></p>"
+        "content": "<ul><li><p><strong>Customer support:</strong> answering enquiries 24/7, drafting replies and summarizing tickets.</p></li><li><p><strong>Sales:</strong> qualifying leads, personalizing outreach and drafting proposals.</p></li><li><p><strong>Marketing:</strong> first drafts of blogs, ads, product descriptions and social posts in your brand voice.</p></li><li><p><strong>Operations:</strong> summarizing reports and extracting data from invoices and documents.</p></li><li><p><strong>HR:</strong> screening CVs, answering policy questions and onboarding new hires.</p></li><li><p><strong>Finance and legal:</strong> reviewing contracts, flagging risks and preparing summaries.</p></li><li><p><strong>Product and engineering:</strong> code assistance, test writing, and documentation.</p></li></ul><p></p>"
       }
     },
     {

@@ -4,7 +4,7 @@ import DemoImage from "@/app/assets/Frame 73.png";
 import QuoteIcon from "@/app/assets/svg/quote.svg";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_BORDER_RADIUS, COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import { COMMON_BORDER_RADIUS, COMMON_SECTION_PADDING, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { WhyChooseSectionProps } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
@@ -60,28 +60,35 @@ function WhyChooseSection({ data: { header, reasons, items }, classNames }: WhyC
               <div className="w-full h-full flex flex-col items-start justify-center gap-6 md:gap-10 relative z-10">
                 <div className="w-full">
                   {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
-                  <h2 className="flex flex-col">
+                  <h2 className={twMerge("flex flex-col", MOBILE_TITLE_FLOW.HEADING)}>
                     {header?.title?.map((titleRow, rowIndex) => (
-                      <span
-                        className="flex flex-wrap items-start justify-start gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[45px] font-bold"
-                        key={rowIndex}>
-                        {titleRow?.map((chunk, index) => {
-                          // The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO
-                          return (
-                            <Fragment key={index}>
-                              <span
-                                className={twMerge(
-                                  "font-instrument-sans reveal-text-animation",
-                                  chunk?.variant === "italic" &&
-                                    "italic! font-bold! font-playfair-display text-(--cta-button-background)",
-                                  chunk?.classNames,
-                                )}>
-                                {chunk.text.trim()}
-                              </span>{" "}
-                            </Fragment>
-                          );
-                        })}
-                      </span>
+                      <Fragment key={rowIndex}>
+                        <span
+                          className={twMerge(
+                            "flex flex-wrap items-start justify-start gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[45px] font-bold",
+                            MOBILE_TITLE_FLOW.ROW,
+                            "max-md:leading-tight",
+                          )}>
+                          {titleRow?.map((chunk, index) => {
+                            // The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO
+                            return (
+                              <Fragment key={index}>
+                                <span
+                                  className={twMerge(
+                                    "font-instrument-sans reveal-text-animation",
+                                    MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
+                                    chunk?.variant === "italic" &&
+                                      "italic! font-bold! font-playfair-display text-(--cta-button-background)",
+                                    chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                                    chunk?.classNames,
+                                  )}>
+                                  {chunk.text.trim()}
+                                </span>{" "}
+                              </Fragment>
+                            );
+                          })}
+                        </span>{" "}
+                      </Fragment>
                     ))}
                   </h2>
                   {header?.description?.length !== 0 && (

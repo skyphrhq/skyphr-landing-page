@@ -67,7 +67,7 @@ const sitemapGroups: SitemapGroup[] = [
     title: "Product Pages",
     links: (FindNavItem(NAVBAR_LINKS_DATA, "our-products")?.dropDown ?? []).filter((page) => page.isLink),
   },
-  getDropDownGroup("services", "Services Pages"),
+  getDropDownGroup("services", "Service Pages"),
   getDropDownGroup("hire", "Hire Pages"),
   {
     title: "Blog Posts",

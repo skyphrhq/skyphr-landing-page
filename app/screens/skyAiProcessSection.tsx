@@ -3,11 +3,11 @@ import SkyAiProcessStep from "@/app/components/skyAiProcessStep";
 import SkyAiSectionBadge from "@/app/components/skyAiSectionBadge";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import { COMMON_SECTION_PADDING, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { CreateScrollTrigger } from "@/app/utils/helpers/helper";
 import { SkyAiProcessSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
 function SkyAiProcessSection({ data, classNames }: SkyAiProcessSectionInterface) {
@@ -42,13 +42,15 @@ function SkyAiProcessSection({ data, classNames }: SkyAiProcessSectionInterface)
 
           <h2 className="font-instrument-sans text-(--text-main-color) text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[1.05] text-balance">
             {data.header.title.map((titleRow, rowIndex) => (
-              <span className="block" key={rowIndex}>
-                {titleRow.map((chunk, index) => (
-                  <span className={twMerge("inline-block process-header-reveal", chunk?.classNames)} key={index}>
-                    {chunk.text}
-                  </span>
-                ))}
-              </span>
+              <Fragment key={rowIndex}>
+                <span className={twMerge("block", MOBILE_TITLE_FLOW.ROW)}>
+                  {titleRow.map((chunk, index) => (
+                    <span className={twMerge("inline-block process-header-reveal", chunk?.classNames)} key={index}>
+                      {chunk.text}
+                    </span>
+                  ))}
+                </span>{" "}
+              </Fragment>
             ))}
           </h2>
 

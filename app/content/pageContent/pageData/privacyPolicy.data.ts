@@ -233,7 +233,7 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
               label: "Improve website performance and user experience",
             },
             {
-              label: "Respond to inquiries and support requests",
+              label: "Respond to enquiries and support requests",
             },
             {
               label: "Process business transactions",
@@ -342,7 +342,7 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
         },
         {
           paragraphs: [
-            "When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting \"Accept all\" or choosing categories under \"Customise\". Selecting \"Reject all\" keeps them switched off, and the website works fully either way.",
+            "When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting \"Accept all\" or choosing categories under \"Customize\". Selecting \"Reject all\" keeps them switched off, and the website works fully either way.",
             "You can change or withdraw your consent at any time by selecting \"Cookie Preferences\" in the website footer. Withdrawing is as easy as giving consent. When you withdraw, we stop loading these technologies, delete the cookies they set on skyphr.com, and they no longer receive your data from our website. Withdrawal does not affect processing that took place before it.",
             "The cookies and technologies we use are:",
           ],
@@ -369,7 +369,7 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
             {
               label: "_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):",
               description:
-                "Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognise the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.",
+                "Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognize the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.",
             },
             {
               label: "Marketing technologies:",

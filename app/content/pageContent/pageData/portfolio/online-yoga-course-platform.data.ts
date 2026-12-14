@@ -59,7 +59,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "Skyphr designed and developed a custom online yoga course platform for Kratika Saraswat, transforming her independent teaching business into a complete digital learning experience. The platform combines online course sales, protected video streaming, downloadable PDF programmes, automated Razorpay payments, and student management in one scalable product.",
+            text: "Skyphr designed and developed a custom online yoga course platform for Kratika Saraswat, transforming her independent teaching business into a complete digital learning experience. The platform combines online course sales, protected video streaming, downloadable PDF programs, automated Razorpay payments, and student management in one scalable product.",
           },
         ],
       ],
@@ -67,8 +67,8 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
     heroImage: {
       imagePath: OnlineYogaCoursePlatformHeroImage,
       alt: "A Custom E-Learning Platform That Turns Followers into Students",
-      width: 2480,
-      height: 1200,
+      width: 1900,
+      height: 997,
     },
     projectInfo: {
       title: "Project Info",
@@ -105,22 +105,22 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Direct Course Monetization",
         description:
-          "Create an independent online course platform where students can purchase yoga programmes and downloadable PDF resources directly, without relying on third-party marketplaces or fragmented payment experiences.",
+          "Create an independent online course platform where students can purchase yoga programs and downloadable PDF resources directly, without relying on third-party marketplaces or fragmented payment experiences.",
       },
       {
         title: "Protect Premium Content",
         description:
-          "Prevent unauthorised sharing of paid yoga lessons through secure video streaming, signed playback URLs, and verified student access, ensuring that premium learning content remains available to enrolled students.",
+          "Prevent unauthorized sharing of paid yoga lessons through secure video streaming, signed playback URLs, and verified student access, ensuring that premium learning content remains available to enrolled students.",
       },
       {
         title: "Improve Student Engagement",
         description:
-          "Build a structured learning experience with dedicated course pages, organised lessons, student dashboards, and progress tracking, helping beginners discover programmes and maintain consistency throughout their yoga practice.",
+          "Build a structured learning experience with dedicated course pages, organized lessons, student dashboards, and progress tracking, helping beginners discover programs and maintain consistency throughout their yoga practice.",
       },
       {
         title: "Simplify Course Management",
         description:
-          "Provide the instructor with a dedicated administration dashboard to create courses, organise lessons, upload videos, manage PDF programmes, update affiliate products, and monitor student enrolments independently.",
+          "Provide the instructor with a dedicated administration dashboard to create courses, organize lessons, upload videos, manage PDF programs, update affiliate products, and monitor student enrolments independently.",
       },
       {
         title: "Build for Future Growth",
@@ -142,7 +142,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "The existing learning journey involved multiple platforms for discovering courses, making payments, accessing lessons, and contacting the instructor. A centralised online learning platform was needed to simplify these experiences and improve student engagement.",
+            text: "The existing learning journey involved multiple platforms for discovering courses, making payments, accessing lessons, and contacting the instructor. A centralized online learning platform was needed to simplify these experiences and improve student engagement.",
           },
         ],
       ],
@@ -151,32 +151,32 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Scattered Channels",
         description:
-          "Course videos, social media content, feedback, and consultation bookings were spread across separate platforms, making it difficult for students to discover programmes and manage their learning journey in one place.",
+          "Course videos, social media content, feedback, and consultation bookings were spread across separate platforms, making it difficult for students to discover programs and manage their learning journey in one place.",
       },
       {
         title: "No Direct Course Sales",
         description:
-          "There was no unified course catalogue or automated checkout experience. Students needed a straightforward way to purchase yoga programmes and digital resources directly from the instructor.",
+          "There was no unified course catalog or automated checkout experience. Students needed a straightforward way to purchase yoga programs and digital resources directly from the instructor.",
       },
       {
-        title: "Complicated Enrolment",
+        title: "Complicated Enrollment",
         description:
-          "Purchases and course access were handled through disconnected experiences, creating unnecessary steps between payment and learning. Automated enrolment was essential for delivering purchased courses seamlessly.",
+          "Purchases and course access were handled through disconnected experiences, creating unnecessary steps between payment and learning. Automated enrollment was essential for delivering purchased courses seamlessly.",
       },
       {
         title: "Unprotected Video Content",
         description:
-          "Sharing unlisted video links or downloadable files created risks of unauthorised distribution. Paid yoga lessons required protected video streaming to keep course content accessible to enrolled students.",
+          "Sharing unlisted video links or downloadable files created risks of unauthorized distribution. Paid yoga lessons required protected video streaming to keep course content accessible to enrolled students.",
       },
       {
         title: "Limited Student Engagement",
         description:
-          "Without structured lessons, progress tracking, and a dedicated student dashboard, learners lacked a consistent way to follow programmes and resume their practice across devices.",
+          "Without structured lessons, progress tracking, and a dedicated student dashboard, learners lacked a consistent way to follow programs and resume their practice across devices.",
       },
       {
         title: "Manual Course Management",
         description:
-          "The instructor needed an independent administration system to manage courses, videos, PDF programmes, student records, affiliate products, and revenue without depending on developers.",
+          "The instructor needed an independent administration system to manage courses, videos, PDF programs, student records, affiliate products, and revenue without depending on developers.",
       },
     ],
   },
@@ -197,34 +197,34 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
     },
     cards: [
       {
-        title: "Course Pages & Catalogue",
+        title: "Course Pages & Catalog",
         description:
-          "A structured online course catalogue presents yoga programmes through dedicated pages featuring lesson curriculums, session counts, duration, difficulty levels, and preview videos, helping students understand each programme before making a purchase.",
+          "A structured online course catalog presents yoga programs through dedicated pages featuring lesson curriculums, session counts, duration, difficulty levels, and preview videos, helping students understand each program before making a purchase.",
       },
       {
         title: "Student Dashboard",
         description:
-          "A personalised learning dashboard gives students access to purchased courses, downloadable programmes, and account information, creating a centralised space to manage their online learning experience.",
+          "A personalized learning dashboard gives students access to purchased courses, downloadable programs, and account information, creating a centralized space to manage their online learning experience.",
       },
       {
         title: "Lesson Progress Tracking",
         description:
-          "Students can track completed lessons and resume their yoga sessions from where they stopped. This functionality creates a more organised learning journey across mobile and desktop devices.",
+          "Students can track completed lessons and resume their yoga sessions from where they stopped. This functionality creates a more organized learning journey across mobile and desktop devices.",
       },
       {
         title: "Free Practice Hub",
         description:
-          "A dedicated free practice section introduces beginners to the instructor's teaching approach through accessible video content, helping visitors explore yoga lessons before enrolling in paid programmes.",
+          "A dedicated free practice section introduces beginners to the instructor's teaching approach through accessible video content, helping visitors explore yoga lessons before enrolling in paid programs.",
       },
       {
         title: "Consultation Booking",
         description:
-          "An integrated consultation experience allows students to discover and book one-on-one sessions with the instructor, bringing personalised guidance and online course purchases into the same digital platform.",
+          "An integrated consultation experience allows students to discover and book one-on-one sessions with the instructor, bringing personalized guidance and online course purchases into the same digital platform.",
       },
       {
         title: "Digital PDF Store",
         description:
-          "The platform supports downloadable yoga guides, printable programmes, and routine planners, allowing the instructor to sell digital learning resources alongside video-based courses.",
+          "The platform supports downloadable yoga guides, printable programs, and routine planners, allowing the instructor to sell digital learning resources alongside video-based courses.",
       },
       {
         title: "Affiliate Product Shelf",
@@ -234,7 +234,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Reviews & Social Proof",
         description:
-          "Student testimonials, ratings, and verified course reviews help visitors evaluate programmes before purchasing, creating a transparent experience that builds confidence in the instructor and her courses.",
+          "Student testimonials, ratings, and verified course reviews help visitors evaluate programs before purchasing, creating a transparent experience that builds confidence in the instructor and her courses.",
       },
     ],
   },
@@ -260,12 +260,12 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Content Management",
         description:
-          "The instructor manages yoga courses, lesson videos, downloadable PDF programmes, testimonials, and affiliate recommendations through a dedicated administration system designed for independent course management.",
+          "The instructor manages yoga courses, lesson videos, downloadable PDF programs, testimonials, and affiliate recommendations through a dedicated administration system designed for independent course management.",
       },
       {
         title: "Platform Core",
         description:
-          "A custom Next.js frontend connects with a Node.js and Express backend, PostgreSQL database, and React administration dashboard to manage authentication, course catalogues, purchases, and student progress.",
+          "A custom Next.js frontend connects with a Node.js and Express backend, PostgreSQL database, and React administration dashboard to manage authentication, course catalogs, purchases, and student progress.",
       },
       {
         title: "Secure Payments",
@@ -280,7 +280,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Student Experience",
         description:
-          "Students can explore yoga courses, purchase programmes, access enrolled lessons, track completed sessions, download PDF resources, and submit verified reviews from mobile phones and desktop devices.",
+          "Students can explore yoga courses, purchase programs, access enrolled lessons, track completed sessions, download PDF resources, and submit verified reviews from mobile phones and desktop devices.",
         isHighlighted: true,
       },
     ],
@@ -324,17 +324,17 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "One Connected Journey",
         description:
-          "Students can discover courses, explore programme details, complete purchases, access learning materials, and track progress through one online learning platform instead of navigating multiple disconnected services.",
+          "Students can discover courses, explore program details, complete purchases, access learning materials, and track progress through one online learning platform instead of navigating multiple disconnected services.",
       },
       {
         title: "Direct Course Monetization",
         description:
-          "Integrated Razorpay payments enable direct purchases of video courses and downloadable PDF programmes through supported Indian payment methods, while automated enrolment connects successful transactions with course access.",
+          "Integrated Razorpay payments enable direct purchases of video courses and downloadable PDF programs through supported Indian payment methods, while automated enrollment connects successful transactions with course access.",
       },
       {
         title: "Protected Content Delivery",
         description:
-          "Signed Cloudflare Stream HLS playback tokens help protect paid video lessons from unauthorised access and link sharing, ensuring that course content is delivered through verified student sessions.",
+          "Signed Cloudflare Stream HLS playback tokens help protect paid video lessons from unauthorized access and link sharing, ensuring that course content is delivered through verified student sessions.",
       },
       {
         title: "Independent Management",
@@ -344,12 +344,12 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Better Learning Continuity",
         description:
-          "Student authentication, enrolled-course dashboards, and lesson progress tracking create a consistent learning environment where students can return to their programmes across devices.",
+          "Student authentication, enrolled-course dashboards, and lesson progress tracking create a consistent learning environment where students can return to their programs across devices.",
       },
       {
         title: "Built for Future Growth",
         description:
-          "The custom LMS architecture provides a foundation for introducing additional yoga programmes, digital resources, video lessons, and learning experiences without rebuilding the entire platform.",
+          "The custom LMS architecture provides a foundation for introducing additional yoga programs, digital resources, video lessons, and learning experiences without rebuilding the entire platform.",
       },
     ],
   },
@@ -376,7 +376,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Payment Verification",
         description:
-          "Razorpay Checkout handles course and digital product purchases, while HMAC-verified server-side webhooks validate payment events before the backend automatically grants access to purchased programmes.",
+          "Razorpay Checkout handles course and digital product purchases, while HMAC-verified server-side webhooks validate payment events before the backend automatically grants access to purchased programs.",
         icon: createElement(LuCreditCard),
       },
       {
@@ -386,15 +386,15 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
         icon: createElement(LuKeyRound),
       },
       {
-        title: "Enrolment Validation",
+        title: "Enrollment Validation",
         description:
-          "PostgreSQL and Prisma ORM manage student accounts, course purchases, and enrolment records. The backend checks authenticated sessions and verified purchase records before authorising protected lesson access.",
+          "PostgreSQL and Prisma ORM manage student accounts, course purchases, and enrollment records. The backend checks authenticated sessions and verified purchase records before authorizing protected lesson access.",
         icon: createElement(LuDatabase),
       },
       {
         title: "Signed HLS Streaming",
         description:
-          "Cloudflare Stream delivers adaptive-bitrate video through signed, time-limited playback tokens generated after enrolment verification, reducing the risk of unauthorised video access and shared playback links.",
+          "Cloudflare Stream delivers adaptive-bitrate video through signed, time-limited playback tokens generated after enrollment verification, reducing the risk of unauthorized video access and shared playback links.",
         icon: createElement(LuCirclePlay),
       },
       {
@@ -406,7 +406,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Brand & Data Ownership",
         description:
-          "The custom platform gives the instructor control over the storefront, student relationships, course catalogue, and purchase records without depending on a third-party course marketplace for core operations.",
+          "The custom platform gives the instructor control over the storefront, student relationships, course catalog, and purchase records without depending on a third-party course marketplace for core operations.",
         icon: createElement(LuShieldCheck),
       },
     ],
@@ -435,7 +435,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "UI/UX Design",
         description:
-          "We planned a mobile-first interface for course discovery, programme purchases, student dashboards, lesson navigation, and consultations, creating a consistent experience across desktop and mobile devices.",
+          "We planned a mobile-first interface for course discovery, program purchases, student dashboards, lesson navigation, and consultations, creating a consistent experience across desktop and mobile devices.",
       },
       {
         title: "Frontend Development",
@@ -489,13 +489,13 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Backend Engineering",
         description:
-          "Node.js, Express.js, PostgreSQL, and Prisma ORM support the application's business logic, authentication, database operations, purchase records, and student enrolment management.",
+          "Node.js, Express.js, PostgreSQL, and Prisma ORM support the application's business logic, authentication, database operations, purchase records, and student enrollment management.",
         icon: createElement(LuServer),
       },
       {
         title: "Payment Integration",
         description:
-          "Razorpay Checkout and server-side webhooks manage online transactions, payment verification, and automated enrolment for video courses and downloadable digital products.",
+          "Razorpay Checkout and server-side webhooks manage online transactions, payment verification, and automated enrollment for video courses and downloadable digital products.",
         icon: createElement(LuWallet),
       },
       {
@@ -537,32 +537,32 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Complete Platform Ownership",
         description:
-          "The instructor operates an independent online course business with control over the website, student relationships, course catalogue, and digital learning experience.",
+          "The instructor operates an independent online course business with control over the website, student relationships, course catalog, and digital learning experience.",
       },
       {
-        title: "Centralised Course Management",
+        title: "Centralized Course Management",
         description:
-          "Video courses, downloadable PDF programmes, student enrolments, and affiliate recommendations are managed through a dedicated instructor administration dashboard.",
+          "Video courses, downloadable PDF programs, student enrolments, and affiliate recommendations are managed through a dedicated instructor administration dashboard.",
       },
       {
         title: "Automated Course Delivery",
         description:
-          "Verified Razorpay transactions connect with backend enrolment processes, allowing students to access purchased learning materials without manual payment confirmation.",
+          "Verified Razorpay transactions connect with backend enrollment processes, allowing students to access purchased learning materials without manual payment confirmation.",
       },
       {
         title: "Protected Learning Content",
         description:
-          "Signed HLS video streaming provides controlled access to paid yoga lessons, helping protect the instructor's digital content from unauthorised sharing.",
+          "Signed HLS video streaming provides controlled access to paid yoga lessons, helping protect the instructor's digital content from unauthorized sharing.",
       },
       {
         title: "Expandable Digital Products",
         description:
-          "The platform supports multiple revenue offerings through video courses, downloadable PDF programmes, and affiliate product recommendations within one branded experience.",
+          "The platform supports multiple revenue offerings through video courses, downloadable PDF programs, and affiliate product recommendations within one branded experience.",
       },
       {
         title: "Scalable Digital Foundation",
         description:
-          "The custom e-learning architecture provides the flexibility to introduce new programmes, expand the learning catalogue, and improve student experiences as the business grows.",
+          "The custom e-learning architecture provides the flexibility to introduce new programs, expand the learning catalog, and improve student experiences as the business grows.",
       },
     ],
   },

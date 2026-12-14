@@ -4,7 +4,7 @@ import AboutUsInfoCard from "@/app/components/aboutUsInfoCard";
 import CTAButton from "@/app/components/common/ctaButton";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
+import { COMMON_SECTION_PADDING, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { AboutSectionElementInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
@@ -51,21 +51,25 @@ function AboutSection({ classNames, data }: AboutSectionElementInterface) {
         <div className="w-full md:w-full lg:w-[45%]">
           <div className="w-full flex flex-col items-start justify-start gap-6 lg:py-10 @container">
             {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
-            <h2 className="flex flex-col gap-6">
+            <h2 className={twMerge("flex flex-col gap-6", MOBILE_TITLE_FLOW.HEADING)}>
               {data?.header?.title?.map((titleRow, rowIndex) => (
-                <span
-                  className="block text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[38px] 2xl:text-[45px] font-instrument-sans font-semibold leading-9 md:leading-12 xl:leading-13 2xl:leading-15"
-                  key={rowIndex}>
-                  {/* Chunks are block lines, so the " " between them only separates words in the HTML */}
-                  {titleRow.map((chunk, index) => (
-                    <Fragment key={index}>
-                      <span
-                        className={twMerge("block", chunk?.variant === "brand" && "text-(--primary-color-variant)")}>
-                        {chunk?.text.trim()}
-                      </span>{" "}
-                    </Fragment>
-                  ))}
-                </span>
+                <Fragment key={rowIndex}>
+                  <span
+                    className={twMerge(
+                      "block text-(--text-main-color) text-[28px] md:text-3xl lg:text-[32px] xl:text-[38px] 2xl:text-[45px] font-instrument-sans font-semibold leading-9 md:leading-12 xl:leading-13 2xl:leading-15",
+                      MOBILE_TITLE_FLOW.ROW,
+                    )}>
+                    {/* Chunks are block lines, so the " " between them only separates words in the HTML */}
+                    {titleRow.map((chunk, index) => (
+                      <Fragment key={index}>
+                        <span
+                          className={twMerge("block", MOBILE_TITLE_FLOW.ROW, chunk?.variant === "brand" && "text-(--primary-color-variant)")}>
+                          {chunk?.text.trim()}
+                        </span>{" "}
+                      </Fragment>
+                    ))}
+                  </span>{" "}
+                </Fragment>
               ))}
             </h2>
 
