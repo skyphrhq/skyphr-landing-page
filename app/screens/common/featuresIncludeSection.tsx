@@ -5,6 +5,7 @@ import {
   COMMON_BORDER_RADIUS,
   COMMON_SECTION_PADDING,
   COMMON_SECTION_TITLE_FONT_SIZE,
+  MOBILE_TITLE_FLOW,
 } from "@/app/utils/constants/common.constant";
 import { FeaturesIncludeSectionProps } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
@@ -44,29 +45,33 @@ function FeaturesIncludeSection({ data, classNames }: FeaturesIncludeSectionProp
         <div className="lg:sticky top-30 self-start w-full lg:w-1/2">
           {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
           <div className="w-full xmd:max-w-[90%]">
-            <h2 className="flex flex-col items-start justify-start gap-2">
+            <h2 className={twMerge("flex flex-col items-start justify-start gap-2", MOBILE_TITLE_FLOW.HEADING)}>
               {data.header.title.map((titleRow, rowIndex) => (
-                <span
-                  className={twMerge(
-                    "flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color)",
-                    COMMON_SECTION_TITLE_FONT_SIZE,
-                  )}
-                  key={rowIndex}>
-                  {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
-                  {titleRow.map((chunk, index) => (
-                    <Fragment key={index}>
-                      <span
-                        className={twMerge(
-                          "font-instrument-sans reveal-text-animation",
-                          chunk.variant === "italic" &&
-                            "italic! font-bold! font-playfair-display text-(--cta-button-background)",
-                          chunk.classNames,
-                        )}>
-                        {chunk.text.trim()}
-                      </span>{" "}
-                    </Fragment>
-                  ))}
-                </span>
+                <Fragment key={rowIndex}>
+                  <span
+                    className={twMerge(
+                      "flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color)",
+                      COMMON_SECTION_TITLE_FONT_SIZE,
+                      MOBILE_TITLE_FLOW.ROW,
+                    )}>
+                    {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
+                    {titleRow.map((chunk, index) => (
+                      <Fragment key={index}>
+                        <span
+                          className={twMerge(
+                            "font-instrument-sans reveal-text-animation",
+                            MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
+                            chunk.variant === "italic" &&
+                              "italic! font-bold! font-playfair-display text-(--cta-button-background)",
+                            chunk.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                            chunk.classNames,
+                          )}>
+                          {chunk.text.trim()}
+                        </span>{" "}
+                      </Fragment>
+                    ))}
+                  </span>{" "}
+                </Fragment>
               ))}
             </h2>
 

@@ -3,7 +3,11 @@
 import ProcessStepCard from "@/app/components/processStepCard";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
-import { COMMON_SECTION_PADDING, COMMON_SECTION_TITLE_FONT_SIZE } from "@/app/utils/constants/common.constant";
+import {
+  COMMON_SECTION_PADDING,
+  COMMON_SECTION_TITLE_FONT_SIZE,
+  MOBILE_TITLE_FLOW,
+} from "@/app/utils/constants/common.constant";
 import { DevelopmentProcessSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import { Fragment, useRef } from "react";
@@ -41,29 +45,32 @@ function DevelopmentProcessSection({ data, classNames }: DevelopmentProcessSecti
         <div className="lg:sticky top-30 self-start w-full lg:w-1/2">
           {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
           <div className="w-full xmd:max-w-[90%]">
-            <h2 className="flex flex-col">
+            <h2 className={twMerge("flex flex-col", MOBILE_TITLE_FLOW.HEADING)}>
               {data.header.title.map((titleRow, rowIndex) => (
-                <span
-                  className={twMerge(
-                    "flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color)",
-                    COMMON_SECTION_TITLE_FONT_SIZE,
-                  )}
-                  key={rowIndex}>
-                  {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
-                  {titleRow.map((chunk, index) => (
-                    <Fragment key={index}>
-                      <span
-                        className={twMerge(
-                          "font-instrument-sans",
-                          chunk.variant === "italic" &&
-                            "italic! font-bold! font-playfair-display text-(--cta-button-background)",
-                          chunk.classNames,
-                        )}>
-                        {chunk.text.trim()}
-                      </span>{" "}
-                    </Fragment>
-                  ))}
-                </span>
+                <Fragment key={rowIndex}>
+                  <span
+                    className={twMerge(
+                      "flex flex-wrap items-center gap-2 font-instrument-sans font-bold leading-tight text-(--text-main-color)",
+                      COMMON_SECTION_TITLE_FONT_SIZE,
+                      MOBILE_TITLE_FLOW.ROW,
+                    )}>
+                    {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
+                    {titleRow.map((chunk, index) => (
+                      <Fragment key={index}>
+                        <span
+                          className={twMerge(
+                            "font-instrument-sans",
+                            chunk.variant === "italic" &&
+                              "italic! font-bold! font-playfair-display text-(--cta-button-background)",
+                            chunk.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                            chunk.classNames,
+                          )}>
+                          {chunk.text.trim()}
+                        </span>{" "}
+                      </Fragment>
+                    ))}
+                  </span>{" "}
+                </Fragment>
               ))}
             </h2>
 

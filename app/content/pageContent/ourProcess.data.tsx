@@ -21,7 +21,7 @@ export const OUR_PROCESS_DATA: OurProcessCardInterface[] = [
   {
     title: "Planning & Solution Architecture",
     description:
-      "Our team defines the product roadmap, user journeys, technology stack, and development strategy to create a scalable foundation for long-term success",
+      "Our team defines the product roadmap, user journeys, technology stack, and development strategy to create a scalable foundation for long-term success.",
     imageOptions: {
       imagePath: StrategyAndPlanning,
       width: 600,

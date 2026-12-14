@@ -9,7 +9,7 @@ From AI agents and LLM integrations to scalable SaaS platforms and enterprise so
 
 ## AI/ML
 
-- [Rag Development Services](/services/rag-development-services)
+- [RAG Development Services](/services/rag-development-services)
 - [AI Development & Automation](/services/ai-development-services)
 - [LLM Integration Service](/services/llm-integration-service)
 - [AI Consulting Services](/services/ai-consulting-services)
@@ -29,7 +29,7 @@ From AI agents and LLM integrations to scalable SaaS platforms and enterprise so
 
 ## UI/UX Design
 
-- [UI UX Design](/services/ui-ux-design)
+- [UI/UX Design](/services/ui-ux-design)
 - [Wireframe Designer](/services/wireframe-designer)
 
 [Looking to Hire Dedicated Developers?](/hire)

@@ -1,12 +1,12 @@
 {
   "seo": {
-    "title": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr",
+    "title": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr",
     "description": "The key questions to ask when implementing AI in your business: strategy, data, integration, security, cost and choosing the right AI partner. A practical checklist from Skyphr.",
     "image": {
       "url": "./public/blog/images/questions-to-ask-when-implementing-ai-og-1200x630.png",
       "width": 1200,
       "height": 630,
-      "alt": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr"
+      "alt": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr"
     },
     "keywords": [
       "questions to ask when implementing AI",
@@ -23,25 +23,25 @@
     "canonicalUrl": "/blog/questions-to-ask-when-implementing-ai",
     "robots": "index, follow",
     "openGraph": {
-      "title": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr",
+      "title": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr",
       "description": "The key questions to ask when implementing AI in your business: strategy, data, integration, security, cost and choosing the right AI partner. A practical checklist from Skyphr.",
       "image": {
         "url": "./public/blog/images/questions-to-ask-when-implementing-ai-og-1200x630.png",
         "width": 1200,
         "height": 630,
-        "alt": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr"
+        "alt": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr"
       },
       "type": "article"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr",
+      "title": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr",
       "description": "The key questions to ask when implementing AI in your business: strategy, data, integration, security, cost and choosing the right AI partner. A practical checklist from Skyphr.",
       "image": {
         "url": "./public/blog/images/questions-to-ask-when-implementing-ai-og-1200x630.png",
         "width": 1200,
         "height": 630,
-        "alt": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr"
+        "alt": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr"
       }
     },
     "schema": {
@@ -128,7 +128,7 @@
     {
       "type": "Blog Hero",
       "data": {
-        "title": "Questions to Ask When Implementing AI. A Practical Checklist for Leader",
+        "title": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders",
         "excerpt": "Most AI projects fail before a single line of code is written. The wrong problem, messy data or unclear ownership can turn a promising idea into wasted budget. In this guide, learn the key questions to ask when implementing AI, how planned AI adoption compares to ad hoc experiments, what to ask your AI vendor, and how to set up your first project for success.",
         "authorName": "Varun Patel",
         "authorRole": "CEO",
@@ -137,7 +137,7 @@
           "url": "./public/blog/images/hero/questions-to-ask-when-implementing-ai-1900x997.webp",
           "width": 1900,
           "height": 997,
-          "alt": "Questions to Ask When Implementing AI. A Practical Checklist for Leaders"
+          "alt": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders"
         }
       }
     },
@@ -192,7 +192,7 @@
       "type": "Text Section",
       "data": {
         "heading": "Best first AI projects by business function",
-        "content": "<p>If you're unsure where to start, these workflows usually answer the questions above well:</p><p></p><ul><li><p><strong>Customer support:</strong> answering routine enquiries and drafting replies for agents to approve.</p></li><li><p><strong>Sales:</strong> qualifying leads, summarising calls and drafting follow-up emails.</p></li><li><p><strong>Front desk and phone lines:</strong> an <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/blog/ai-voice-agent-for-business\">AI voice agent</a> that answers calls and books appointments 24/7.</p></li><li><p><strong>Operations:</strong> extracting data from invoices, forms and reports.</p></li><li><p><strong>HR:</strong> answering policy questions and screening CVs against clear criteria.</p></li><li><p><strong>Marketing:</strong> first drafts of product descriptions, blogs and social posts in your brand voice.</p></li><li><p><strong>Internal knowledge:</strong> an assistant that answers staff questions from your own documents.</p></li></ul><p></p>"
+        "content": "<p>If you're unsure where to start, these workflows usually answer the questions above well:</p><p></p><ul><li><p><strong>Customer support:</strong> answering routine enquiries and drafting replies for agents to approve.</p></li><li><p><strong>Sales:</strong> qualifying leads, summarizing calls and drafting follow-up emails.</p></li><li><p><strong>Front desk and phone lines:</strong> an <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/blog/ai-voice-agent-for-business\">AI voice agent</a> that answers calls and books appointments 24/7.</p></li><li><p><strong>Operations:</strong> extracting data from invoices, forms and reports.</p></li><li><p><strong>HR:</strong> answering policy questions and screening CVs against clear criteria.</p></li><li><p><strong>Marketing:</strong> first drafts of product descriptions, blogs and social posts in your brand voice.</p></li><li><p><strong>Internal knowledge:</strong> an assistant that answers staff questions from your own documents.</p></li></ul><p></p>"
       }
     },
     {

@@ -27,6 +27,9 @@ function BlogListingCard({ data, readMoreLabel, featuredLabel, className }: Blog
           title={listing.image.alt || listing.title}
           width={listing.image.width}
           height={listing.image.height}
+          // Without sizes, next/image serves the full 1200px file to a ~500px card. Covers both grids:
+          // /blog (1 → 2 → 3 cols) and the home Insights row (85% → 60% → 3 cols); 3-col cards cap at ~500px
+          sizes="(max-width: 767px) 100vw, (max-width: 1279px) 60vw, 500px"
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-500 group-hover/blog-card:scale-105"
         />
@@ -45,17 +48,20 @@ function BlogListingCard({ data, readMoreLabel, featuredLabel, className }: Blog
           {listing.description}
         </p>
 
-        <div className="mt-auto pt-4 flex items-center justify-between gap-4 border-t border-(--border-color)">
-          <span className="font-inter text-xs text-(--text-secondary-color)">
-            {listing.authorName}
+        {/* Read-more keeps its width (no wrap); author + date take the rest and wrap only between name and date */}
+        <div className="mt-auto pt-4 flex items-center justify-between gap-3 border-t border-(--border-color)">
+          <span className="min-w-0 font-inter text-xs leading-relaxed text-(--text-secondary-color)">
+            <span className="whitespace-nowrap">{listing.authorName}</span>
             {displayDate && (
               <>
                 <span aria-hidden="true"> · </span>
-                <time dateTime={data.publishedAt}>{displayDate}</time>
+                <time dateTime={data.publishedAt} className="whitespace-nowrap">
+                  {displayDate}
+                </time>
               </>
             )}
           </span>
-          <span className="flex items-center gap-1 font-instrument-sans text-sm font-semibold text-(--cta-button-background)">
+          <span className="shrink-0 whitespace-nowrap flex items-center gap-1 font-instrument-sans text-sm font-semibold text-(--cta-button-background)">
             {readMoreLabel}
             <GoArrowUpRight className="transition-transform duration-300 group-hover/blog-card:translate-x-0.5 group-hover/blog-card:-translate-y-0.5" />
           </span>

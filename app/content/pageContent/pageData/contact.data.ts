@@ -7,18 +7,18 @@ export const CONTACT_PAGE_DATA: CommonPageDataInterface = {
   metadata: {
     title: "Contact Skyphr | Let's Build Your Next Digital Product Together",
     description:
-      "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth",
+      "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth.",
     openGraph: {
       title: "Contact Skyphr | Let's Build Your Next Digital Product Together",
       description:
-        "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth",
+        "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth.",
       images: "/og-image/contact-us.png",
       type: "website",
     },
     twitter: {
       title: "Contact Skyphr | Let's Build Your Next Digital Product Together",
       description:
-        "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth",
+        "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",
@@ -65,7 +65,7 @@ export const CONTACT_PAGE_DATA: CommonPageDataInterface = {
       description: [
         [
           {
-            text: "We focus on results and our clients’ experiences speak louder than anything else",
+            text: "We focus on results, and our clients’ experiences speak louder than anything else.",
           },
         ],
       ],

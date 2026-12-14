@@ -73,8 +73,8 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
     heroImage: {
       imagePath: SkyAiVoiceAgentHeroImage,
       alt: "Sky AI Voice Agent Case Study Hero Image",
-      width: 2480,
-      height: 1200,
+       width: 1900,
+      height: 997,
     },
   },
   brief: {
@@ -114,7 +114,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
           "Support live call transfers when a caller needs a staff member, raises an urgent issue or meets configured escalation conditions.",
       },
       {
-        title: "Centralised Call Intelligence",
+        title: "Centralized Call Intelligence",
         description:
           "Give business owners access to call records, transcripts, AI-generated summaries, outcome labels, leads and appointment information.",
       },
@@ -207,7 +207,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "Appointment Booking and Calendar Sync",
         description:
-          "The Cal.com integration checks live availability and supports booking, rescheduling and cancellation workflows. Verified webhooks keep booking status synchronised with the platform.",
+          "The Cal.com integration checks live availability and supports booking, rescheduling and cancellation workflows. Verified webhooks keep booking status synchronized with the platform.",
       },
       {
         title: "Call Logs and AI Summaries",
@@ -259,7 +259,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       description: [
         [
           {
-            text: "Sky connects the caller's phone conversation to the business workflows that follow. The process combines real-time voice handling with post-call intelligence, appointment actions and centralised records.",
+            text: "Sky connects the caller's phone conversation to the business workflows that follow. The process combines real-time voice handling with post-call intelligence, appointment actions and centralized records.",
           },
         ],
       ],
@@ -288,7 +288,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "Appointment Actions Are Completed",
         description:
-          "When scheduling is part of the conversation, Sky checks live availability through Cal.com and can book, reschedule or cancel an appointment. Verified webhooks synchronise booking updates.",
+          "When scheduling is part of the conversation, Sky checks live availability through Cal.com and can book, reschedule or cancel an appointment. Verified webhooks synchronize booking updates.",
       },
       {
         title: "Call Information Is Processed",
@@ -367,7 +367,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "Verified Booking Updates",
         description:
-          "Use HMAC-verified webhooks to validate incoming scheduling events and keep booking information synchronised between Cal.com and the platform database.",
+          "Use HMAC-verified webhooks to validate incoming scheduling events and keep booking information synchronized between Cal.com and the platform database.",
       },
       {
         title: "Transcripts and Call Summaries",
@@ -438,7 +438,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "Background Worker and Scheduler",
         description:
-          "Procrastinate provides a PostgreSQL-backed distributed task queue. The worker system handles post-call summaries, notifications, CSV generation, booking synchronisation and usage rollups through asynchronous jobs and scheduled tasks.",
+          "Procrastinate provides a PostgreSQL-backed distributed task queue. The worker system handles post-call summaries, notifications, CSV generation, booking synchronization and usage rollups through asynchronous jobs and scheduled tasks.",
         icon: createElement(LuWorkflow),
       },
       {
@@ -491,7 +491,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "Multi-Tenant Architecture",
         description:
-          "We structured the platform around separate tenant boundaries, business-specific configurations and scoped access. The architecture was designed to keep client data, agent profiles, phone numbers and usage records compartmentalised.",
+          "We structured the platform around separate tenant boundaries, business-specific configurations and scoped access. The architecture was designed to keep client data, agent profiles, phone numbers and usage records compartmentalized.",
       },
       {
         title: "Backend and Data Layer",
@@ -506,7 +506,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
       {
         title: "AI and Scheduling Workflows",
         description:
-          "We integrated OpenAI for structured lead extraction and call summaries, and Cal.com for live appointment availability and booking actions. HMAC-verified webhooks help synchronise calendar events.",
+          "We integrated OpenAI for structured lead extraction and call summaries, and Cal.com for live appointment availability and booking actions. HMAC-verified webhooks help synchronize calendar events.",
       },
       {
         title: "Client and Admin Applications",
@@ -611,7 +611,7 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
           "Warm call transfers provide a route from automated conversations to human assistance when callers need direct support or an escalation condition is met.",
       },
       {
-        title: "Centralised Call Visibility",
+        title: "Centralized Call Visibility",
         description:
           "Transcripts, AI summaries, outcome labels and searchable call logs give business owners a central place to review inbound call activity.",
       },

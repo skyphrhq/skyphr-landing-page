@@ -32,6 +32,19 @@ export const COMMON_SECTION_PADDING = "py-15! md:py-20! xl:py-37.5!";
 
 export const COMMON_SECTION_TITLE_FONT_SIZE = "text-[28px] md:text-3xl lg:text-[32px] xmd:text-[40px] xl:text-[45px] 2xl:text-[55px]"
 
+// Below md a multi-row title (TextChunk[][]) reads as one sentence: the heading becomes a block, its rows go inline
+// (keep a {" "} after each row), so words wrap naturally instead of every row / flex item stacking on its own line
+export const MOBILE_TITLE_FLOW = {
+  HEADING: "max-md:block",
+  ROW: "max-md:inline",
+  // For chunks GSAP reveals with a y transform: plain inline elements ignore transforms
+  ANIMATED_CHUNK: "max-md:inline-block",
+  // Italic Playfair glyphs lean into the following word space; this puts the visible gap back
+  ITALIC_SPACE: "max-md:mr-[0.12em]",
+  // Same, for italic chunks that already use `px-[0.2em] -mx-[0.2em]` (dropping the negative margin frees the gap)
+  ITALIC_SPACE_PADDED: "max-md:mr-0",
+} as const;
+
 // Tailwind v4 hover translate uses the `translate` property, so it doesn't fight GSAP's reveal transform
 export const SKYAI_SERVICE_CARD_BASE =
   "reveal-animation h-full flex flex-col rounded-[20px] p-6 md:p-8 transition-[translate,background-color,border-color] duration-200 hover:-translate-y-0.5";

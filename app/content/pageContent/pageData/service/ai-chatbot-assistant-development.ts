@@ -395,7 +395,7 @@ export const AI_CHATBOT_ASSISTANT_SERVICE_PAGE_DATA: CommonPageDataInterface = {
       description: [
         [
           {
-            text: "We build AI chatbot and assistant solutions for SaaS, technology, e-commerce, finance, education, healthcare, professional services, real estate, and other growing industries.",
+            text: "We build AI chatbot and assistant solutions for SaaS, technology, eCommerce, finance, education, healthcare, professional services, real estate, and other growing industries.",
           },
         ],
       ],

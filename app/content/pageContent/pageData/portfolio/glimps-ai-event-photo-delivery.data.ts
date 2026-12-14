@@ -78,8 +78,8 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
     heroImage: {
       imagePath: GlimpsHeroImage,
       alt: "AI-powered event photo sharing platform with facial recognition and liveness verification",
-      width: 2480,
-      height: 1200,
+      width: 1900,
+      height: 997,
     },
   },
   brief: {
@@ -92,7 +92,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr set out to build an intelligent event photo delivery platform that combines computer vision, facial recognition and cloud automation. Glimps helps photographers distribute personalised event galleries while giving guests a faster way to find their photographs.",
+            text: "Skyphr set out to build an intelligent event photo delivery platform that combines computer vision, facial recognition and cloud automation. Glimps helps photographers distribute personalized event galleries while giving guests a faster way to find their photographs.",
           },
         ],
       ],
@@ -106,7 +106,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Seamless Guest Experience",
         description:
-          "Create a mobile-first photo sharing application where guests scan a QR code, complete selfie verification and access their personalised event photographs without installing an app.",
+          "Create a mobile-first photo sharing application where guests scan a QR code, complete selfie verification and access their personalized event photographs without installing an app.",
       },
       {
         title: "Scalable Image Processing",
@@ -116,12 +116,12 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Secure Facial Verification",
         description:
-          "Integrate AI-powered liveness detection to verify guests before face matching, helping prevent image spoofing and unauthorised access to personal photo galleries.",
+          "Integrate AI-powered liveness detection to verify guests before face matching, helping prevent image spoofing and unauthorized access to personal photo galleries.",
       },
       {
         title: "Photographer Management System",
         description:
-          "Develop a dedicated SaaS dashboard for photographers to create events, manage galleries, organise teams, customise branding and monitor guest engagement.",
+          "Develop a dedicated SaaS dashboard for photographers to create events, manage galleries, organize teams, customize branding and monitor guest engagement.",
       },
       {
         title: "Serverless SaaS Architecture",
@@ -164,7 +164,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Asynchronous AI Processing",
         description:
-          "Face indexing, image optimisation and notifications involve independent processing workloads. These operations needed a reliable background processing architecture without blocking application requests.",
+          "Face indexing, image optimization and notifications involve independent processing workloads. These operations needed a reliable background processing architecture without blocking application requests.",
       },
       {
         title: "Biometric Data Privacy",
@@ -217,7 +217,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "QR Code Photo Sharing",
         description:
-          "Generate event-specific QR codes that allow guests to access personalised photo galleries directly through their mobile browsers without downloading an application.",
+          "Generate event-specific QR codes that allow guests to access personalized photo galleries directly through their mobile browsers without downloading an application.",
       },
       {
         title: "Multi-Event Gallery Access",
@@ -237,7 +237,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "White-Label Gallery Experience",
         description:
-          "Enable photography studios to customise their gallery interfaces using their own logos and accent colours, with an optional platform attribution badge.",
+          "Enable photography studios to customize their gallery interfaces using their own logos and accent colors, with an optional platform attribution badge.",
       },
       {
         title: "Event Analytics and Reporting",
@@ -267,7 +267,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr designed a connected workflow that combines cloud media uploads, facial recognition, identity verification and personalised photo delivery.",
+            text: "Skyphr designed a connected workflow that combines cloud media uploads, facial recognition, identity verification and personalized photo delivery.",
           },
         ],
       ],
@@ -304,9 +304,9 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
           "The system searches the relevant event face collection and retrieves photographs that meet the configured facial similarity threshold.",
       },
       {
-        title: "Personalised Photo Delivery",
+        title: "Personalized Photo Delivery",
         description:
-          "Guests view their matched event photographs, select favourites and download individual images or ZIP bundles in their preferred resolution.",
+          "Guests view their matched event photographs, select favorites and download individual images or ZIP bundles in their preferred resolution.",
         isHighlighted: true,
       },
     ],
@@ -392,7 +392,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Analytics and Reporting",
         description:
-          "Build centralised dashboards that provide event engagement insights, photo matching activity and downloadable operational reports.",
+          "Build centralized dashboards that provide event engagement insights, photo matching activity and downloadable operational reports.",
       },
       {
         title: "Secure Digital Experiences",
@@ -493,7 +493,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
           "Defined the platform requirements, photographer workflows, guest experience and core AI photo matching capabilities.",
       },
       {
-        title: "UX/UI Design and Experience Planning",
+        title: "UI/UX Design and Experience Planning",
         description:
           "Designed the mobile-first guest interface and photographer dashboard, focusing on simple QR access, intuitive gallery management and streamlined uploads.",
       },
@@ -573,7 +573,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Next.js 16",
         description:
-          "Powers the mobile-first guest web application, including QR-based event access, selfie verification, personalised photo galleries and image downloads.",
+          "Powers the mobile-first guest web application, including QR-based event access, selfie verification, personalized photo galleries and image downloads.",
         icon: createElement(LuMonitorSmartphone),
       },
     ],
@@ -605,17 +605,17 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Reduced Manual Workflows",
         description:
-          "Automate face indexing and photo discovery to reduce the operational effort involved in organising and delivering large event galleries.",
+          "Automate face indexing and photo discovery to reduce the operational effort involved in organizing and delivering large event galleries.",
       },
       {
         title: "Better Guest Experience",
         description:
-          "Provide QR-based photo access, selfie verification and personalised galleries through a mobile-first web application.",
+          "Provide QR-based photo access, selfie verification and personalized galleries through a mobile-first web application.",
       },
       {
         title: "Streamlined Studio Management",
         description:
-          "Bring event creation, photographer collaboration, gallery branding and engagement analytics into a centralised studio management platform.",
+          "Bring event creation, photographer collaboration, gallery branding and engagement analytics into a centralized studio management platform.",
       },
       {
         title: "Scalable Cloud Processing",

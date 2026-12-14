@@ -531,7 +531,7 @@ export const SAAS_APP_DEVELOPMENT_SERVICE_PAGE_DATA: CommonPageDataInterface = {
       description: [
         [
           {
-            text: "The principles that guide every SAAS development project we deliver.",
+            text: "The principles that guide every SaaS development project we deliver.",
           },
         ],
       ],

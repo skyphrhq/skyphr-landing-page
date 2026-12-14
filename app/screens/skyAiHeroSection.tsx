@@ -5,10 +5,11 @@ import SparkleIcon from "@/app/components/common/sparkleIcon";
 import SkyAiNetworkLines from "@/app/components/skyAiNetworkLines";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { SkyAiHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { GoArrowRight } from "react-icons/go";
 import { twMerge } from "tailwind-merge";
 
@@ -70,19 +71,22 @@ function SkyAiHeroSection({ data, classNames }: SkyAiHeroSectionInterface) {
 
         <h1 className="font-instrument-sans text-center text-balance text-2xl sm:text-[1.75rem] xl:text-[2rem] font-bold tracking-normal leading-snug text-(--text-main-color) pt-6">
           {data.header.title.map((titleRow, rowIndex) => (
-            <span className="block" key={rowIndex}>
-              {titleRow.map((chunk, index) => (
-                <span
-                  className={twMerge(
-                    chunk?.variant === "italic" && "italic font-semibold font-playfair-display",
-                    chunk?.classNames,
-                    "reveal-animation ",
-                  )}
-                  key={index}>
-                  {chunk.text}
-                </span>
-              ))}
-            </span>
+            <Fragment key={rowIndex}>
+              <span className={twMerge("block", MOBILE_TITLE_FLOW.ROW)}>
+                {titleRow.map((chunk, index) => (
+                  <span
+                    className={twMerge(
+                      chunk?.variant === "italic" && "italic font-semibold font-playfair-display",
+                      chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                      chunk?.classNames,
+                      "reveal-animation ",
+                    )}
+                    key={index}>
+                    {chunk.text}
+                  </span>
+                ))}
+              </span>{" "}
+            </Fragment>
           ))}
         </h1>
 

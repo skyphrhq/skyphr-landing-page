@@ -1,4 +1,4 @@
-import { COMMON_SECTION_TITLE_FONT_SIZE } from "@/app/utils/constants/common.constant";
+import { COMMON_SECTION_TITLE_FONT_SIZE, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { CaseStudySectionHeaderInterface } from "@/app/utils/interface/common.interface";
 import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
@@ -13,12 +13,14 @@ function CaseStudySectionHeader({
   h2ParentClass,
 }: CaseStudySectionHeaderInterface) {
   const TitleRow = isSingleHeading ? "span" : "h2";
+  // Below md a single heading flows as one sentence: rows go inline so words wrap naturally instead of stacking per row
 
   const titleRows = header?.title?.map((titleRow, rowIndex) => (
     <TitleRow
       className={twMerge(
         "flex flex-wrap items-center justify-center gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) font-bold",
         COMMON_SECTION_TITLE_FONT_SIZE,
+        isSingleHeading && [MOBILE_TITLE_FLOW.ROW, "max-md:leading-tight"],
         headerParentClass,
       )}
       key={rowIndex}>
@@ -29,8 +31,10 @@ function CaseStudySectionHeader({
             <span
               className={twMerge(
                 "font-instrument-sans reveal-text-animation",
+                MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
                 chunk?.variant === "italic" &&
                   "italic! font-bold! font-playfair-display text-(--cta-button-background) px-[0.2em] -mx-[0.2em]",
+                chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE_PADDED,
                 chunk?.variant === "brand" && "font-bold! font-playfair-display text-(--cta-button-background)",
                 chunk?.classNames,
               )}>
@@ -41,11 +45,19 @@ function CaseStudySectionHeader({
       })}
     </TitleRow>
   ));
+  // Keeps a word space between rows once they flow inline on mobile
+  const flowingTitleRows = titleRows?.map((row, rowIndex) => (
+    <Fragment key={rowIndex}>
+      {row}{" "}
+    </Fragment>
+  ));
 
   return (
     <div className={twMerge("skyphr-container pb-7! md:pb-15!", className)}>
       {isSingleHeading ? (
-        <h2 className={twMerge("flex flex-col items-center", h2ParentClass)}>{titleRows}</h2>
+        <h2 className={twMerge("flex flex-col items-center max-md:text-center", MOBILE_TITLE_FLOW.HEADING, h2ParentClass)}>
+          {flowingTitleRows}
+        </h2>
       ) : (
         titleRows
       )}

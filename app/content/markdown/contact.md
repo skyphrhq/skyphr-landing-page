@@ -1,6 +1,6 @@
 ---
 title: "Contact Skyphr | Let's Build Your Next Digital Product Together"
-description: "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth"
+description: "Contact Skyphr to discuss your AI, SaaS, software development, or UI/UX project. Connect with our experts and discover how we can help accelerate your business growth."
 ---
 
 # Let’s Build Something Together

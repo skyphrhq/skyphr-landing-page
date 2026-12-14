@@ -5,17 +5,17 @@ description: "Stop losing after-hours leads to voicemail. See how Sky answers in
 
 # 24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do
 
-Voicemail is where leads go to die. A 24/7 AI voice agent answers every inbound call, qualifies the caller and books the meeting into your calendar and CRM while they're still on the line. In this guide, learn the maths of missed calls, why extra headcount doesn't fix it, real estate and architecture playbooks, and what to check before you buy.
+Voicemail is where leads go to die. A 24/7 AI voice agent answers every inbound call, qualifies the caller and books the meeting into your calendar and CRM while they're still on the line. In this guide, learn the math of missed calls, why extra headcount doesn't fix it, real estate and architecture playbooks, and what to check before you buy.
 
 By Varun Patel, CEO · 9-12-2026
 
 It's 8:30 PM. A buyer has just found your listing and calls your office. The phone rings out to voicemail, so they hang up and call the next firm on Google. The same thing happens at 3 PM, when your front desk is on one call and two more are ringing. The lead was ready to talk. Nobody picked up.
 
-A 24/7 AI voice agent closes that gap. It answers every inbound call, day or night, qualifies the caller and books the meeting into your calendar and CRM before the call ends. This guide shows the maths of missed calls and why adding front-desk staff doesn't fix it. It also covers how an AI voice agent captures, qualifies and books on one call, industry playbooks and a buyer checklist.
+A 24/7 AI voice agent closes that gap. It answers every inbound call, day or night, qualifies the caller and books the meeting into your calendar and CRM before the call ends. This guide shows the math of missed calls and why adding front-desk staff doesn't fix it. It also covers how an AI voice agent captures, qualifies and books on one call, industry playbooks and a buyer checklist.
 
 At Skyphr, we build [Sky AI Voice Agent](https://skyphr.com/ai-voice-agent) through [SkyAI](https://skyphr.com/sky-ai), our AI engineering division. Sky answers our own business line and handles inbound calls for businesses in real estate and architecture. Everything here comes from real deployment, not theory.
 
-## The maths of missed after-hours calls
+## The math of missed after-hours calls
 
 Most businesses underestimate missed calls because they never see them. There's no lost deal on the dashboard, just a caller who quietly went elsewhere.
 

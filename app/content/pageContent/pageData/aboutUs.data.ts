@@ -67,7 +67,7 @@ export const ABOUT_US_PAGE_DATA: CommonPageDataInterface = {
         rel: "noopener noreferrer",
       },
     ],
-    trustedBy: ["ABC", "XYZ", "PQR"],
+    trustedBy: [],
   },
 
   about: {
@@ -110,7 +110,7 @@ export const ABOUT_US_PAGE_DATA: CommonPageDataInterface = {
       description: [
         [
           {
-            text: "The principles that guide every decision we make from product strategy and design to engineering and delivery. These values help us build meaningful digital experiences and long-lasting partnerships.",
+            text: "The principles that guide every decision we make, from product strategy and design to engineering and delivery. These values help us build meaningful digital experiences and long-lasting partnerships.",
           },
         ],
       ],

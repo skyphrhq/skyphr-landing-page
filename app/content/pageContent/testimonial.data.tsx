@@ -12,7 +12,7 @@ export const CLIENT_TESTIMONIAL_DATA: ClientTestimonialCardInterface[] = [
       loading: "lazy",
     },
     quote:
-      "Partnering with Nexro Solution completely transformed our business. Their innovative ideas, strategic approach.",
+      "Partnering with Nexro Solution completely transformed our business with innovative ideas and a strategic approach.",
     name: "Varun Patel",
     role: "CEO, Nexro Solution",
   },
@@ -26,7 +26,7 @@ export const CLIENT_TESTIMONIAL_DATA: ClientTestimonialCardInterface[] = [
       loading: "lazy",
     },
     quote:
-      "Partnering with Nexro Solution completely transformed our business. Their innovative ideas, strategic approach.",
+      "Partnering with Nexro Solution completely transformed our business with innovative ideas and a strategic approach.",
     name: "Varun Patel",
     role: "CEO, Nexro Solution",
   },
@@ -40,7 +40,7 @@ export const CLIENT_TESTIMONIAL_DATA: ClientTestimonialCardInterface[] = [
       loading: "lazy",
     },
     quote:
-      "Partnering with Nexro Solution completely transformed our business. Their innovative ideas, strategic approach.",
+      "Partnering with Nexro Solution completely transformed our business with innovative ideas and a strategic approach.",
     name: "Varun Patel",
     role: "CEO, Nexro Solution",
   },
@@ -54,7 +54,7 @@ export const CLIENT_TESTIMONIAL_DATA: ClientTestimonialCardInterface[] = [
       loading: "lazy",
     },
     quote:
-      "Partnering with Nexro Solution completely transformed our business. Their innovative ideas, strategic approach.",
+      "Partnering with Nexro Solution completely transformed our business with innovative ideas and a strategic approach.",
     name: "Varun Patel",
     role: "CEO, Nexro Solution",
   },

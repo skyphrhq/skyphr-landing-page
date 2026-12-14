@@ -1,6 +1,7 @@
 "use client";
 import BlogListingCard from "@/app/components/blogListingCard";
 import CommonSectionHeader from "@/app/components/common/commonSectionHeader";
+import CTAButton from "@/app/components/common/ctaButton";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_SCROLL_TRIGGER_ANIMATION } from "@/app/utils/constants/animation.constant";
 import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
@@ -53,6 +54,16 @@ function OurInsightsSection({ data, posts, classNames }: OurInsightsSectionInter
             />
           ))}
         </div>
+        {data.cta && (
+          <div className="w-full flex justify-center pt-8 lg:pt-12">
+            <CTAButton
+              btnStyle={data.cta.variant}
+              href={data.cta.href}
+              className="reveal-animation @max-xs:max-w-62! @max-xs:min-w-62!">
+              {data.cta.label}
+            </CTAButton>
+          </div>
+        )}
       </div>
     </div>
   );

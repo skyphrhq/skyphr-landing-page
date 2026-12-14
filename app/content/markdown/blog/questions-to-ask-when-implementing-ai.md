@@ -1,9 +1,9 @@
 ---
-title: "Questions to Ask When Implementing AI. A Practical Checklist for Leaders | Skyphr"
+title: "Questions to Ask When Implementing AI: A Practical Checklist for Leaders | Skyphr"
 description: "The key questions to ask when implementing AI in your business: strategy, data, integration, security, cost and choosing the right AI partner. A practical checklist from Skyphr."
 ---
 
-# Questions to Ask When Implementing AI. A Practical Checklist for Leader
+# Questions to Ask When Implementing AI: A Practical Checklist for Leaders
 
 Most AI projects fail before a single line of code is written. The wrong problem, messy data or unclear ownership can turn a promising idea into wasted budget. In this guide, learn the key questions to ask when implementing AI, how planned AI adoption compares to ad hoc experiments, what to ask your AI vendor, and how to set up your first project for success.
 
@@ -99,7 +99,7 @@ That number doesn't include the harder loss: a team that tried AI once, saw it f
 If you're unsure where to start, these workflows usually answer the questions above well:
 
 - **Customer support:** answering routine enquiries and drafting replies for agents to approve.
-- **Sales:** qualifying leads, summarising calls and drafting follow-up emails.
+- **Sales:** qualifying leads, summarizing calls and drafting follow-up emails.
 - **Front desk and phone lines:** an [AI voice agent](https://skyphr.com/blog/ai-voice-agent-for-business) that answers calls and books appointments 24/7.
 - **Operations:** extracting data from invoices, forms and reports.
 - **HR:** answering policy questions and screening CVs against clear criteria.

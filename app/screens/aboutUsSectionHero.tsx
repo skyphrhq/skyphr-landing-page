@@ -4,9 +4,10 @@ import CTAButton from "@/app/components/common/ctaButton";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
 import { gsap } from "@/app/lib/gsap";
 import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { AboutUsHeroSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { twMerge } from "tailwind-merge";
 
 function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterface) {
@@ -33,23 +34,27 @@ function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterfac
           ref={animationContainer}
           className="w-full h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center text-center">
           {/* One <h1> per page: title rows are block spans inside it, not separate <h1>s */}
-          <h1 className="flex flex-col items-center justify-center gap-1.5">
+          <h1 className={twMerge("flex flex-col items-center justify-center gap-1.5", MOBILE_TITLE_FLOW.HEADING)}>
             {data?.header?.title?.map((text, index) => (
-              <span
-                key={index}
-                className="block reveal-animation font-instrument-sans text-4xl sm:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-[-0.025em] leading-[1.06] text-(--text-main-color)">
-                {text?.map((word, wordIndex) => (
-                  <span
-                    key={wordIndex}
-                    className={
-                      word?.variant === "italic"
-                        ? "font-playfair-display italic font-bold! text-(--cta-button-background)"
-                        : ""
-                    }>
-                    {word?.text}
-                  </span>
-                ))}
-              </span>
+              <Fragment key={index}>
+                <span
+                  className={twMerge(
+                    "block reveal-animation font-instrument-sans text-4xl sm:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-[-0.025em] leading-[1.06] text-(--text-main-color)",
+                    MOBILE_TITLE_FLOW.ROW,
+                  )}>
+                  {text?.map((word, wordIndex) => (
+                    <span
+                      key={wordIndex}
+                      className={twMerge(
+                        word?.variant === "italic" &&
+                          "font-playfair-display italic font-bold! text-(--cta-button-background)",
+                        word?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                      )}>
+                      {word?.text}
+                    </span>
+                  ))}
+                </span>{" "}
+              </Fragment>
             ))}
           </h1>
 

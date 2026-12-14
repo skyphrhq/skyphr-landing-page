@@ -11,7 +11,7 @@ Skyphr is a global AI development company and digital product development partne
 
 [Book a Call](https://cal.com/skyphr/30min)
 
-## Skyphr Builds Scalable Digital Products & AI Systems for Modern Businesses
+## An Engineering-First Studio Built for Speed, Scale & Real Business Outcomes
 
 At Skyphr, we partner with startups, SaaS companies, and enterprises worldwide to design, develop, and scale custom digital products, AI-powered solutions, and web applications. Our team combines strategic product thinking, modern software development, and AI innovation to deliver scalable systems built for performance, reliability, and long-term business growth.
 
@@ -30,7 +30,7 @@ At Skyphr, we partner with startups, SaaS companies, and enterprises worldwide t
 
 We help businesses automate workflows, improve efficiency, and unlock new opportunities through custom AI solutions, AI integrations, intelligent automation, and machine learning-powered systems tailored to business needs.
 
-- [Rag Development Services](/services/rag-development-services)
+- [RAG Development Services](/services/rag-development-services)
 - [AI Development & Automation](/services/ai-development-services)
 - [LLM Integration Service](/services/llm-integration-service)
 - [AI Consulting Services](/services/ai-consulting-services)
@@ -56,8 +56,28 @@ We build progressive web apps, mobile apps, and enterprise applications that are
 
 We create user-centered UI/UX designs that improve engagement, increase conversions, and deliver seamless experiences across web and mobile applications. Our product design process focuses on usability, accessibility, and business outcomes.
 
-- [UI UX Design](/services/ui-ux-design)
+- [UI/UX Design](/services/ui-ux-design)
 - [Wireframe Designer](/services/wireframe-designer)
+
+## Our Products
+
+Meet Sky, an AI-powered voice calling agent that answers business calls 24/7, handles customer enquiries, qualifies leads, and books appointments through natural, automated conversations.
+
+### Every Call Answered. Even When You Can't.
+
+Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.
+
+- [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
+- Try Sky: 022 6423 2076
+- [See how Sky works](/ai-voice-agent)
+
+## Our Latest Case Studies
+
+See how we turn ideas into AI products, SaaS platforms, and custom software that solve real business problems, from first sketch to launch and beyond.
+
+The two latest case studies from the [Skyphr portfolio](/portfolio).
+
+[Explore All Case Studies](/portfolio)
 
 ## Our Simple & Proven Product Development Process
 
@@ -69,7 +89,7 @@ We begin by understanding your business goals, target audience, market opportuni
 
 ### 02. Planning & Solution Architecture
 
-Our team defines the product roadmap, user journeys, technology stack, and development strategy to create a scalable foundation for long-term success
+Our team defines the product roadmap, user journeys, technology stack, and development strategy to create a scalable foundation for long-term success.
 
 ### 03. UI/UX Design & Prototyping
 
@@ -82,18 +102,6 @@ Our developers build, test, and deploy secure, scalable software solutions using
 ### 05. Growth, Optimization & Support
 
 After launch, we continue improving your product through performance optimization, feature enhancements, AI integrations, and ongoing technical support.
-
-## Our Products
-
-Our AI voice calling agent that handles your business calls 24/7.
-
-### Every Call Answered. Even When You Can't.
-
-Sky is the AI voice agent built by Skyphr to handle business phone calls 24/7. It answers callers in real time, understands what they need, answers approved questions, qualifies leads, books appointments, and saves every important call detail for your team.
-
-- [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
-- Try Sky: 022 6423 2076
-- [See how Sky works](/ai-voice-agent)
 
 ## Got Questions? We've Got Answers
 
@@ -124,6 +132,8 @@ Yes. We offer Product Maintenance, Performance Optimization, feature development
 Practical guides and lessons from the Skyphr team on AI, SaaS development, and building software that scales, drawn from the products we design, build, and run for our clients.
 
 The three latest articles from the [Skyphr blog](/blog).
+
+[Explore Insights](/blog)
 
 ## Ready to Scale? Get Your Custom Roadmap
 

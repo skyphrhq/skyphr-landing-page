@@ -111,17 +111,17 @@ Yes. Security can be incorporated across application architecture, authenticatio
 
 ## Hiring Developers
 
-### Can I hire a dedicated Full Stack Developer?
+### Can I hire a dedicated full-stack developer?
 
 Yes. We offer dedicated developer engagement models where resources work exclusively on your project.
 
-### How quickly can we onboard a Full Stack Developer?
+### How quickly can we onboard a full-stack developer?
 
 Depending on project requirements, developers can typically be onboarded within a few days.
 
 ### Can your developers work with our existing team?
 
-Yes. Our Full Stack Developers can seamlessly integrate with your internal engineering, product, and design teams.
+Yes. Our full-stack developers can seamlessly integrate with your internal engineering, product, and design teams.
 
 ### How do you ensure code quality?
 
