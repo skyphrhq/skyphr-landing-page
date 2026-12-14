@@ -5,13 +5,13 @@ description: "What every CEO should know about generative AI: how it works, real
 
 # Generative AI for CEOs: 10 Things You Should Know Before You Invest
 
-AI is on every board agenda. Generative AI can draft, summarise, answer customers and automate hours of manual work, but it also brings new risks and costs. In this guide, learn what generative AI is, how it compares to traditional automation, the 10 things every CEO should know, and how to choose your first AI project.
+AI is on every board agenda. Generative AI can draft, summarize, answer customers and automate hours of manual work, but it also brings new risks and costs. In this guide, learn what generative AI is, how it compares to traditional automation, the 10 things every CEO should know, and how to choose your first AI project.
 
 By Bhavini Patel, Business Development Executive · 2-11-2026
 
 Your board asks about your AI strategy. A competitor announces an AI feature. Your team is already pasting company data into free chatbots. Generative AI is no longer a future topic. It is a decision sitting on your desk right now.
 
-Generative AI for business can write, summarise, answer questions and automate work that used to take hours of human effort. It also brings new risks, new costs and a lot of noise. This guide explains what generative AI is and how it differs from traditional automation. It also covers the 10 things every CEO should know, where it delivers the most value and how to choose the right first project.
+Generative AI for business can write, summarize, answer questions and automate work that used to take hours of human effort. It also brings new risks, new costs and a lot of noise. This guide explains what generative AI is and how it differs from traditional automation. It also covers the 10 things every CEO should know, where it delivers the most value and how to choose the right first project.
 
 At Skyphr, we build generative AI solutions through [SkyAI](https://skyphr.com/sky-ai), our AI engineering division. We also run our own AI products, like Sky, our AI voice agent, and SkyLens, our website audit tool. Everything here comes from real deployment, not theory.
 
@@ -25,7 +25,7 @@ In a business setting, it usually has three layers:
 - **Your data.** Documents, product details, policies, and customer history make the answers specific to your company.
 - **The workflow.** Connections to your CRM, helpdesk or ERP let it act, not just answer.
 
-Once connected, generative AI can draft a proposal, answer a customer enquiry, summarise a 40-page contract, qualify a lead or write the first version of code. The real value comes from the workflow, not the chatbot.
+Once connected, generative AI can draft a proposal, answer a customer enquiry, summarize a 40-page contract, qualify a lead or write the first version of code. The real value comes from the workflow, not the chatbot.
 
 You'll also hear it called GenAI, LLM-powered automation or AI copilots. When it takes actions on its own, it's usually called an AI agent.
 
@@ -36,7 +36,7 @@ Input	Structured data, fixed forms	Natural language, documents, images
 Rules	Hard-coded if/then logic	Follows instructions and context
 New situations	Breaks on exceptions	Adapts within your guardrails
 Output	Same result every time	Drafts, answers, summaries, decisions
-Best for	Repetitive, predictable tasks	Language-heavy, judgement-based work
+Best for	Repetitive, predictable tasks	Language-heavy, judgment-based work
 
 ## How does generative AI work in a business? A typical workflow
 
@@ -70,10 +70,10 @@ Generative AI won't remove all of those hours. But automating even part of them 
 
 ## Best generative AI use cases by business function
 
-- **Customer support:** answering enquiries 24/7, drafting replies and summarising tickets.
-- **Sales:** qualifying leads, personalising outreach and drafting proposals.
+- **Customer support:** answering enquiries 24/7, drafting replies and summarizing tickets.
+- **Sales:** qualifying leads, personalizing outreach and drafting proposals.
 - **Marketing:** first drafts of blogs, ads, product descriptions and social posts in your brand voice.
-- **Operations:** summarising reports and extracting data from invoices and documents.
+- **Operations:** summarizing reports and extracting data from invoices and documents.
 - **HR:** screening CVs, answering policy questions and onboarding new hires.
 - **Finance and legal:** reviewing contracts, flagging risks and preparing summaries.
 - **Product and engineering:** code assistance, test writing, and documentation.

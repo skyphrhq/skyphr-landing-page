@@ -1,12 +1,12 @@
 {
   "seo": {
-    "title": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr",
+    "title": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr",
     "description": "Most businesses act on what already happened. See how AI predicts demand, churn, and cash flow using the ERP and CRM data you already have.",
     "image": {
       "url": "./public/blog/images/from-reacting-to-predicting-ai-for-business.png",
       "width": 1200,
       "height": 630,
-      "alt": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr"
+      "alt": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr"
     },
     "keywords": [
       "predictive analytics for business",
@@ -23,25 +23,25 @@
     "canonicalUrl": "/blog/from-reacting-to-predicting-ai-for-business",
     "robots": "index, follow",
     "openGraph": {
-      "title": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr",
+      "title": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr",
       "description": "Most businesses act on what already happened. See how AI predicts demand, churn, and cash flow using the ERP and CRM data you already have.",
       "image": {
         "url": "./public/blog/images/from-reacting-to-predicting-ai-for-business.png",
         "width": 1200,
         "height": 630,
-        "alt": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr"
+        "alt": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr"
       },
       "type": "article"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr",
+      "title": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr",
       "description": "Most businesses act on what already happened. See how AI predicts demand, churn, and cash flow using the ERP and CRM data you already have.",
       "image": {
         "url": "./public/blog/images/from-reacting-to-predicting-ai-for-business.png",
         "width": 1200,
         "height": 630,
-        "alt": "Predictive Analytics for Business. Stop Reacting,  Start Predicting | Skyphr"
+        "alt": "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr"
       }
     },
     "schema": {
@@ -140,13 +140,13 @@
     }
   },
   "listing": {
-    "title": "From Reacting to Predicting. The Shift Every Brand Needs to Make",
+    "title": "From Reacting to Predicting: The Shift Every Brand Needs to Make",
     "description": "Most businesses make decisions based on what already happened. The ones pulling ahead use the data already in their ERP, CRM, and sales sheets to see what's coming, like demand spikes, customer churn, and slow months. Here's what that shift looks like and how to start with just one prediction.",
     "image": {
       "url": "./public/blog/images/from-reacting-to-predicting-ai-for-business-listing.webp",
       "width": 1200,
       "height": 630,
-      "alt": "From Reacting to Predicting. The Shift Every Brand Needs to Make"
+      "alt": "From Reacting to Predicting: The Shift Every Brand Needs to Make"
     },
     "authorName": "Varun Patel",
     "date": "",
@@ -156,7 +156,7 @@
     {
       "type": "Blog Hero",
       "data": {
-        "title": "From Reacting to Predicting. The Shift Every Brand Needs to Make",
+        "title": "From Reacting to Predicting: The Shift Every Brand Needs to Make",
         "excerpt": "Most businesses make decisions based on what already happened. The ones pulling ahead use the data already in their ERP, CRM, and sales sheets to see what's coming, like demand spikes, customer churn, and slow months. Here's what that shift looks like and how to start with just one prediction.",
         "authorName": "Varun Patel",
         "authorRole": "CEO",
@@ -165,7 +165,7 @@
           "url": "./public/blog/images/hero/from-reacting-to-predicting-ai-for-business-hero.webp",
           "width": 1900,
           "height": 997,
-          "alt": "From Reacting to Predicting. The Shift Every Brand Needs to Make"
+          "alt": "From Reacting to Predicting: The Shift Every Brand Needs to Make"
         }
       }
     },

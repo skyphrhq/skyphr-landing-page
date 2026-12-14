@@ -413,7 +413,7 @@ export const PROGRESSIVE_WEB_APP_DEVELOPMENT_SERVICE_PAGE_DATA: CommonPageDataIn
       description: [
         [
           {
-            text: "We build scalable Progressive Web Apps for industries including SaaS, e-commerce, healthcare, finance, education, retail, logistics, and other growing businesses.",
+            text: "We build scalable Progressive Web Apps for industries including SaaS, eCommerce, healthcare, finance, education, retail, logistics, and other growing businesses.",
           },
         ],
       ],

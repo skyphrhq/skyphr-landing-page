@@ -198,7 +198,7 @@ After launch, we can monitor performance and improve the application as user beh
 
 ## Industries We Serve
 
-We build scalable Progressive Web Apps for industries including SaaS, e-commerce, healthcare, finance, education, retail, logistics, and other growing businesses.
+We build scalable Progressive Web Apps for industries including SaaS, eCommerce, healthcare, finance, education, retail, logistics, and other growing businesses.
 
 ### SaaS & Technology
 

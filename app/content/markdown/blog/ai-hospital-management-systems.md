@@ -23,7 +23,7 @@ The single biggest operational headache in any hospital is knowing which beds wi
 
 Traditional systems track bed status like occupied, vacant, cleaning. But AI-driven systems predict it *ahead* of time, using discharge patterns, admission trends, and even seasonal illness data to forecast bed availability hours or days in advance. That turns bed management from a reactive scramble into a planned process. Fewer patients stuck in hallways, fewer delayed admissions from the ER.
 
-## 2. Smarter Scheduling For Patients and Staff
+## 2. Smarter Scheduling for Patients and Staff
 
 Appointment no-shows, overbooked specialists, understaffed night shifts. These aren't just inconvenient; they're expensive.
 

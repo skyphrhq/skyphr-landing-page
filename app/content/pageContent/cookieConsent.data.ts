@@ -13,7 +13,7 @@ export const COOKIE_CONSENT_DATA: CookieConsentDataInterface = {
   },
   acceptAllLabel: "Accept all",
   rejectAllLabel: "Reject all",
-  customiseLabel: "Customise",
+  customiseLabel: "Customize",
   saveLabel: "Save my choices",
   closeLabel: "Close cookie preferences",
   preferencesTitle: "Cookie preferences",

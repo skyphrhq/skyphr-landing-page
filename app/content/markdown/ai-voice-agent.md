@@ -7,7 +7,7 @@ description: "Deploy an AI voice agent that answers calls 24/7, qualifies leads,
 
 Sky is live in beta
 
-Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs. Responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.
+Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.
 
 [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
 
@@ -56,7 +56,7 @@ After the call, the important information is available for your team, including 
 
 ## Built for Businesses That Can't Miss a Call
 
-If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.
+If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business, including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.
 
 ### Clinics
 
@@ -223,7 +223,7 @@ When a caller wants to schedule a meeting, Sky can connect with your scheduling 
 
 Sky talks to your customers on behalf of your business, so its conversations need to follow your rules. Your business controls what Sky knows, what it can say, what it can do, and when it should hand a conversation to your team.
 
-### Answers From Your Approved Business Information
+### Answers from Your Approved Business Information
 
 Sky works from the business information, services, hours, policies, FAQs, and responses you provide. This helps keep conversations aligned with your business instead of allowing the AI voice agent to invent unsupported information.
 
@@ -243,11 +243,11 @@ In practice: “Thursday at 4:30 PM for 30 minutes. Shall I book that for you?�
 
 ### Stays Within the Scope You Set
 
-You decide what Sky can discuss and what actions it can perform. Sky can be configured to avoid providing professional advice such as legal, medical, or financial advice and instead escalate those requests to the appropriate person.
+You decide what Sky can discuss and what actions it can perform. Sky can be configured to avoid providing professional advice, such as legal, medical, or financial advice, and instead escalate those requests to the appropriate person.
 
 In practice: “When a customer asks a question outside the approved scope, Sky can provide the approved response or request a human follow-up.”
 
-### Every Call Is On Record
+### Every Call Is on Record
 
 Call transcripts and lead information provide visibility into customer conversations and help your team review how the AI voice agent is performing.
 
@@ -255,7 +255,7 @@ In practice: “If you identify a better answer or update your business informat
 
 ### Your Call Data Stays Yours
 
-Your customer conversations and lead information are valuable business data. Skyphr is designed so your call records and lead information can be used by your team for follow-up, operations, and customer management.
+Your customer conversations and lead information are valuable business data. Sky is designed so your call records and lead information can be used by your team for follow-up, operations, and customer management.
 
 In practice: Your leads, your conversations, and your follow-up process remain part of your business workflow.
 

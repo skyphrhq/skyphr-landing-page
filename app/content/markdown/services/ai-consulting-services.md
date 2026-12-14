@@ -5,7 +5,7 @@ description: "Get expert AI consulting services from Skyphr to plan, build, and 
 
 # AI Consulting Services
 
-## Turn AI Opportunities Into Scalable Business Solutions
+## Turn AI Opportunities into Scalable Business Solutions
 
 Build a practical AI strategy with Skyphr. We help startups and businesses identify valuable AI opportunities, plan the right technology approach, and implement scalable AI solutions that improve efficiency, automate operations, and support long-term growth.
 

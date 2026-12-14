@@ -168,7 +168,7 @@ A proven framework for building scalable frontend applications that align with b
 
 Strategy. Development. Optimization.
 
-### Build For Scale
+### Build for Scale
 
 We architect React applications that support future growth without requiring expensive rewrites.
 
@@ -192,7 +192,7 @@ Our React development team combines technical excellence, scalable architecture,
 
 The best software feels effortless. We focus on creating intuitive experiences and streamlined workflows that reduce friction and improve usability.
 
-### Built For Scale
+### Built for Scale
 
 Every architecture decision is made with future growth in mind, ensuring your platform can support increasing users, transactions, and business complexity.
 

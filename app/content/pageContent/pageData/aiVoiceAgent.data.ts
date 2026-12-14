@@ -63,7 +63,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       description: [
         [
           {
-            text: "Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs. Responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.",
+            text: "Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.",
           },
         ],
       ],
@@ -411,7 +411,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       description: [
         [
           {
-            text: "If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.",
+            text: "If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business, including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.",
           },
         ],
       ],
@@ -628,7 +628,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
     principles: [
       {
         icon: createElement(LuBookOpenCheck),
-        title: "Answers From Your Approved Business Information",
+        title: "Answers from Your Approved Business Information",
         description:
           "Sky works from the business information, services, hours, policies, FAQs, and responses you provide. This helps keep conversations aligned with your business instead of allowing the AI voice agent to invent unsupported information.",
         practice:
@@ -652,13 +652,13 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
         icon: createElement(LuShieldCheck),
         title: "Stays Within the Scope You Set",
         description:
-          "You decide what Sky can discuss and what actions it can perform. Sky can be configured to avoid providing professional advice such as legal, medical, or financial advice and instead escalate those requests to the appropriate person.",
+          "You decide what Sky can discuss and what actions it can perform. Sky can be configured to avoid providing professional advice, such as legal, medical, or financial advice, and instead escalate those requests to the appropriate person.",
         practice:
           "“When a customer asks a question outside the approved scope, Sky can provide the approved response or request a human follow-up.”",
       },
       {
         icon: createElement(LuListChecks),
-        title: "Every Call Is On Record",
+        title: "Every Call Is on Record",
         description:
           "Call transcripts and lead information provide visibility into customer conversations and help your team review how the AI voice agent is performing.",
         practice:
@@ -668,7 +668,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
         icon: createElement(LuDatabase),
         title: "Your Call Data Stays Yours",
         description:
-          "Your customer conversations and lead information are valuable business data. Skyphr is designed so your call records and lead information can be used by your team for follow-up, operations, and customer management.",
+          "Your customer conversations and lead information are valuable business data. Sky is designed so your call records and lead information can be used by your team for follow-up, operations, and customer management.",
         practice: "Your leads, your conversations, and your follow-up process remain part of your business workflow.",
       },
     ],

@@ -1,9 +1,9 @@
 ---
-title: "Predictive Analytics for Business. Stop Reacting, Start Predicting | Skyphr"
+title: "Predictive Analytics for Business: Stop Reacting, Start Predicting | Skyphr"
 description: "Most businesses act on what already happened. See how AI predicts demand, churn, and cash flow using the ERP and CRM data you already have."
 ---
 
-# From Reacting to Predicting. The Shift Every Brand Needs to Make
+# From Reacting to Predicting: The Shift Every Brand Needs to Make
 
 Most businesses make decisions based on what already happened. The ones pulling ahead use the data already in their ERP, CRM, and sales sheets to see what's coming, like demand spikes, customer churn, and slow months. Here's what that shift looks like and how to start with just one prediction.
 

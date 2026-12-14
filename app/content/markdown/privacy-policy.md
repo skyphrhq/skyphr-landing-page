@@ -82,7 +82,7 @@ We use information to:
 - Deliver AI development and automation solutions
 - Create and manage SaaS applications
 - Improve website performance and user experience
-- Respond to inquiries and support requests
+- Respond to enquiries and support requests
 - Process business transactions
 - Manage contracts and client relationships
 - Send project updates and communications
@@ -122,7 +122,7 @@ Cookies may include:
 - **Analytics Cookies:** Used to understand visitor behavior and improve website performance.
 - **Marketing Cookies:** Used to measure advertising effectiveness and improve campaign relevance.
 
-When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting "Accept all" or choosing categories under "Customise". Selecting "Reject all" keeps them switched off, and the website works fully either way.
+When you first visit our website, only strictly necessary cookies are used. Functional, analytics and marketing technologies are loaded only after you allow them in our cookie banner, by selecting "Accept all" or choosing categories under "Customize". Selecting "Reject all" keeps them switched off, and the website works fully either way.
 
 You can change or withdraw your consent at any time by selecting "Cookie Preferences" in the website footer. Withdrawing is as easy as giving consent. When you withdraw, we stop loading these technologies, delete the cookies they set on skyphr.com, and they no longer receive your data from our website. Withdrawal does not affect processing that took place before it.
 
@@ -132,7 +132,7 @@ The cookies and technologies we use are:
 - **Cloudflare Turnstile (Cloudflare, strictly necessary):** Checks that contact form submissions come from a person and not a bot. Runs only when you use a form.
 - **IPinfo (IPinfo, functional):** Looks up your approximate country from your IP address to pre-fill the phone code on our contact forms. Sets no cookie. Runs only with your consent.
 - **_ga, _ga_* (Google Analytics, analytics):** Distinguish visitors and sessions so we can measure website traffic and page performance. Expire after up to 2 years.
-- **_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):** Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognise the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.
+- **_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):** Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognize the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.
 - **Marketing technologies:** We do not currently use any marketing or advertising cookies. If we add advertising measurement in future (for example Google Ads, Microsoft Advertising, LinkedIn or Meta), we will list it here and it will run only if you allow "Marketing" in Cookie Preferences.
 
 ## 6. How We Share Information

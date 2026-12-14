@@ -36,7 +36,7 @@ export const AI_CONSULTING_SERVICE_PAGE_DATA: CommonPageDataInterface = {
         [{ text: "AI" }, { text: "Consulting" }, { text: "Services" }],
         [
           {
-            text: "Turn AI Opportunities Into Scalable Business Solutions",
+            text: "Turn AI Opportunities into Scalable Business Solutions",
             variant: "italic",
             classNames: "pt-2 lg:pt-4 flex text-2xl! xl:text-3xl!",
           },

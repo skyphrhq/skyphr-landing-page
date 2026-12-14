@@ -75,7 +75,7 @@ export const FEATURED_WORK_DATA: FeaturedWorkInterface[] = [
   {
     id: "mockup-nine",
     imagePath: MockupNine,
-    alt: "Nouri AI nutrition assistant analysing an uploaded meal photo",
+    alt: "Nouri AI nutrition assistant analyzing an uploaded meal photo",
   },
   {
     id: "mockup-ten",

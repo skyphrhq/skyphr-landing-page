@@ -25,7 +25,7 @@ The objective was to build an autonomous AI phone receptionist that could handle
 - **Conversational Lead Qualification:** Understand caller intent and collect structured details such as name, phone number, email, company, project scope and budget to support follow-up.
 - **Appointment Management:** Connect the voice experience to live calendar availability so callers can book, reschedule or cancel appointments during a phone conversation.
 - **Human Call Handoffs:** Support live call transfers when a caller needs a staff member, raises an urgent issue or meets configured escalation conditions.
-- **Centralised Call Intelligence:** Give business owners access to call records, transcripts, AI-generated summaries, outcome labels, leads and appointment information.
+- **Centralized Call Intelligence:** Give business owners access to call records, transcripts, AI-generated summaries, outcome labels, leads and appointment information.
 - **Multi-Tenant SaaS Management:** Create a platform where each business can operate with its own phone numbers, agent configuration, knowledge base, calendar connection, usage information and isolated records.
 
 ## Engineering Reliable AI Phone Call Automation
@@ -46,7 +46,7 @@ Sky combines a real-time AI phone receptionist with business dashboards and inte
 - **AI Inbound Call Receptionist:** The voice agent answers incoming business calls and interacts with callers through a conversational voice workflow. It is designed to handle common enquiries and collect information without requiring a staff member to answer every call.
 - **Live Human Call Transfer:** When a caller needs direct assistance or a configured escalation condition is met, Sky can transfer the active call to a human team member while preserving the context needed for the handoff.
 - **Automated Lead Extraction:** After a call, OpenAI-powered structured extraction processes the transcript and identifies available lead details, including name, phone number, email, company, project scope and budget.
-- **Appointment Booking and Calendar Sync:** The Cal.com integration checks live availability and supports booking, rescheduling and cancellation workflows. Verified webhooks keep booking status synchronised with the platform.
+- **Appointment Booking and Calendar Sync:** The Cal.com integration checks live availability and supports booking, rescheduling and cancellation workflows. Verified webhooks keep booking status synchronized with the platform.
 - **Call Logs and AI Summaries:** Each completed call can produce a timestamped transcript, an AI-generated executive summary and an outcome label. Business owners can search and filter call records by date range, language and call outcome.
 - **Lead Management Pipeline:** The client dashboard includes a lead board that tracks prospects through the New, Qualified and Converted stages. Teams can add internal notes and export lead information.
 - **Business-Specific Agent Configuration:** Each tenant can have its own agent profile, phone number, knowledge base, calendar integration and alert rules. Agent prompt profiles are versioned to support controlled configuration.
@@ -56,13 +56,13 @@ Sky combines a real-time AI phone receptionist with business dashboards and inte
 
 ## From an Inbound Phone Call to a Qualified Lead
 
-Sky connects the caller's phone conversation to the business workflows that follow. The process combines real-time voice handling with post-call intelligence, appointment actions and centralised records.
+Sky connects the caller's phone conversation to the business workflows that follow. The process combines real-time voice handling with post-call intelligence, appointment actions and centralized records.
 
 1. **An Inbound Call Arrives:** A customer calls the business phone number provisioned through the platform. Plivo handles the telephony routing and connects the call to the voice workflow.
 2. **The AI Voice Agent Responds:** The voice pipeline uses VideoSDK for real-time audio interaction and OpenAI-powered capabilities where required. The agent responds to the caller and gathers information through conversation.
 3. **The Agent Understands the Caller's Need:** The conversation helps identify the caller's intent and relevant details. The agent can handle the configured enquiry flow and determine when a human handoff is needed.
 4. **The Call Is Routed or Transferred When Needed:** If the caller requires a staff member or meets an escalation condition, Sky can initiate a live warm transfer to a human phone line.
-5. **Appointment Actions Are Completed:** When scheduling is part of the conversation, Sky checks live availability through Cal.com and can book, reschedule or cancel an appointment. Verified webhooks synchronise booking updates.
+5. **Appointment Actions Are Completed:** When scheduling is part of the conversation, Sky checks live availability through Cal.com and can book, reschedule or cancel an appointment. Verified webhooks synchronize booking updates.
 6. **Call Information Is Processed:** After the call, background jobs process the transcript, generate a summary, extract structured lead details and assign an outcome label.
 7. **The Business Reviews the Results:** Call information, leads, summaries and bookings become available through the client dashboard. Notifications and reports can be handled by the background processing system.
 
@@ -77,7 +77,7 @@ The platform combines conversational voice capabilities with the operational too
 - **Warm Call Transfers:** Route calls to human team members when a caller requests assistance or a configured escalation rule applies. The handoff is designed to retain relevant call context.
 - **Structured Lead Extraction:** Convert completed call transcripts into structured lead information with OpenAI extraction pipelines. Available fields include caller name, phone, email, company, project scope and budget.
 - **Live Appointment Scheduling:** Connect calls with Cal.com to check current calendar availability and perform appointment booking, rescheduling and cancellation workflows.
-- **Verified Booking Updates:** Use HMAC-verified webhooks to validate incoming scheduling events and keep booking information synchronised between Cal.com and the platform database.
+- **Verified Booking Updates:** Use HMAC-verified webhooks to validate incoming scheduling events and keep booking information synchronized between Cal.com and the platform database.
 - **Transcripts and Call Summaries:** Generate timestamped call transcripts and concise AI summaries so teams can review conversations without relying only on raw audio or lengthy transcripts.
 - **Call Outcome Filtering:** Apply outcome labels such as booked, qualified lead, callback requested, spam or unqualified. Search and filter call records by date range, language and outcome.
 - **Lead Pipeline and Exports:** Manage prospects through a structured New → Qualified → Converted pipeline, add internal team notes and generate bulk CSV exports asynchronously.
@@ -91,7 +91,7 @@ Sky was engineered as a set of decoupled applications supported by an asynchrono
 - **Real-Time Voice and Telephony Layer:** Plivo provides inbound telephony and SIP routing, while VideoSDK supports the real-time voice agent pipeline. This integration forms the connection between telephone calls and conversational audio processing.
 - **AI Processing Layer:** OpenAI is used for structured lead extraction and call summaries. The AI processing workflow converts conversation information into data that can be reviewed and managed through the client portal.
 - **Database and Persistence Layer:** PostgreSQL, hosted through Supabase, stores application data. SQLAlchemy 2.0 handles asynchronous database access, and Alembic manages database migrations across the application.
-- **Background Worker and Scheduler:** Procrastinate provides a PostgreSQL-backed distributed task queue. The worker system handles post-call summaries, notifications, CSV generation, booking synchronisation and usage rollups through asynchronous jobs and scheduled tasks.
+- **Background Worker and Scheduler:** Procrastinate provides a PostgreSQL-backed distributed task queue. The worker system handles post-call summaries, notifications, CSV generation, booking synchronization and usage rollups through asynchronous jobs and scheduled tasks.
 - **Client Application:** The client dashboard is built with Next.js 15, React 19 and TypeScript. Tailwind CSS and shadcn/ui support the interface, while TanStack Query and Recharts support data handling and visual reporting.
 - **Internal Admin Application:** The internal operations console uses Vite, React 19 and TypeScript. React Router, TanStack Table and shadcn/ui support the onboarding and operational management interface.
 - **Security and Access Control:** The platform uses JWT authentication with HttpOnly refresh cookies, Argon2id password hashing, brute-force login lockout and mandatory TOTP two-factor authentication for administrators. Cloudflare Access provides perimeter protection.
@@ -101,10 +101,10 @@ Sky was engineered as a set of decoupled applications supported by an asynchrono
 Sky's development approach focused on connecting the live calling experience with the backend, business dashboards, integrations and operational controls required for a multi-tenant product.
 
 1. **Discovery and Workflow Planning:** We defined the core inbound call journey, including caller interaction, lead qualification, appointment handling, human escalation and post-call processing. These workflows informed the platform's application boundaries and requirements.
-2. **Multi-Tenant Architecture:** We structured the platform around separate tenant boundaries, business-specific configurations and scoped access. The architecture was designed to keep client data, agent profiles, phone numbers and usage records compartmentalised.
+2. **Multi-Tenant Architecture:** We structured the platform around separate tenant boundaries, business-specific configurations and scoped access. The architecture was designed to keep client data, agent profiles, phone numbers and usage records compartmentalized.
 3. **Backend and Data Layer:** We implemented the FastAPI backend, PostgreSQL data layer, asynchronous SQLAlchemy operations, Pydantic validation and Alembic migrations. The API layer supports the client portal and external service integrations.
 4. **Voice and Telephony Integration:** We connected Plivo telephony with the VideoSDK real-time voice pipeline to support inbound calls, conversational audio handling and live call transfers.
-5. **AI and Scheduling Workflows:** We integrated OpenAI for structured lead extraction and call summaries, and Cal.com for live appointment availability and booking actions. HMAC-verified webhooks help synchronise calendar events.
+5. **AI and Scheduling Workflows:** We integrated OpenAI for structured lead extraction and call summaries, and Cal.com for live appointment availability and booking actions. HMAC-verified webhooks help synchronize calendar events.
 6. **Client and Admin Applications:** We built the Next.js client dashboard for business operations and a separate Vite and React admin console for onboarding, phone provisioning, agent profiles and audit trails.
 7. **Background Processing and Quality Assurance:** We implemented Procrastinate workers and scheduled tasks for post-call operations, notifications, exports and reconciliation. Pytest, Playwright and Sentry support testing and error monitoring.
 
@@ -127,7 +127,7 @@ Sky brings phone answering, lead capture, appointment management and call report
 - **More Structured Lead Information:** OpenAI-powered extraction turns relevant details from completed conversations into structured lead records, making caller information easier for teams to review and follow up.
 - **Connected Appointment Workflows:** Live Cal.com integration allows the platform to check availability and manage booking changes during calls, connecting phone enquiries with calendar operations.
 - **Human Support When Required:** Warm call transfers provide a route from automated conversations to human assistance when callers need direct support or an escalation condition is met.
-- **Centralised Call Visibility:** Transcripts, AI summaries, outcome labels and searchable call logs give business owners a central place to review inbound call activity.
+- **Centralized Call Visibility:** Transcripts, AI summaries, outcome labels and searchable call logs give business owners a central place to review inbound call activity.
 - **Operational Oversight:** The client dashboard brings leads, bookings, agent configuration and usage information together, while the internal admin console supports onboarding and platform operations.
 
 ## AI Voice Agent Development FAQs
@@ -146,7 +146,7 @@ Yes. Sky uses OpenAI-powered structured extraction to process completed call tra
 
 ### Can the AI receptionist book appointments during a call?
 
-Yes. Sky integrates with Cal.com to check live availability and support appointment booking, rescheduling and cancellation during the call. HMAC-verified webhooks help synchronise booking updates with the platform.
+Yes. Sky integrates with Cal.com to check live availability and support appointment booking, rescheduling and cancellation during the call. HMAC-verified webhooks help synchronize booking updates with the platform.
 
 ### Can an AI voice agent transfer a call to a human?
 
@@ -158,7 +158,7 @@ Yes. Completed calls can generate timestamped transcripts, concise AI-generated 
 
 ### How does Sky keep different businesses' data separate?
 
-Sky uses a multi-tenant architecture with tenant-level isolation across its 31 database models and scoped API authorisation. Its security implementation also includes JWT authentication, Argon2id password hashing and administrator TOTP two-factor authentication.
+Sky uses a multi-tenant architecture with tenant-level isolation across its 31 database models and scoped API authorization. Its security implementation also includes JWT authentication, Argon2id password hashing and administrator TOTP two-factor authentication.
 
 ### What technologies were used to build Sky?
 
@@ -174,7 +174,7 @@ Yes. Sky is designed as a multi-tenant B2B SaaS platform. Each business can have
 
 ### What happens to tasks after a call ends?
 
-Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarisation, structured lead extraction, notifications, CSV report generation, booking synchronisation and usage rollups.
+Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarization, structured lead extraction, notifications, CSV report generation, booking synchronization and usage rollups.
 
 ### Can Sky be used as a custom AI receptionist for a service business?
 

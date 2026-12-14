@@ -81,7 +81,7 @@ export const HOME_PAGE_DATA: CommonPageDataInterface = {
         rel: "noopener noreferrer",
       },
     ],
-    trustedBy: ["ABC", "XYZ", "PQR"],
+    trustedBy: [],
   },
   featuredWorks: {
     featuredWorksData: FEATURED_WORK_DATA,

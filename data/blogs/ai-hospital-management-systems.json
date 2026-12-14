@@ -186,7 +186,7 @@
     {
       "type": "Text Section",
       "data": {
-        "heading": "2. Smarter Scheduling For Patients and Staff",
+        "heading": "2. Smarter Scheduling for Patients and Staff",
         "content": "<p>Appointment no-shows, overbooked specialists, understaffed night shifts. These aren't just inconvenient; they're expensive.</p><p></p><p>AI models can predict no-show likelihood based on patient history and automatically adjust overbooking to compensate. On the staffing side, the same predictive approach applies to nurse and physician scheduling, matching expected patient load to available staff instead of relying on static shift templates that don't flex with actual demand.</p>"
       }
     },

@@ -77,7 +77,7 @@ Scaling	Hits hardware or design limits	Scales with demand
 **6. Prime Video: cutting a monitoring service's infrastructure cost by over 90%**
 
 - **The debt:** Prime Video's tool for checking the quality of every video stream was built from distributed serverless components. Passing video frames between them through storage was costly and hard to scale.
-- **What they changed:** The team moved the components into a single process, so data no longer travelled over the network between steps. Prime Video as a whole still uses microservices. Only this one service was consolidated.
+- **What they changed:** The team moved the components into a single process, so data no longer traveled over the network between steps. Prime Video as a whole still uses microservices. Only this one service was consolidated.
 - **The result:** Infrastructure cost for the service fell by over 90%, and its ability to scale increased. ([DevClass](https://devclass.com/2023/05/05/reduce-costs-by-90-by-moving-from-microservices-to-monolith-amazon-internal-case-study-raises-eyebrows/))
 - **The lesson:** Review your architecture as usage grows. The design that got you started may not be the one that scales cheaply.
 
