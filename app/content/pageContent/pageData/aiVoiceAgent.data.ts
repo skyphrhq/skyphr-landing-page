@@ -1,3 +1,4 @@
+import AiVoiceAgentPosterVideo from "@/app/assets/webp/video-poster/sky-website-intro-loop-poster.webp";
 import { AI_VOICE_AGENT_FAQ_DATA } from "@/app/content/pageContent/faq.data";
 import { SITE_BASE_URL, SKY_AI_CONSULTATION_URL, SKY_VOICE_PHONE_NUMBER } from "@/app/utils/constants/common.constant";
 import { AiVoiceAgentPageDataInterface } from "@/app/utils/interface/data.interface";
@@ -277,6 +278,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       width: 1920,
       height: 1080,
       alt: "Sky answering a business call",
+      poster: AiVoiceAgentPosterVideo,
     },
     pauseLabel: "Pause video",
     playLabel: "Play video",
