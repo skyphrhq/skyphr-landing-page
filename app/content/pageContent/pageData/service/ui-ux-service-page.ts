@@ -8,20 +8,20 @@ import { CommonPageDataInterface } from "@/app/utils/interface/page.interface";
 
 export const UI_UX_DESIGN_SERVICE_PAGE_DATA: CommonPageDataInterface = {
   metadata: {
-    title: "UI/UX Design Services | Modern Product Design & UX Solutions | Skyphr",
+    title: "UI/UX Design Services for Web & Mobile Apps | Skyphr",
     description:
-      "Create intuitive, user-focused digital experiences with Skyphr's UI/UX design services. We design web and mobile interfaces that improve usability, engagement, and business growth.",
+      "Wireframes, prototypes and polished UI for web and mobile apps. Skyphr designs products people understand on first use. See our work.",
     openGraph: {
-      title: "UI/UX Design Services | Modern Product Design & UX Solutions | Skyphr",
+      title: "UI/UX Design Services for Web & Mobile Apps | Skyphr",
       description:
-        "Create intuitive, user-focused digital experiences with Skyphr's UI/UX design services. We design web and mobile interfaces that improve usability, engagement, and business growth.",
+        "Wireframes, prototypes and polished UI for web and mobile apps. Skyphr designs products people understand on first use. See our work.",
       images: "/og-image/ui-ux-design.png",
       type: "website",
     },
     twitter: {
-      title: "UI/UX Design Services | Modern Product Design & UX Solutions | Skyphr",
+      title: "UI/UX Design Services for Web & Mobile Apps | Skyphr",
       description:
-        "Create intuitive, user-focused digital experiences with Skyphr's UI/UX design services. We design web and mobile interfaces that improve usability, engagement, and business growth.",
+        "Wireframes, prototypes and polished UI for web and mobile apps. Skyphr designs products people understand on first use. See our work.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",

@@ -1,6 +1,6 @@
 ---
-title: "SkyAI by Skyphr | AI Agents, LLM Integration & Workflow Automation"
-description: "SkyAI is the AI engineering division of Skyphr. We build AI agents, LLM integrations, RAG assistants, chatbots, and workflow automations that run reliably in production, not just in a demo."
+title: "Sky AI: AI Engineering & Agent Development | Skyphr"
+description: "Skyphr's AI division builds voice agents, AI agents, LLM integrations and RAG systems for businesses. See what Sky can do for your team."
 ---
 
 # SkyAI
@@ -127,7 +127,7 @@ Built in-house by Skyphr, Sky is an AI voice agent designed to handle real busin
 
 Built with: OpenAI · VideoSDK · Cal.com · Call transcripts
 
-[Let Sky answer your calls](/ai-voice-agent)
+[AI voice agent services](/ai-voice-agent)
 
 [Try Sky: 022 6423 2076](tel:+912264232076)
 
