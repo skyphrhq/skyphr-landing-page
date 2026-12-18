@@ -44,8 +44,97 @@
       }
     },
     "schema": {
-      "type": "",
-      "data": {}
+      "type": "BlogPosting",
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": "https://skyphr.com/blog/ux-redesign-signs-website-app#article",
+            "headline": "UX Redesign: 9 Signs Your Website or App Is Losing Customers",
+            "alternativeHeadline": "9 Signs Your Website or App Needs a UX Redesign",
+            "description": "Losing users and not sure why? Here are 9 signs you need a UX redesign, what waiting costs you and how to fix it. A practical guide from Skyphr.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://skyphr.com/blog/images/ux-redesign-signs-website-app-1200-630.png",
+              "width": 1200,
+              "height": 630
+            },
+            "datePublished": "2026-12-18T09:00:00+05:30",
+            "dateModified": "2026-12-18T09:00:00+05:30",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://skyphr.com/blog/ux-redesign-signs-website-app"
+            },
+            "author": {
+              "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
+              "name": "Varun Patel",
+              "jobTitle": "CEO",
+              "worksFor": {
+                "@id": "https://skyphr.com/#organization"
+              },
+              "url": "https://skyphr.com/about-us",
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+              ]
+            },
+            "publisher": {
+              "@id": "https://skyphr.com/#organization"
+            },
+            "articleSection": "UI/UX Design",
+            "keywords": [
+              "UX redesign",
+              "website redesign",
+              "app redesign",
+              "signs you need a website redesign",
+              "UI/UX design",
+              "user experience",
+              "UX audit",
+              "conversion rate",
+              "app retention"
+            ],
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "UX redesign"
+              },
+              {
+                "@type": "Thing",
+                "name": "User experience design"
+              },
+              {
+                "@type": "Thing",
+                "name": "Conversion rate optimization"
+              }
+            ],
+            "inLanguage": "en"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://skyphr.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://skyphr.com/blog"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "9 Signs Your Website or App Needs a UX Redesign",
+                "item": "https://skyphr.com/blog/ux-redesign-signs-website-app"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "listing": {
