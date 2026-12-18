@@ -1,0 +1,254 @@
+{
+  "seo": {
+    "title": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr",
+    "description": "Losing users and not sure why? Here are 9 signs you need a UX redesign, what waiting costs you and how to fix it. A practical guide from Skyphr.",
+    "image": {
+      "url": "./public/blog/images/ux-redesign-signs-website-app-1200-630.png",
+      "width": 1200,
+      "height": 630,
+      "alt": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr"
+    },
+    "keywords": [
+      "UX redesign",
+      "website redesign",
+      "app redesign",
+      "signs you need a website redesign",
+      "UI/UX design",
+      "user experience",
+      "UX audit",
+      "conversion rate",
+      "app retention"
+    ],
+    "canonicalUrl": "/blog/ux-redesign-signs-website-app",
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr",
+      "description": "Losing users and not sure why? Here are 9 signs you need a UX redesign, what waiting costs you and how to fix it. A practical guide from Skyphr.",
+      "image": {
+        "url": "./public/blog/images/ux-redesign-signs-website-app-1200-630.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr"
+      },
+      "type": "article"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr",
+      "description": "Losing users and not sure why? Here are 9 signs you need a UX redesign, what waiting costs you and how to fix it. A practical guide from Skyphr.",
+      "image": {
+        "url": "./public/blog/images/ux-redesign-signs-website-app-1200-630.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "UX Redesign: 9 Signs Your Website or App Needs One | Skyphr"
+      }
+    },
+    "schema": {
+      "type": "BlogPosting",
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": "https://skyphr.com/blog/ux-redesign-signs-website-app#article",
+            "headline": "UX Redesign: 9 Signs Your Website or App Is Losing Customers",
+            "alternativeHeadline": "9 Signs Your Website or App Needs a UX Redesign",
+            "description": "Losing users and not sure why? Here are 9 signs you need a UX redesign, what waiting costs you and how to fix it. A practical guide from Skyphr.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://skyphr.com/blog/images/ux-redesign-signs-website-app-1200-630.png",
+              "width": 1200,
+              "height": 630
+            },
+            "datePublished": "2026-12-18T09:00:00+05:30",
+            "dateModified": "2026-12-18T09:00:00+05:30",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://skyphr.com/blog/ux-redesign-signs-website-app"
+            },
+            "author": {
+              "@type": "Person",
+              "@id": "https://skyphr.com/about-us#varun-patel",
+              "name": "Varun Patel",
+              "jobTitle": "CEO",
+              "worksFor": {
+                "@id": "https://skyphr.com/#organization"
+              },
+              "url": "https://skyphr.com/about-us",
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+              ]
+            },
+            "publisher": {
+              "@id": "https://skyphr.com/#organization"
+            },
+            "articleSection": "UI/UX Design",
+            "keywords": [
+              "UX redesign",
+              "website redesign",
+              "app redesign",
+              "signs you need a website redesign",
+              "UI/UX design",
+              "user experience",
+              "UX audit",
+              "conversion rate",
+              "app retention"
+            ],
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "UX redesign"
+              },
+              {
+                "@type": "Thing",
+                "name": "User experience design"
+              },
+              {
+                "@type": "Thing",
+                "name": "Conversion rate optimization"
+              }
+            ],
+            "inLanguage": "en"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://skyphr.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://skyphr.com/blog"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "9 Signs Your Website or App Needs a UX Redesign",
+                "item": "https://skyphr.com/blog/ux-redesign-signs-website-app"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "listing": {
+    "title": "9 Signs Your Website or App Needs a UX Redesign",
+    "description": "Users rarely complain. They just leave. Here are the 9 warning signs of poor UX, what it costs you each month and how a focused redesign fixes it.",
+    "image": {
+      "url": "./public/blog/images/ux-redesign-signs-website-app-listting-1200-630.webp",
+      "width": 1200,
+      "height": 630,
+      "alt": "9 Signs Your Website or App Needs a UX Redesign"
+    },
+    "authorName": "Varun Patel",
+    "date": "",
+    "isFeatured": false
+  },
+  "sections": [
+    {
+      "type": "Blog Hero",
+      "data": {
+        "image": {
+          "url": "./public/blog/images/hero/ux-redesign-signs-website-app-hero.webp",
+          "width": 1900,
+          "height": 997,
+          "alt": "UX Redesign: 9 Signs Your Website or App Is Losing Customers"
+        },
+        "title": "UX Redesign: 9 Signs Your Website or App Is Losing Customers",
+        "excerpt": "Users rarely complain. They just leave. A UX redesign finds where people get stuck on your website or app and fixes it. In this guide, learn the 9 warning signs, what a redesign involves, what poor UX costs you and how to pick a design partner.",
+        "authorName": "Varun Patel",
+        "authorRole": "CEO",
+        "publishedAt": "18-12-2026"
+      }
+    },
+    {
+      "type": "Blogs Sidebar",
+      "data": {
+        "tags": "UX redesign, website redesign, app redesign, signs you need a website redesign, UI/UX design, user experience, UX audit, conversion rate, app retention"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "content": "<p>Someone clicks an ad you paid for and lands on your website. They look for pricing, can't find it, open the menu twice and close the tab. They don't email you to say why. They just go, and they buy from a competitor whose site was easier to use.</p><p></p><p>A UX redesign is how you fix this. It finds the places where people get stuck and rebuilds your website or app around how they actually use it. This guide covers the 9 signs your product needs a UX redesign and what the process looks like. It also shows you how to work out what poor UX is costing you, and what to ask before you hire someone.</p><p></p><p>At Skyphr we design and build websites, SaaS products, booking apps, CRMs and dashboards. A lot of our work is redesigning products that have outgrown their first version. We built <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lens.skyphr.com\">SkyLens</a>, our free website audit tool, because the same few problems kept coming up on almost every project. Everything in this guide comes from that work.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "What is a UX redesign?",
+        "content": "<p>A UX redesign changes how a website or app works for the people using it, not only how it looks. UX means user experience: how easily someone gets what they came for.</p><p></p><p>A proper redesign usually covers four areas:</p><ul><li><p><strong>Research:</strong> finding where users struggle, using analytics, session recordings and customer feedback.</p></li><li><p><strong>Structure:</strong> reorganising menus, pages and content so people find things without having to think.</p></li><li><p><strong>User flows:</strong> cutting the steps it takes to sign up, book, enquire or pay.</p></li><li><p><strong>Interface design (UI):</strong> the layout, colours, type and buttons, designed to support those flows.</p></li></ul><p></p><p>When it works, visitors reach the right page faster and finish more forms. They also come back, because the product is simply easier to use.</p><p></p><p>People also call this a website redesign, app redesign, UI/UX overhaul or product redesign.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "UX redesign vs a visual refresh: what's the difference?",
+        "content": "<p>Plenty of businesses \"redesign\" by changing the colours and fonts. That almost never fixes why people are leaving.</p>",
+        "table": "Aspect\tVisual refresh\tUX redesign\nStarting point\tOpinions about looks\tData on user behaviour\nWhat changes\tColours, fonts, images\tFlows, structure and interface\nMain goal\tLook modern\tHelp users finish tasks\nHow success is measured\t\"It looks better\"\tConversions, retention, support tickets\nHow long it lasts\tUntil the next trend\tAs long as user needs hold"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "How does a UX redesign work? A typical process",
+        "content": "<ol><li><p>You share your goals, the current product and whatever analytics or customer complaints you have.</p></li><li><p>The design team audits the product and looks at where users drop off or get stuck.</p></li><li><p>They map the main user journeys and fix the structure before touching the visuals.</p></li><li><p>They draw wireframes, which are simple layouts of each screen, and test them with real users.</p></li><li><p>They design the final screens in Figma and hand developers a clear design system.</p></li><li><p>After launch, they track the same numbers as before to check the redesign actually worked.</p></li></ol><p></p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "9 signs your website or app needs a UX redesign",
+        "content": "<h3><strong>1. Visitors arrive but don't convert</strong></h3><p>Traffic looks fine, but enquiries, sign-ups or sales stay flat. Usually people can't tell what to do next, or they don't trust what they see.</p><p></p><h3><strong>2. Users drop off at the same step every time</strong></h3><p>If most people quit at one point in a form, checkout or onboarding, that screen has a design problem. Your analytics funnel will often show you exactly which one.</p><p></p><h3><strong>3. Mobile feels like an afterthought</strong></h3><p>If the site was designed for desktop first, mobile visitors are probably zooming in, getting annoyed and leaving. For most businesses, mobile is where a large share of visitors now come from.</p><p></p><h3><strong>4. Support keeps answering the same questions</strong></h3><p>When customers keep asking \"where do I find…\" or \"how do I…\", the interface isn't doing its job. Treat every repeated support question as a usability bug.</p><p></p><h3><strong>5. The navigation has turned into a maze</strong></h3><p>Menus that grew a bit every year end up with too many items and unclear labels. If your own team has trouble finding a page, your users definitely do.</p><p></p><h3><strong>6. Pages load slowly or feel heavy</strong></h3><p>Speed is part of the experience. Large images, bloated templates and old plugins make a product feel broken, even when nothing is technically wrong. Google's <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://web.dev/articles/vitals\">Core Web Vitals</a> explain how page speed is measured.</p><p></p><h3><strong>7. It looks dated next to your competitors</strong></h3><p>People decide quickly whether to trust you. An old-looking interface makes them wonder if the business is still active, even when your service is excellent.</p><p></p><h3><strong>8. New features keep getting squeezed in</strong></h3><p>When every new feature is forced into the old layout, the product slowly gets cluttered. A redesign with a design system gives new features an obvious place to go.</p><p></p><h3><strong>9. You can't say why users leave</strong></h3><p>With no analytics, recordings or feedback loop, you're guessing. That's why most redesigns start with a UX audit: it gives you evidence to work from.</p><p></p><p>If three or more of these sound familiar, you're probably losing customers you never hear from.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "The hidden cost of waiting on a UX redesign",
+        "content": "<p>Try this simple calculation for your business:</p><p></p><blockquote><p><strong>Monthly visitors × percentage who leave at a known friction point × your conversion rate × average customer value = revenue at risk each month</strong></p></blockquote><p></p><p>Pull each number from your own analytics. A small percentage adds up quickly over twelve months, especially once you count what you spent to bring those visitors in. Bad UX also drags down everything else you pay for, because ads, SEO and outreach all send people to the same confusing pages.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "Best use cases by industry",
+        "content": "<ul><li><p><strong>E-commerce:</strong> clearer product pages and a shorter checkout, so fewer carts get abandoned.</p></li><li><p><strong>SaaS products:</strong> simpler onboarding, so trial users see the value before they lose interest.</p></li><li><p><strong>Healthcare and clinics:</strong> appointment booking that works for patients of any age or tech comfort.</p></li><li><p><strong>Real estate:</strong> quicker property search and enquiry forms that capture more leads.</p></li><li><p><strong>Education and coaching:</strong> course pages and dashboards students can follow without asking for help.</p></li><li><p><strong>B2B services:</strong> service pages that explain the offer fast and make booking a call obvious.</p></li><li><p><strong>Internal tools, CRMs and dashboards:</strong> fewer clicks per task, so the team works faster and makes fewer mistakes.</p></li><li><p><strong>Food, travel and hospitality:</strong> menus, bookings and enquiries that work properly on a phone.</p></li></ul><p></p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "How to choose the right UX redesign partner",
+        "content": "<h3>Before you invest, ask these questions:</h3><ul><li><p><strong>Do they start with research or with mockups?</strong> If they jump straight to visuals, they're guessing at the problem.</p></li><li><p><strong>Can they show before-and-after results?</strong> Ask what changed for users, not just how the screens look.</p></li><li><p><strong>Do they design for mobile first?</strong> Your product should work on the smallest screen your users have.</p></li><li><p><strong>Will you get a design system at the end?</strong> Reusable components keep the product consistent as it grows.</p></li><li><p><strong>Can the same team build what they design?</strong> Designs made without technical input often get watered down in development.</p></li><li><p><strong>How will you measure success?</strong> Agree on numbers like conversions, drop-off or support tickets before work starts.</p></li></ul><p></p><h3>Common mistakes to avoid</h3><h3><strong>Redesigning everything at once:</strong> start with the flows that make or lose you money.</h3><ul><li><p><strong>Designing for the boss:</strong> personal taste isn't user research.</p></li><li><p><strong>Ignoring existing SEO:</strong> careless changes to URLs and content can wipe out your rankings.</p></li><li><p><strong>Skipping testing:</strong> watching five real users try the product catches problems no meeting will.</p></li><li><p><strong>Treating launch as the end:</strong> good UX keeps improving based on real data.</p></li></ul><p></p><p>This is why it helps to use one team for both <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/ui-ux-design\">UI/UX design</a> and <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/saas-development-services\">website development</a>. What gets designed is then exactly what gets built.</p>"
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "How Skyphr handles a UX redesign",
+        "content": "<p>Every redesign we take on starts from how your users actually behave. Here's how we run it:</p><ol><li><p><strong>Discovery:</strong> we audit your website or app, go through the analytics and ask your team where customers get stuck.</p></li><li><p><strong>Design:</strong> we fix the structure and user flows first, then design the screens in Figma with a reusable design system.</p></li><li><p><strong>Build and integration:</strong> our developers build the new design and connect it to your CRM, payments, booking system or backend.</p></li><li><p><strong>Testing:</strong> we test on real devices and screen sizes, and check speed, accessibility and SEO before launch.</p></li><li><p><strong>Launch and improve:</strong> we track the numbers we agreed on at the start and keep refining based on real usage.</p></li></ol><p></p><p>The same process works for a single landing page or a full product. For bigger platforms, we pair the redesign with <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/saas-development-services\">SaaS product development</a> or <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/services/mobile-app-development\">mobile app development</a>.</p><p></p><p>Not sure where your product stands? Run it through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lens.skyphr.com\">SkyLens</a> for a free website audit first.</p>"
+      }
+    },
+    {
+      "type": "FAQ Section",
+      "data": {
+        "heading": "Frequently asked questions",
+        "faqs": "How much does a UX redesign cost? \nIt depends on how many screens are involved, how much research is needed and whether development is included. Redesigning a few important pages costs far less than rebuilding a whole product. We give you a clear quote after a short discovery call.\n\nHow long does a UX redesign take? \nA focused website redesign can take a few weeks. A complex app or SaaS platform takes longer. We usually start with the flows that matter most, so you see results before the full project is done.\n\nDo I need to rebuild my entire website or app? \nNot always. Many products only need their main flows, navigation and mobile experience reworked. We'll tell you honestly whether a targeted redesign or a full rebuild makes more sense.\n\nWill a redesign hurt my SEO? \nIt can, if URLs, content and redirects are handled carelessly. We plan redirects, keep the content that ranks and check technical SEO before launch to protect your rankings.\n\nCan you redesign a product another team built? \nYes. We often take over existing websites and apps, audit them and redesign them in stages. We can work with your current tech stack or suggest changes where they're needed.\n\nDo you design for Indian and international users? \nYes. We work with clients in India and abroad, including multilingual layouts and local needs like Indian payment methods and phone number formats."
+      }
+    },
+    {
+      "type": "Text Section",
+      "data": {
+        "heading": "Ready to stop losing users you never hear from?",
+        "content": "<p>Every confusing screen costs you customers who leave without telling you why. A focused UX redesign removes that friction and makes your product easier to use and easier to buy from.</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cal.com/skyphr/30min\">Book a free 30-minute consultation</a> with Skyphr, or explore <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI</a> to see what else we build with AI. While you're here, get a free website audit with <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lens.skyphr.com\">SkyLens</a> to find the UX issues costing you customers.</p>"
+      }
+    }
+  ]
+}

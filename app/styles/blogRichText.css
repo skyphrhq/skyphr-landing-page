@@ -1,6 +1,6 @@
 /* Blog CMS rich text (RICH_TEXT fields rendered with dangerouslySetInnerHTML, e.g. blog/textSection.tsx).
    Tailwind's preflight strips margins and list styles from raw HTML, so the editor's formatting is restored here.
-   Covers everything the CMS editor can output: p, h1, h2, strong, em, s, u, ul, ol, blockquote, a, pre/code, hr. */
+   Covers everything the CMS editor can output: p, h1-h6, strong, em, s, u, ul, ol, blockquote, a, pre/code, hr. */
 
 .skyphr-blog-rich-text > * + * {
   margin-top: 0px;
@@ -11,8 +11,7 @@
   content: "\00a0";
 }
 
-.skyphr-blog-rich-text h1,
-.skyphr-blog-rich-text h2 {
+.skyphr-blog-rich-text :is(h1, h2, h3, h4, h5, h6) {
   font-family: var(--font-instrument-sans);
   font-weight: 700;
   line-height: 1.25;
@@ -28,7 +27,25 @@
   font-size: 1.5rem;
 }
 
-.skyphr-blog-rich-text :is(h1, h2) + * {
+.skyphr-blog-rich-text h3 {
+  font-size: 1.25rem;
+}
+
+.skyphr-blog-rich-text h4 {
+  font-size: 1.125rem;
+}
+
+.skyphr-blog-rich-text h5 {
+  font-size: 1rem;
+}
+
+.skyphr-blog-rich-text h6 {
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.skyphr-blog-rich-text :is(h1, h2, h3, h4, h5, h6) + * {
   margin-top: 0.75em;
 }
 

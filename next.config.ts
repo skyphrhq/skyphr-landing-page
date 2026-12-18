@@ -1,9 +1,15 @@
 import type { NextConfig } from "next";
 
 const branch = process.env.VERCEL_GIT_COMMIT_REF;
-const isDevelopmentBranch = branch === "DEVELOPMENT";
+// Vercel passes the git branch name as-is ("development"), so compare case-insensitively
+const isDevelopmentBranch = branch?.toLowerCase() === "development";
 
-console.log("[next.config] branch:", branch, "| redirect enabled:", !isDevelopmentBranch);
+console.log(
+  "[next.config] branch:",
+  branch,
+  "| redirect:",
+  isDevelopmentBranch ? "all paths -> skyphr.com" : "vercel.app host -> skyphr.com",
+);
 
 const nextConfig: NextConfig = {
   // The local blog CMS (blog-cms/) must never end up in the server bundle
@@ -24,6 +30,16 @@ const nextConfig: NextConfig = {
             {
               source: "/:path*",
               has: [{ type: "host" as const, value: "skyphr-landing-page.vercel.app" }],
+              destination: "https://skyphr.com/:path*",
+              permanent: true,
+            },
+          ]
+        : []),
+      // DEVELOPMENT build only: send every path to the live site
+      ...(isDevelopmentBranch
+        ? [
+            {
+              source: "/:path*",
               destination: "https://skyphr.com/:path*",
               permanent: true,
             },
