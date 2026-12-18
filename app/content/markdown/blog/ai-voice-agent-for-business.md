@@ -1,6 +1,6 @@
 ---
-title: "AI Voice Agent for Business: Benefits & Use Cases | Skyphr"
-description: "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI."
+title: "AI Voice Agent for Business: Use Cases, Costs & Setup"
+description: "What an AI voice agent does for a business, where it pays off, what it costs and how to set one up. A practical guide with real examples."
 ---
 
 # AI Voice Agent for Business: How It Works and What It Costs You Not to Have One
@@ -14,6 +14,8 @@ Your phone rings while you're with a client. By the time you call back, that lea
 An **AI voice agent for business** solves this. It answers every call, 24/7, holds a natural conversation, books appointments and captures leads automatically. This guide explains what an AI voice agent is and how it works. It also covers where it delivers the most value and how to choose the right one.\
 \
 At [Skyphr](https://skyphr.com/), we build custom voice AI through [SkyAI, our AI engineering division](https://skyphr.com/sky-ai). We also run our own [AI voice agent, Sky](https://skyphr.com/ai-voice-agent), on our business line, so everything here comes from real deployment, not theory.
+
+Want one answering your calls? See our [AI voice agent services](/ai-voice-agent).
 
 ## What is an AI voice agent?
 

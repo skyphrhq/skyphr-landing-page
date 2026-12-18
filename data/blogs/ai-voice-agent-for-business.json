@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "AI Voice Agent for Business: Benefits & Use Cases | Skyphr",
-    "description": "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI.",
+    "title": "AI Voice Agent for Business: Use Cases, Costs & Setup",
+    "description": "What an AI voice agent does for a business, where it pays off, what it costs and how to set one up. A practical guide with real examples.",
     "image": {
       "url": "./public/blog/images/ai-voice-agent-for-business.png",
       "width": 1200,
@@ -23,8 +23,8 @@
     "canonicalUrl": "/blog/ai-voice-agent-for-business",
     "robots": "index, follow",
     "openGraph": {
-      "title": "AI Voice Agent for Business: Benefits & Use Cases | Skyphr",
-      "description": "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI.",
+      "title": "AI Voice Agent for Business: Use Cases, Costs & Setup",
+      "description": "What an AI voice agent does for a business, where it pays off, what it costs and how to set one up. A practical guide with real examples.",
       "image": {
         "url": "./public/blog/images/ai-voice-agent-for-business.png",
         "width": 1200,
@@ -35,8 +35,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "AI Voice Agent for Business: Benefits & Use Cases | Skyphr",
-      "description": "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI.",
+      "title": "AI Voice Agent for Business: Use Cases, Costs & Setup",
+      "description": "What an AI voice agent does for a business, where it pays off, what it costs and how to set one up. A practical guide with real examples.",
       "image": {
         "url": "./public/blog/images/ai-voice-agent-for-business.png",
         "width": 1200,
@@ -52,7 +52,7 @@
           {
             "@type": "BlogPosting",
             "headline": "AI Voice Agent for Business: How It Works and What It Costs You Not to Have One",
-            "description": "Learn how an AI voice agent answers calls 24/7, books appointments and captures leads. See use cases, costs and how Skyphr builds custom voice AI.",
+            "description": "What an AI voice agent does for a business, where it pays off, what it costs and how to set one up. A practical guide with real examples.",
             "datePublished": "2026-10-08",
             "dateModified": "2026-10-08",
             "mainEntityOfPage": "https://skyphr.com/blog/ai-voice-agent-for-business",
@@ -120,7 +120,7 @@
     {
       "type": "Text Section",
       "data": {
-        "content": "<p>Your phone rings while you're with a client. By the time you call back, that lead has already booked with a competitor. For service businesses, the phone is still the highest-intent channel there is. Every unanswered call is revenue walking out the door.<br><br>An <strong>AI voice agent for business</strong> solves this. It answers every call, 24/7, holds a natural conversation, books appointments and captures leads automatically. This guide explains what an AI voice agent is and how it works. It also covers where it delivers the most value and how to choose the right one.<br><br>At <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/\">Skyphr</a>, we build custom voice AI through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI, our AI engineering division</a>. We also run our own <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/ai-voice-agent\">AI voice agent, Sky</a>, on our business line, so everything here comes from real deployment, not theory.</p>"
+        "content": "<p>Your phone rings while you're with a client. By the time you call back, that lead has already booked with a competitor. For service businesses, the phone is still the highest-intent channel there is. Every unanswered call is revenue walking out the door.<br><br>An <strong>AI voice agent for business</strong> solves this. It answers every call, 24/7, holds a natural conversation, books appointments and captures leads automatically. This guide explains what an AI voice agent is and how it works. It also covers where it delivers the most value and how to choose the right one.<br><br>At <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/\">Skyphr</a>, we build custom voice AI through <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/sky-ai\">SkyAI, our AI engineering division</a>. We also run our own <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://skyphr.com/ai-voice-agent\">AI voice agent, Sky</a>, on our business line, so everything here comes from real deployment, not theory.</p><p></p><p>Want one answering your calls? See our <a href=\"/ai-voice-agent\">AI voice agent services</a>.</p>"
       }
     },
     {

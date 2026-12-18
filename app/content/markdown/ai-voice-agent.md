@@ -1,9 +1,9 @@
 ---
-title: "AI Voice Agent for Business | AI Call Automation | Skyphr"
-description: "Deploy an AI voice agent that answers calls 24/7, qualifies leads, books appointments, captures caller details, and automates business calls with Skyphr."
+title: "AI Voice Agent Services for Businesses | Sky by Skyphr"
+description: "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call."
 ---
 
-# Every Call Answered. Even When You Can't.
+# AI Voice Agent for Your Business
 
 Sky is live in beta
 

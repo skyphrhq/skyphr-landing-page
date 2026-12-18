@@ -25,20 +25,20 @@ import {
 
 export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
   metadata: {
-    title: "AI Voice Agent for Business | AI Call Automation | Skyphr",
+    title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
     description:
-      "Deploy an AI voice agent that answers calls 24/7, qualifies leads, books appointments, captures caller details, and automates business calls with Skyphr.",
+      "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
     openGraph: {
-      title: "AI Voice Agent for Business | AI Call Automation | Skyphr",
+      title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
       description:
-        "Deploy an AI voice agent that answers calls 24/7, qualifies leads, books appointments, captures caller details, and automates business calls with Skyphr.",
+        "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
       images: "/og-image/ai-voice-agent.png",
       type: "website",
     },
     twitter: {
-      title: "AI Voice Agent for Business | AI Call Automation | Skyphr",
+      title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
       description:
-        "Deploy an AI voice agent that answers calls 24/7, qualifies leads, books appointments, captures caller details, and automates business calls with Skyphr.",
+        "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
       creator: "@skyphrhq",
       site: "@skyphrhq",
       images: "/og-image/ai-voice-agent.png",
@@ -52,12 +52,11 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
     chip: "Sky is live in beta",
     header: {
       title: [
-        [{ text: "Every" }, { text: "Call" }, { text: "Answered." }],
+        [{ text: "AI" }, { text: "Voice" }, { text: "Agent" }],
         [
-          { text: "Even", variant: "italic" },
-          { text: "When", variant: "italic" },
-          { text: "You", variant: "italic" },
-          { text: "Can't.", variant: "italic" },
+          { text: "for", variant: "italic" },
+          { text: "Your", variant: "italic" },
+          { text: "Business", variant: "italic" },
         ],
       ],
       description: [

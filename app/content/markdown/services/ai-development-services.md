@@ -1,6 +1,6 @@
 ---
-title: "AI Development Services for Businesses & Enterprises | Skyphr"
-description: "Build custom AI solutions, AI automation systems, intelligent applications, and enterprise AI products with Skyphr. We help businesses leverage artificial intelligence to improve efficiency, automate operations, and drive growth."
+title: "AI Development Services: Agents, LLM Apps & RAG | Skyphr"
+description: "Build AI agents, voice agents, chatbots and RAG apps with Skyphr, an OpenAI Registered Partner. Book a free AI consultation for your business."
 ---
 
 # Custom AI Solutions AI Automation & Intelligent Systems

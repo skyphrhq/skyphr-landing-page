@@ -37,9 +37,9 @@ import {
   SiPython,
 } from "react-icons/si";
 
-const title = "SkyAI by Skyphr | AI Agents, LLM Integration & Workflow Automation";
+const title = "Sky AI: AI Engineering & Agent Development | Skyphr";
 const description =
-  "SkyAI is the AI engineering division of Skyphr. We build AI agents, LLM integrations, RAG assistants, chatbots, and workflow automations that run reliably in production, not just in a demo.";
+  "Skyphr's AI division builds voice agents, AI agents, LLM integrations and RAG systems for businesses. See what Sky can do for your team.";
 
 export const SKY_AI_PAGE_DATA: SkyAiPageDataInterface = {
   metadata: {
@@ -391,7 +391,7 @@ export const SKY_AI_PAGE_DATA: SkyAiPageDataInterface = {
         alt: "Sky, Skyphr's AI voice agent, on a live call replying in Hindi and booking a consultation on Cal.com",
       },
 
-      pageLink: { label: "Let Sky answer your calls", href: "/ai-voice-agent" },
+      pageLink: { label: "AI voice agent services", href: "/ai-voice-agent" },
       callCta: {
         label: `Try Sky: ${SKY_VOICE_PHONE_NUMBER.display}`,
         href: `tel:${SKY_VOICE_PHONE_NUMBER.e164}`,
