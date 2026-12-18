@@ -18,6 +18,8 @@ const ALLOWED_TAGS = new Set([
   "h2",
   "h3",
   "h4",
+  "h5",
+  "h6",
   "hr",
   "i",
   "li",
@@ -35,9 +37,9 @@ const ALLOWED_TAGS = new Set([
 const VOID_TAGS = new Set(["br", "hr"]);
 
 // Opening one of these while a <p> is open makes the browser close that <p> itself, so it's closed here first
-const CLOSES_PARAGRAPH_TAGS = new Set(["blockquote", "h1", "h2", "h3", "h4", "hr", "ol", "p", "pre", "ul"]);
+const CLOSES_PARAGRAPH_TAGS = new Set(["blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "hr", "ol", "p", "pre", "ul"]);
 
-const HEADING_TAGS = new Set(["h1", "h2", "h3", "h4"]);
+const HEADING_TAGS = new Set(["h1", "h2", "h3", "h4", "h5", "h6"]);
 
 // Dropped together with everything inside them, not just the tag
 const DROP_WITH_CONTENT_TAGS = new Set([
