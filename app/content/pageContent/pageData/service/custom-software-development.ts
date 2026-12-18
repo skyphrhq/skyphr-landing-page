@@ -8,20 +8,20 @@ import { CommonPageDataInterface } from "@/app/utils/interface/page.interface";
 
 export const CUSTOM_SOFTWARE_DEVELOPMENT_SERVICE_PAGE_DATA: CommonPageDataInterface = {
   metadata: {
-    title: "Custom Software Development Services for Businesses & Enterprises | Skyphr",
+    title: "Custom Software Development Company in India | Skyphr",
     description:
-      "Build scalable, secure, and high-performance custom software tailored to your business needs. Skyphr delivers enterprise software development, workflow automation, business applications, and digital transformation solutions for growing companies.",
+      "Skyphr builds custom software, web apps and SaaS platforms for growing businesses. 20+ projects delivered. Get a free estimate for your project.",
     openGraph: {
-      title: "Custom Software Development Services for Businesses & Enterprises | Skyphr",
+      title: "Custom Software Development Company in India | Skyphr",
       description:
-        "Build scalable, secure, and high-performance custom software tailored to your business needs. Skyphr delivers enterprise software development, workflow automation, business applications, and digital transformation solutions for growing companies.",
+        "Skyphr builds custom software, web apps and SaaS platforms for growing businesses. 20+ projects delivered. Get a free estimate for your project.",
       images: "/og-image/custom-software-development-services.png",
       type: "website",
     },
     twitter: {
-      title: "Custom Software Development Services for Businesses & Enterprises | Skyphr",
+      title: "Custom Software Development Company in India | Skyphr",
       description:
-        "Build scalable, secure, and high-performance custom software tailored to your business needs. Skyphr delivers enterprise software development, workflow automation, business applications, and digital transformation solutions for growing companies.",
+        "Skyphr builds custom software, web apps and SaaS platforms for growing businesses. 20+ projects delivered. Get a free estimate for your project.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",

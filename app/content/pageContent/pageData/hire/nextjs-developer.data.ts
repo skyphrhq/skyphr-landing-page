@@ -8,20 +8,20 @@ import { HirePageDataInterface } from "@/app/utils/interface/data.interface";
 
 export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
   metadata: {
-    title: "Hire Expert Next.js Developers | Dedicated Next.js Development Team | Skyphr",
+    title: "Next.js Development Company for SaaS Products | Skyphr",
     description:
-      "Hire expert Next.js developers from Skyphr to build high-performance web applications, SaaS platforms, enterprise solutions, and SEO-friendly digital products. Scale faster with dedicated Next.js development teams.",
+      "Hire Skyphr's Next.js developers to build your SaaS product, from MVP to scale. Dedicated team, clean code and a clear quote upfront.",
     openGraph: {
-      title: "Hire Expert Next.js Developers | Dedicated Next.js Development Team | Skyphr",
+      title: "Next.js Development Company for SaaS Products | Skyphr",
       description:
-        "Hire expert Next.js developers from Skyphr to build high-performance web applications, SaaS platforms, enterprise solutions, and SEO-friendly digital products. Scale faster with dedicated Next.js development teams.",
+        "Hire Skyphr's Next.js developers to build your SaaS product, from MVP to scale. Dedicated team, clean code and a clear quote upfront.",
       images: "/og-image/hire-nextjs-developers.png",
       type: "website",
     },
     twitter: {
-      title: "Hire Expert Next.js Developers | Dedicated Next.js Development Team | Skyphr",
+      title: "Next.js Development Company for SaaS Products | Skyphr",
       description:
-        "Hire expert Next.js developers from Skyphr to build high-performance web applications, SaaS platforms, enterprise solutions, and SEO-friendly digital products. Scale faster with dedicated Next.js development teams.",
+        "Hire Skyphr's Next.js developers to build your SaaS product, from MVP to scale. Dedicated team, clean code and a clear quote upfront.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",
@@ -34,7 +34,7 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
   hero: {
     header: {
       title: [
-        [{ text: "Hire Expert " }, { text: "Next.js Developers", variant: "italic" }],
+        [{ text: "Hire " }, { text: "Next.js Developers ", variant: "italic" }, { text: " for Your SaaS Product" }],
         [
           {
             text: "Build High-Performance, SEO-Optimized Web Applications with Dedicated Next.js Experts",
@@ -61,8 +61,8 @@ export const NEXTJS_DEVELOPER_HIRE_PAGE_DATA: HirePageDataInterface = {
   whatWeBuild: {
     header: {
       title: [
-        [{ text: "Dedicated " }, { text: "Next.js", variant: "italic" }],
-        [{ text: "Development" }, { text: "Services" }],
+        [{ text: "Next.js", variant: "italic" }, { text: "for" }],
+        [{ text: "SaaS" }, { text: "product" }, { text: "development" }],
       ],
       description: [
         [

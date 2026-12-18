@@ -8,20 +8,20 @@ import { CommonPageDataInterface } from "@/app/utils/interface/page.interface";
 
 export const AI_DEVELOPMENT_AUTOMATION_SERVICE_PAGE_DATA: CommonPageDataInterface = {
   metadata: {
-    title: "AI Development Services for Businesses & Enterprises | Skyphr",
+    title: "AI Development Services: Agents, LLM Apps & RAG | Skyphr",
     description:
-      "Build custom AI solutions, AI automation systems, intelligent applications, and enterprise AI products with Skyphr. We help businesses leverage artificial intelligence to improve efficiency, automate operations, and drive growth.",
+      "Build AI agents, voice agents, chatbots and RAG apps with Skyphr, an OpenAI Registered Partner. Book a free AI consultation for your business.",
     openGraph: {
-      title: "AI Development Services for Businesses & Enterprises | Skyphr",
+      title: "AI Development Services: Agents, LLM Apps & RAG | Skyphr",
       description:
-        "Build custom AI solutions, AI automation systems, intelligent applications, and enterprise AI products with Skyphr. We help businesses leverage artificial intelligence to improve efficiency, automate operations, and drive growth.",
+        "Build AI agents, voice agents, chatbots and RAG apps with Skyphr, an OpenAI Registered Partner. Book a free AI consultation for your business.",
       images: "/og-image/ai-development-services.png",
       type: "website",
     },
     twitter: {
-      title: "AI Development Services for Businesses & Enterprises | Skyphr",
+      title: "AI Development Services: Agents, LLM Apps & RAG | Skyphr",
       description:
-        "Build custom AI solutions, AI automation systems, intelligent applications, and enterprise AI products with Skyphr. We help businesses leverage artificial intelligence to improve efficiency, automate operations, and drive growth.",
+        "Build AI agents, voice agents, chatbots and RAG apps with Skyphr, an OpenAI Registered Partner. Book a free AI consultation for your business.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",

@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "6 Success Stories Where Application Modernization Helped Reduce Tech Debt",
-    "description": "See how Amazon, GitHub, Shopify, Netflix, Segment and Prime Video used application modernization to reduce tech debt, cut costs and ship faster.",
+    "title": "Application Modernization Case Studies: Cutting Tech Debt",
+    "description": "How companies reduced technical debt, cut costs and shipped faster by modernizing legacy apps without a full rebuild. Real examples and lessons.",
     "image": {
       "url": "./public/blog/images/application-modernization-tech-debt-1200x630.png",
       "width": 1200,
@@ -23,8 +23,8 @@
     "canonicalUrl": "/blog/application-modernization-success-stories-reduce-tech-debt",
     "robots": "index, follow, max-image-preview:large",
     "openGraph": {
-      "title": "6 Success Stories Where Application Modernization Helped Reduce Tech Debt",
-      "description": "See how Amazon, GitHub, Shopify, Netflix, Segment and Prime Video used application modernization to reduce tech debt, cut costs and ship faster.",
+      "title": "Application Modernization Case Studies: Cutting Tech Debt",
+      "description": "How companies reduced technical debt, cut costs and shipped faster by modernizing legacy apps without a full rebuild. Real examples and lessons.",
       "image": {
         "url": "./public/blog/images/application-modernization-tech-debt-1200x630.png",
         "width": 1200,
@@ -35,8 +35,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "6 Success Stories Where Application Modernization Helped Reduce Tech Debt",
-      "description": "See how Amazon, GitHub, Shopify, Netflix, Segment and Prime Video used application modernization to reduce tech debt, cut costs and ship faster.",
+      "title": "Application Modernization Case Studies: Cutting Tech Debt",
+      "description": "How companies reduced technical debt, cut costs and shipped faster by modernizing legacy apps without a full rebuild. Real examples and lessons.",
       "image": {
         "url": "./public/blog/images/application-modernization-tech-debt-1200x630.png",
         "width": 1200,
@@ -52,7 +52,7 @@
           {
             "@type": "BlogPosting",
             "headline": "6 Success Stories Where Application Modernization Helped Reduce Tech Debt",
-            "description": "See how Amazon, GitHub, Shopify, Netflix, Segment and Prime Video used application modernization to reduce tech debt, cut costs and ship faster.",
+            "description": "How companies reduced technical debt, cut costs and shipped faster by modernizing legacy apps without a full rebuild. Real examples and lessons.",
             "image": "https://skyphr.com/blog/images/application-modernization-tech-debt-1200x630.png",
             "datePublished": "2026-10-30",
             "dateModified": "2026-10-30",
@@ -113,7 +113,7 @@
     {
       "type": "Text Section",
       "data": {
-        "content": "<p>Your team wants to ship a new feature. Instead, they spend two weeks fighting an old framework, a fragile deployment and code nobody wants to touch. That is technical debt. And it gets more expensive every month you leave it.</p><p></p><p>Application modernization is how growing companies pay it down. It means upgrading, restructuring or re-platforming the software you already run, so it is cheaper to maintain and faster to change. This guide walks through 6 real success stories where modernization reduced tech debt. It also covers the patterns behind them and how to choose the right approach for your product.</p><p></p><p>At Skyphr, we work with founders whose products have outgrown their first codebase. We see the same debt patterns these big teams faced, just at a smaller scale. Every number below comes from the companies' own engineering blogs or leadership posts, not estimates.</p>"
+        "content": "<p>Application modernization reduces technical debt by replacing the parts of a legacy system that slow down every change, like outdated frameworks, tightly coupled code and manual deployments, one module at a time instead of rebuilding everything at once. Below are case studies of companies that did it, what they changed and what it saved them.</p><p></p><p>Your team wants to ship a new feature. Instead, they spend two weeks fighting an old framework, a fragile deployment and code nobody wants to touch. That is technical debt. And it gets more expensive every month you leave it.</p><p></p><p>Application modernization is how growing companies pay it down. It means upgrading, restructuring or re-platforming the software you already run, so it is cheaper to maintain and faster to change. This guide walks through 6 real success stories where modernization reduced tech debt. It also covers the patterns behind them and how to choose the right approach for your product.</p><p></p><p>At Skyphr, we work with founders whose products have outgrown their first codebase. We see the same debt patterns these big teams faced, just at a smaller scale. Every number below comes from the companies' own engineering blogs or leadership posts, not estimates.</p>"
       }
     },
     {

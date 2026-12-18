@@ -1,6 +1,6 @@
 ---
-title: "UI/UX Design Services | Modern Product Design & UX Solutions | Skyphr"
-description: "Create intuitive, user-focused digital experiences with Skyphr's UI/UX design services. We design web and mobile interfaces that improve usability, engagement, and business growth."
+title: "UI/UX Design Services for Web & Mobile Apps | Skyphr"
+description: "Wireframes, prototypes and polished UI for web and mobile apps. Skyphr designs products people understand on first use. See our work."
 ---
 
 # Strategic UI/UX Design Services
