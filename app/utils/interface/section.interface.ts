@@ -5,6 +5,7 @@ import type {
   CaseStudyCardSection,
   CaseStudyHeroSection,
   CaseStudyResultsSection,
+  CaseStudyScreenShowcaseSection,
   FaqPageListingSection,
   PortfolioHeroSection,
   PortfolioListingSection,
@@ -264,6 +265,12 @@ export interface CaseStudyCardGridSectionInterface {
   tone?: "WHITE" | "GREY";
   // PLAIN: text card; ICON_LIGHT / ICON_DARK: numbered card with the card's icon tile
   cardStyle?: "PLAIN" | "ICON_LIGHT" | "ICON_DARK";
+  classNames?: string;
+}
+
+export interface CaseStudyScreenShowcaseSectionInterface {
+  data: CaseStudyScreenShowcaseSection;
+  tone?: "WHITE" | "GREY";
   classNames?: string;
 }
 

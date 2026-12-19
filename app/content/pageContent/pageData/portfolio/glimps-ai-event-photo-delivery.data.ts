@@ -67,7 +67,6 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       items: [
         { label: "Category", value: "AI Development & SaaS Platforms" },
         { label: "Project Type", value: "AI-Powered Event Photography SaaS" },
-        { label: "Status", value: "In Development" },
         { label: "Platform", value: "glimps.cloud" },
         {
           label: "Technology",

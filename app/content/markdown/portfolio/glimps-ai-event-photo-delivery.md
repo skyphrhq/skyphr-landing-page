@@ -11,7 +11,6 @@ Skyphr is engineering Glimps, an AI-powered event photo sharing platform that us
 
 - **Category:** AI Development & SaaS Platforms
 - **Project Type:** AI-Powered Event Photography SaaS
-- **Status:** In Development
 - **Platform:** glimps.cloud
 - **Technology:** AWS Rekognition, AWS Lambda, AWS Amplify Liveness, AWS SQS, Cloudflare R2, Next.js 16
 

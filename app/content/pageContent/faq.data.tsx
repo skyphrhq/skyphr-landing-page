@@ -1886,3 +1886,70 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
 ];
+
+export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_FAQ_DATA: FaqCommonCardData[] = [
+  {
+    question: "What is CareSlot?",
+    answer: (
+      <p>
+        CareSlot is a healthcare appointment booking platform featuring an iOS and Android patient application alongside web dashboards for doctors and administrators. It supports doctor discovery, appointment scheduling, medical records and patient communication.
+      </p>
+    ),
+  },
+  {
+    question: "What features are included in the healthcare mobile application?",
+    answer: (
+      <p>
+        The application includes doctor search, appointment booking, patient profiles, family management, prescriptions, medical report uploads, medicine reminders, real-time messaging and push notifications.
+      </p>
+    ),
+  },
+  {
+    question: "Does the application support real-time appointment booking?",
+    answer: (
+      <p>
+        Yes. The platform uses WebSocket communication to synchronise appointment availability. If another patient books a selected slot, the application immediately informs the user that the slot is no longer available.
+      </p>
+    ),
+  },
+  {
+    question: "Which technologies were used to develop the mobile application?",
+    answer: (
+      <p>
+        The mobile application was developed using React Native, Expo and TypeScript. The backend uses Node.js, Express, PostgreSQL, Prisma and Socket.IO for API operations, data management and real-time communication.
+      </p>
+    ),
+  },
+  {
+    question: "Does the healthcare app support multiple languages?",
+    answer: (
+      <p>
+        Yes. The application supports English, Hindi and Gujarati, with dedicated font support and layouts designed to accommodate translated content.
+      </p>
+    ),
+  },
+  {
+    question: "Can patients manage family members through the application?",
+    answer: (
+      <p>
+        Yes. Patients can create family profiles and manage appointments and healthcare records for family members through a single account.
+      </p>
+    ),
+  },
+  {
+    question: "Does the platform include a doctor management dashboard?",
+    answer: (
+      <p>
+        Yes. The doctor web dashboard includes daily appointment views, appointment management, weekly availability configuration, patient file reviews and real-time messaging.
+      </p>
+    ),
+  },
+  {
+    question: "Can patients upload and access medical reports?",
+    answer: (
+      <p>
+        Yes. Patients can upload medical reports and scans using their camera, photo library or PDF files. They can also access prescriptions and organise records by family member.
+      </p>
+    ),
+  },
+];

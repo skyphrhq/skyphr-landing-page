@@ -6,6 +6,7 @@ import CaseStudyCardGridSection from "@/app/screens/caseStudyCardGridSection";
 import CaseStudyHeroSection from "@/app/screens/caseStudyHeroSection";
 import CaseStudyImpactSection from "@/app/screens/caseStudyImpactSection";
 import CaseStudyResultsSection from "@/app/screens/caseStudyResultsSection";
+import CaseStudyScreenShowcaseSection from "@/app/screens/caseStudyScreenShowcaseSection";
 import CaseStudyTimelineSection from "@/app/screens/caseStudyTimelineSection";
 import FrequentlyAskedQuestions from "@/app/screens/common/frequentlyAskedQuestions";
 import ContactUsSection from "@/app/screens/contactUsSection";
@@ -101,6 +102,11 @@ async function CaseStudyPage({ params }: CaseStudyPageProps) {
           <CaseStudyCardGridSection data={caseStudyData.product} columns={3} tone="WHITE" />
         </section>
       )}
+      {caseStudyData?.screens && (
+        <section className="w-full h-auto">
+          <CaseStudyScreenShowcaseSection data={caseStudyData.screens} tone="WHITE" />
+        </section>
+      )}
       {caseStudyData?.architecture && (
         <section className="w-full h-auto">
           <CaseStudyArchitectureSection data={caseStudyData.architecture} tone="GREY" />
@@ -114,6 +120,11 @@ async function CaseStudyPage({ params }: CaseStudyPageProps) {
       {caseStudyData?.security && (
         <section className="w-full h-auto">
           <CaseStudyCardGridSection data={caseStudyData.security} columns={3} tone="GREY" cardStyle="ICON_DARK" />
+        </section>
+      )}
+      {caseStudyData?.engineering && (
+        <section className="w-full h-auto">
+          <CaseStudyCardGridSection data={caseStudyData.engineering} columns={3} tone="WHITE" />
         </section>
       )}
       {caseStudyData?.approach && (
