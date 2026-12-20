@@ -201,6 +201,15 @@ const BuildAttributes = (name: string, attributes: Record<string, string>) => {
   return output.length ? ` ${output.join(" ")}` : "";
 };
 
+// Every link gets a title (SEO audits flag links without one): a link the CMS saved without a title gets its visible
+// text. Runs on the sanitized output, where links never nest and text is already escaped, so only quotes need escaping.
+const AddMissingLinkTitles = (html: string) =>
+  html.replace(/<a((?: [^>]*)?)>([\s\S]*?)<\/a>/g, (link, attributes: string, inner: string) => {
+    if (/ title="/.test(attributes)) return link;
+    const text = inner.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim().replace(/"/g, "&quot;");
+    return text ? `<a${attributes} title="${text}">${inner}</a>` : link;
+  });
+
 export const SanitizeRichText = (html: unknown): string => {
   if (typeof html !== "string" || !html) return "";
 
@@ -264,7 +273,7 @@ export const SanitizeRichText = (html: unknown): string => {
 
   while (openTags.length) output.push(`</${openTags.pop()}>`);
 
-  return output.join("");
+  return AddMissingLinkTitles(output.join(""));
 };
 
 // True when sanitized rich text shows any text (the editor saves an emptied field as "<p></p>")

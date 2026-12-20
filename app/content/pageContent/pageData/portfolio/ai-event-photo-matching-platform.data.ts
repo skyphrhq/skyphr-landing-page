@@ -1,5 +1,5 @@
-import GlimpsHeroImage from "@/app/assets/webp/portfolio/glimps-ai-event-photo-delivery.webp";
-import { GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA } from "@/app/content/pageContent/faq.data";
+import AiEventPhotoMatchingHeroImage from "@/app/assets/webp/portfolio/ai-event-photo-matching-platform.webp";
+import { AI_EVENT_PHOTO_MATCHING_PLATFORM_FAQ_DATA } from "@/app/content/pageContent/faq.data";
 import { COMMON_CONTACT_US_SECTION_DATA } from "@/app/content/pageContent/pageData/home.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { CaseStudyPageDataInterface } from "@/app/utils/interface/data.interface";
@@ -17,29 +17,29 @@ import {
   LuZap,
 } from "react-icons/lu";
 
-export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageDataInterface = {
+export const AI_EVENT_PHOTO_MATCHING_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageDataInterface = {
   metadata: {
-    title: "Glimps Case Study | AI Event Photo Matching | Skyphr",
+    title: "AI Event Photo Matching Platform Case Study | Skyphr",
     description:
-      "Explore how Skyphr is building an AI photo sharing platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
+      "Explore how Skyphr built an AI event photo delivery platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
     openGraph: {
-      title: "Glimps Case Study | AI Event Photo Matching | Skyphr",
+      title: "AI Event Photo Matching Platform Case Study | Skyphr",
       description:
-        "Explore how Skyphr is building an AI photo sharing platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
-      images: "/og-image/glimps-ai-event-photo-delivery.png",
+        "Explore how Skyphr built an AI event photo delivery platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
+      images: "/og-image/ai-event-photo-matching-platform.png",
       type: "website",
     },
     twitter: {
-      title: "Glimps Case Study | AI Event Photo Matching | Skyphr",
+      title: "AI Event Photo Matching Platform Case Study | Skyphr",
       description:
-        "Explore how Skyphr is building an AI photo sharing platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
+        "Explore how Skyphr built an AI event photo delivery platform with AWS Rekognition, facial recognition, liveness detection and serverless cloud architecture.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",
-      images: "/og-image/glimps-ai-event-photo-delivery.png",
+      images: "/og-image/ai-event-photo-matching-platform.png",
     },
     alternates: {
-      canonical: `${SITE_BASE_URL}/portfolio/glimps-ai-event-photo-delivery`,
+      canonical: `${SITE_BASE_URL}/portfolio/ai-event-photo-matching-platform`,
     },
   },
   hero: {
@@ -57,7 +57,12 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr is engineering Glimps, an AI-powered event photo sharing platform that uses facial recognition and liveness verification to automate photo discovery. Built with AWS cloud services and modern web technologies, the platform simplifies event photo delivery for photographers, studios and guests.",
+            text: "Skyphr built an AI-powered event photo delivery platform that uses facial recognition and liveness verification to automate photo discovery. Built with AWS cloud services and modern web technologies, the platform simplifies event photo delivery for photographers, studios and guests.",
+          },
+        ],
+        [
+          {
+            text: "As a custom computer vision development and serverless SaaS engineering project, the platform pairs AWS Rekognition and AWS Amplify Liveness with AWS Lambda and SQS processing, a Node.js (Fastify) and PostgreSQL backend, Cloudflare R2 storage and a Next.js 16 guest app.",
           },
         ],
       ],
@@ -67,16 +72,15 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       items: [
         { label: "Category", value: "AI Development & SaaS Platforms" },
         { label: "Project Type", value: "AI-Powered Event Photography SaaS" },
-        { label: "Status", value: "In Development" },
-        { label: "Platform", value: "glimps.cloud" },
+        { label: "Platform", value: "Web SaaS (studio portal and guest web app)" },
         {
           label: "Technology",
-          value: "AWS Rekognition, AWS Lambda, AWS Amplify Liveness, AWS SQS, Cloudflare R2, Next.js 16",
+          value: "AWS Rekognition, AWS Amplify Liveness, AWS Lambda, AWS SQS, Cloudflare R2, Node.js (Fastify), PostgreSQL (Prisma), Next.js 16",
         },
       ],
     },
     heroImage: {
-      imagePath: GlimpsHeroImage,
+      imagePath: AiEventPhotoMatchingHeroImage,
       alt: "AI-powered event photo sharing platform with facial recognition and liveness verification",
       width: 1900,
       height: 997,
@@ -92,7 +96,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr set out to build an intelligent event photo delivery platform that combines computer vision, facial recognition and cloud automation. Glimps helps photographers distribute personalized event galleries while giving guests a faster way to find their photographs.",
+            text: "Skyphr set out to build an intelligent event photo delivery platform that combines computer vision, facial recognition and cloud automation. The platform helps photographers distribute personalized event galleries while giving guests a faster way to find their photographs.",
           },
         ],
       ],
@@ -159,7 +163,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "High-Volume Image Uploads",
         description:
-          "Photographers may upload 2,000 to 5,000+ high-resolution images after an event. Processing large media uploads through a conventional backend can introduce performance bottlenecks and infrastructure overhead.",
+          "Photographers often upload thousands of high-resolution images after a single event. Processing large media uploads through a conventional backend can introduce performance bottlenecks and infrastructure overhead.",
       },
       {
         title: "Asynchronous AI Processing",
@@ -169,7 +173,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Biometric Data Privacy",
         description:
-          "Facial recognition applications require careful handling of guest reference selfies and personal photo galleries. Automatic selfie deletion and event-level privacy controls were essential platform requirements.",
+          "Facial recognition applications require careful handling of guest reference selfies and personal photo galleries. Isolating each event's face data and deleting reference selfies and face collections when an event expires were essential platform requirements.",
       },
       {
         title: "Cloud Scalability and Cost Management",
@@ -193,7 +197,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr developed Glimps with intelligent photo matching, automated image processing and photographer management capabilities to simplify event photography workflows.",
+            text: "Skyphr developed the platform with intelligent photo matching, automated image processing and photographer management capabilities to simplify event photography workflows.",
           },
         ],
       ],
@@ -202,52 +206,52 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "AI Facial Recognition and Indexing",
         description:
-          "Integrate AWS Rekognition to detect and index faces across uploaded event photographs, creating searchable event collections for automated photo discovery.",
+          "AWS Rekognition detects and indexes faces across uploaded event photographs, creating searchable event collections for automated photo discovery.",
       },
       {
         title: "Automated Photo Matching",
         description:
-          "Match guest selfies against indexed event photographs using facial similarity search. The current workflow uses a 90%+ similarity threshold to help filter potential false matches.",
+          "Guest selfies are matched against indexed event photographs using facial similarity search. Only faces at or above a configured 90% similarity threshold are returned, which helps filter out potential false matches.",
       },
       {
         title: "AI Liveness Detection",
         description:
-          "Integrate AWS Amplify Liveness into the guest verification experience to confirm live human presence before facial matching and reduce attempts involving static images.",
+          "AWS Amplify Liveness runs inside the guest verification experience to confirm live human presence before facial matching and reduce attempts involving static images.",
       },
       {
         title: "QR Code Photo Sharing",
         description:
-          "Generate event-specific QR codes that allow guests to access personalized photo galleries directly through their mobile browsers without downloading an application.",
+          "Event-specific QR codes allow guests to access personalized photo galleries directly through their mobile browsers without downloading an application.",
       },
       {
         title: "Multi-Event Gallery Access",
         description:
-          "Connect related occasions, including wedding ceremonies, receptions and multi-day celebrations, through master QR groups for a unified photo discovery experience.",
+          "Master QR groups connect related occasions, including wedding ceremonies, receptions and multi-day celebrations, into one photo discovery experience.",
       },
       {
         title: "Direct Cloud Photo Uploads",
         description:
-          "Build a high-volume photo uploader that transfers images directly to Cloudflare R2 through secure presigned URLs, supporting parallel uploads without routing media through the backend API.",
+          "A high-volume photo uploader transfers images directly to Cloudflare R2 through short-lived presigned URLs, supporting parallel uploads without routing media through the backend API.",
       },
       {
         title: "Photographer and Team Management",
         description:
-          "Provide Admin, Photographer and Viewer roles with controlled event access, enabling studios to collaborate with photographers, editors and other team members.",
+          "Admin, Photographer and Viewer roles control event access, enabling studios to collaborate with photographers, editors and other team members.",
       },
       {
         title: "White-Label Gallery Experience",
         description:
-          "Enable photography studios to customize their gallery interfaces using their own logos and accent colors, with an optional platform attribution badge.",
+          "Photography studios can white-label their guest galleries with their own logos and accent colors, with an optional platform attribution badge.",
       },
       {
         title: "Event Analytics and Reporting",
         description:
-          "Create an analytics dashboard to track guest activity, photo matching timelines, matched deliveries and engagement metrics, with downloadable CSV reports.",
+          "An analytics dashboard tracks guest activity, photo matching timelines, matched deliveries and engagement metrics, with downloadable CSV reports.",
       },
       {
         title: "Secure Photo Downloads and Retention",
         description:
-          "Allow guests to download individual photographs or ZIP bundles in web and original print resolutions. Support automatic selfie deletion, gallery expiration and optional PIN protection.",
+          "Guests can download individual photographs or ZIP bundles in web and original print resolutions. Galleries support expiration dates and optional PIN protection, and reference selfies are deleted when the event expires.",
       },
     ],
   },
@@ -266,9 +270,9 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       ],
       description: [
         [
-          {
-            text: "Skyphr designed a connected workflow that combines cloud media uploads, facial recognition, identity verification and personalized photo delivery.",
-          },
+          { text: "Skyphr's " },
+          { text: "AI/ML engineering team", href: "/services#ai-ml" },
+          { text: " designed a connected workflow that combines cloud media uploads, facial recognition, identity verification and personalized photo delivery." },
         ],
       ],
     },
@@ -353,7 +357,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "The Glimps platform demonstrates how Skyphr combines AI engineering, cloud infrastructure and full-stack development to build intelligent digital products.",
+            text: "The platform demonstrates how Skyphr combines AI engineering, cloud infrastructure and full-stack development to build intelligent digital products.",
           },
         ],
       ],
@@ -362,42 +366,42 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Computer Vision Integration",
         description:
-          "Implement facial detection, indexing and similarity-based search using AWS Rekognition to automate photo discovery across large event galleries.",
+          "Implemented facial detection, indexing and similarity-based search using AWS Rekognition to automate photo discovery across large event galleries.",
       },
       {
         title: "AI-Powered Identity Verification",
         description:
-          "Integrate active liveness detection into the guest journey to strengthen selfie verification before facial recognition searches.",
+          "Integrated active liveness detection into the guest journey to strengthen selfie verification before facial recognition searches.",
       },
       {
         title: "Scalable Cloud File Uploads",
         description:
-          "Build direct-to-cloud media upload workflows using presigned URLs and object storage to support large image collections.",
+          "Built direct-to-cloud media upload workflows using presigned URLs and object storage to support large image collections.",
       },
       {
         title: "Serverless Application Architecture",
         description:
-          "Use AWS Lambda, SQS and EventBridge to coordinate background processing, scheduled operations and independent application workloads.",
+          "Used AWS Lambda and SQS to coordinate background processing and independent application workloads, with AWS EventBridge scheduling recurring operations.",
       },
       {
         title: "Multi-Event SaaS Management",
         description:
-          "Develop event management capabilities, QR code groups and configurable gallery access for photographers and photography studios.",
+          "Developed event management capabilities, QR code groups and configurable gallery access for photographers and photography studios.",
       },
       {
         title: "Role-Based Access Control",
         description:
-          "Implement separate permissions for administrators, photographers and viewers to support secure collaboration across studio teams.",
+          "Implemented separate permissions for administrators, photographers and viewers to support secure collaboration across studio teams.",
       },
       {
         title: "Analytics and Reporting",
         description:
-          "Build centralized dashboards that provide event engagement insights, photo matching activity and downloadable operational reports.",
+          "Built centralized dashboards that provide event engagement insights, photo matching activity and downloadable operational reports.",
       },
       {
         title: "Secure Digital Experiences",
         description:
-          "Combine authentication, gallery access controls, automatic selfie deletion and configurable gallery expiration to support privacy-focused photo distribution.",
+          "Combined authentication, gallery access controls, configurable gallery expiration and deletion of selfies and face data on event expiry to support privacy-focused photo distribution.",
       },
     ],
   },
@@ -415,7 +419,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Skyphr engineered Glimps using a serverless-first architecture that separates application requests, media storage and computer vision processing for flexible cloud operations.",
+            text: "Skyphr engineered the platform using a serverless-first architecture that separates application requests, media storage and computer vision processing for flexible cloud operations.",
           },
         ],
       ],
@@ -466,8 +470,56 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Secure Application Infrastructure",
         description:
-          "JWT authentication, role-based access permissions, protected upload URLs and automatic selfie deletion support secure application operations and data handling.",
+          "JWT authentication, role-based access permissions, short-lived presigned upload URLs and encryption in transit and at rest support secure application operations and data handling.",
         icon: createElement(LuLock),
+      },
+    ],
+  },
+  engineering: {
+    id: "privacy-security-and-governance",
+    header: {
+      title: [
+        [{ text: "Privacy," }, { text: "Security" }, { text: "and" }],
+        [{ text: "Data", variant: "brand" }, { text: "Governance", variant: "brand" }],
+      ],
+      description: [
+        [
+          {
+            text: "The platform handles guest selfies and face data, so privacy controls were part of the architecture from the start. These are the safeguards built into the platform, without claiming certifications it does not hold.",
+          },
+        ],
+      ],
+    },
+    cards: [
+      {
+        title: "Encryption In Transit and At Rest",
+        description:
+          "All traffic between the studio portal, guest app and API runs over HTTPS/TLS, while event photographs in Cloudflare R2 and records in PostgreSQL are encrypted at rest.",
+      },
+      {
+        title: "Event-Level Data Isolation",
+        description:
+          "Each event has its own AWS Rekognition face collection, so a guest selfie is only compared with that event's photographs, and studio data is scoped to its own studio in the API.",
+      },
+      {
+        title: "Selfie and Face Data Lifecycle",
+        description:
+          "Guest reference selfies are stored only with their event. When the event expires, the platform deletes the selfies, the event's face collection and its photographs.",
+      },
+      {
+        title: "Liveness Before Matching",
+        description:
+          "AWS Amplify Liveness checks for a live person before any face search runs, which helps reject printed photos and screen replays used to open someone else's gallery.",
+      },
+      {
+        title: "Role-Based Studio Access",
+        description:
+          "Admin, Photographer and Viewer roles, JWT authentication and short-lived presigned upload URLs limit who can manage events, upload photographs or view galleries.",
+      },
+      {
+        title: "DPDP and GDPR Considerations",
+        description:
+          "Event-scoped data, deletion on expiry and access controls are designed with India's DPDP Act and the GDPR in mind. The platform does not hold a formal privacy or biometric certification.",
       },
     ],
   },
@@ -529,12 +581,12 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
     header: {
       title: [
         [{ text: "Six" }, { text: "Core" }, { text: "Technologies" }],
-        [{ text: "Powering" }, { text: "Glimps", variant: "brand" }],
+        [{ text: "Powering" }, { text: "the" }, { text: "Platform", variant: "brand" }],
       ],
       description: [
         [
           {
-            text: "Skyphr combined computer vision, serverless cloud services and modern web development technologies to engineer an intelligent event photo sharing application.",
+            text: "Skyphr combined computer vision, serverless cloud services and modern web development technologies to engineer an intelligent event photo delivery platform. Fastify, Prisma, PostgreSQL, AWS EventBridge and AWS SAM provide the supporting backend and infrastructure layer.",
           },
         ],
       ],
@@ -590,9 +642,11 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       ],
       description: [
         [
-          {
-            text: "Glimps demonstrates how Skyphr applies AI development, computer vision and serverless software engineering to simplify complex business workflows and create scalable digital products.",
-          },
+          { text: "This project demonstrates how Skyphr applies AI development, computer vision and serverless SaaS engineering to simplify complex business workflows and create scalable digital products. Teams building something similar can " },
+          { text: "hire AI developers", href: "/hire/hire-ai-developers" },
+          { text: " or " },
+          { text: "Node.js backend developers", href: "/hire/hire-nodejs-developers" },
+          { text: " from Skyphr." },
         ],
       ],
     },
@@ -600,32 +654,32 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       {
         title: "Automated Photo Distribution",
         description:
-          "Replace manual photo sorting and shared gallery distribution with AI-powered facial matching that helps guests discover their event photographs.",
+          "Replaces manual photo sorting and shared gallery distribution with AI-powered facial matching that helps guests discover their event photographs.",
       },
       {
         title: "Reduced Manual Workflows",
         description:
-          "Automate face indexing and photo discovery to reduce the operational effort involved in organizing and delivering large event galleries.",
+          "Automates face indexing and photo discovery to reduce the operational effort involved in organizing and delivering large event galleries.",
       },
       {
         title: "Better Guest Experience",
         description:
-          "Provide QR-based photo access, selfie verification and personalized galleries through a mobile-first web application.",
+          "Provides QR-based photo access, selfie verification and personalized galleries through a mobile-first web application.",
       },
       {
         title: "Streamlined Studio Management",
         description:
-          "Bring event creation, photographer collaboration, gallery branding and engagement analytics into a centralized studio management platform.",
+          "Brings event creation, photographer collaboration, gallery branding and engagement analytics into a centralized studio management platform.",
       },
       {
         title: "Scalable Cloud Processing",
         description:
-          "Use serverless architecture and asynchronous processing to support large photo uploads and variable event workloads.",
+          "Uses serverless architecture and asynchronous processing to support large photo uploads and variable event workloads.",
       },
       {
         title: "Privacy-Focused Photo Delivery",
         description:
-          "Combine liveness verification, automatic selfie deletion, gallery expiration and optional PIN protection for more controlled photo access.",
+          "Combines liveness verification, event-level data isolation, gallery expiration and optional PIN protection for more controlled photo access.",
       },
     ],
   },
@@ -635,12 +689,12 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Find answers to common questions about Glimps, including AI facial recognition, selfie liveness verification, QR-based photo sharing, and the technology behind its scalable event photo delivery platform.",
+            text: "Find answers to common questions about this AI event photo matching platform, including AI facial recognition, selfie liveness verification, QR-based photo sharing, and the technology behind its scalable event photo delivery platform.",
           },
         ],
       ],
     },
-    faqsItems: GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA,
+    faqsItems: AI_EVENT_PHOTO_MATCHING_PLATFORM_FAQ_DATA,
   },
   readyToScale: {
     header: {
@@ -651,7 +705,7 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
       description: [
         [
           {
-            text: "Explore how Skyphr transforms complex business ideas into scalable AI-powered software, custom SaaS platforms and intelligent digital products. Our team combines advanced AI integration, modern cloud architecture and full-stack engineering to build reliable solutions that streamline operations, automate workflows and support long-term business growth.",
+            text: "Planning an event photo delivery platform or another computer vision product? Skyphr offers custom computer vision development and serverless SaaS engineering, combining AI integration, modern cloud architecture and full-stack development to build reliable products that automate workflows and support long-term business growth.",
           },
         ],
       ],
@@ -661,6 +715,13 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_CASE_STUDY_PAGE_DATA: CaseStudyPageD
         label: "Discuss Your AI Project",
         href: "/contact",
         variant: "CTA_PRIMARY",
+        classNames: "min-w-55",
+      },
+      {
+        label: "View More Case Studies",
+        href: "/portfolio",
+        variant: "CTA_SECONDARY",
+        classNames: "min-w-55",
       },
     ],
   },

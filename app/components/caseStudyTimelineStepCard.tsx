@@ -30,7 +30,7 @@ function CaseStudyTimelineStepCard({ data, index, side, className }: CaseStudyTi
         <h3 className="font-instrument-sans text-lg font-semibold leading-snug tracking-tight text-(--text-main-color) md:text-xl">
           {data.title}
         </h3>
-        <p className="font-inter text-sm leading-6 text-(--text-secondary-color)">{data.description}</p>
+        <p className="font-inter text-sm leading-6 text-(--text-secondary-color) md:text-base md:leading-7">{data.description}</p>
       </article>
     </li>
   );

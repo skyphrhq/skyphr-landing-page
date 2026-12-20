@@ -1,4 +1,5 @@
-import GlimpsAiEventPhotoDeliveryImage from "@/app/assets/webp/portfolio/glimps-ai-event-photo-delivery.webp";
+import AiEventPhotoMatchingPlatformImage from "@/app/assets/webp/portfolio/ai-event-photo-matching-platform.webp";
+import HealthcareDoctorAppointmentBookingAppImage from "@/app/assets/webp/portfolio/healthcare-doctor-appointment-booking-app.webp";
 import OnlineYogaCoursePlatformImage from "@/app/assets/webp/portfolio/online-yoga-course-platform.webp";
 import SkyAiVoiceCallingAgentImage from "@/app/assets/webp/portfolio/sky-ai-voice-calling-agent.webp";
 import SsConsultantsUkCmsWebsiteImage from "@/app/assets/webp/portfolio/ss-consultants-uk-cms-website.webp";
@@ -145,16 +146,31 @@ export const PORTFOLIO_PAGE_DATA: PortfolioPageDataInterface = {
     ctaLabel: "View Case Study",
     projects: [
       {
-        slug: "glimps-ai-event-photo-delivery",
-        title: "Glimps – AI Event Photo Matching Platform",
+        slug: "healthcare-doctor-appointment-booking-app",
+        title: "CareSlot – Healthcare Doctor Appointment Booking App",
+        category: "Web & Mobile Applications",
+        filterIds: ["web-mobile-applications", "custom-software"],
+        description:
+          "A healthcare mobile app for iOS and Android with real-time doctor appointment booking, medical records and doctor-patient messaging.",
+        technologies: ["React Native", "Expo", "Node.js", "PostgreSQL", "Socket.IO"],
+        image: {
+          imagePath: HealthcareDoctorAppointmentBookingAppImage,
+          alt: "CareSlot healthcare mobile app with doctor appointment booking, home dashboard and doctor profile screens",
+          width: 2480,
+          height: 1200,
+        },
+      },
+      {
+        slug: "ai-event-photo-matching-platform",
+        title: "AI-Powered Event Photo Matching Platform",
         category: "AI & Machine Learning",
         filterIds: ["ai-machine-learning", "saas-web-applications"],
         description:
           "An AI-powered photo discovery platform that matches event attendees with their photos using intelligent facial recognition technology.",
         technologies: ["AWS Rekognition", "Next.js", "Node.js", "AWS Lambda"],
         image: {
-          imagePath: GlimpsAiEventPhotoDeliveryImage,
-          alt: "Glimps AI event photo matching platform with facial recognition and selfie verification",
+          imagePath: AiEventPhotoMatchingPlatformImage,
+          alt: "AI event photo matching platform with facial recognition and selfie verification",
           width: 2480,
           height: 1200,
         },

@@ -1,6 +1,6 @@
 ---
 title: "Sky AI Voice Agent Case Study | Skyphr"
-description: "Explore how Skyphr engineered a multi-tenant AI voice agent with FastAPI, Plivo, VideoSDK and OpenAI to answer inbound calls, qualify leads and book appointments 24/7."
+description: "How Skyphr built Sky, a multi-tenant AI voice agent and AI phone receptionist for inbound call automation, lead qualification and Cal.com phone booking."
 ---
 
 # Sky AI Voice Agent
@@ -119,6 +119,15 @@ The platform uses a Python backend, separate React-based applications, real-time
 - **Plivo:** Handles inbound telephony, phone number routing, and business call connectivity.
 - **VideoSDK:** Powers real-time voice communication and audio streaming for natural AI phone conversations.
 
+## AI Voice Agent Use Cases for Inbound Call Automation
+
+Sky runs as one multi-tenant voice AI platform, configured per business. These are the inbound call workflows it is set up to handle, from Ahmedabad real estate client calls to clinic front desks. Each card describes a target deployment workflow, not a named client.
+
+- **Real Estate and Builders in Ahmedabad and Gujarat:** Answers buyer enquiry calls, qualifies budget and unit preferences, books site visits through Cal.com and warm-transfers hot leads to the sales team.
+- **Clinics and Healthcare Practices:** Works as an AI phone receptionist for overflow calls, books and reschedules appointment slots, and saves a structured summary of each caller's request.
+- **Field Services and Contractors:** Captures after-hours calls, escalates urgent jobs to an on-call number through configured rules, and flags callback requests for the next shift.
+- **B2B Agencies and Consultancies:** Qualifies inbound enquiries against the agency's criteria and hands qualified prospects straight to a Cal.com discovery call.
+
 ## Turning Inbound Calls into Managed Business Workflows
 
 Sky brings phone answering, lead capture, appointment management and call reporting into one operational platform. Its implemented capabilities help service businesses manage inbound enquiries and give teams structured information for follow-up.
@@ -175,6 +184,18 @@ Yes. Sky is designed as a multi-tenant B2B SaaS platform. Each business can have
 ### What happens to tasks after a call ends?
 
 Post-call operations run through the Procrastinate background worker and scheduler. Documented tasks include call summarization, structured lead extraction, notifications, CSV report generation, booking synchronization and usage rollups.
+
+### Can Sky handle Ahmedabad real estate client calls?
+
+Yes. For builders and real estate teams in Ahmedabad and across Gujarat, Sky can answer buyer enquiry calls around the clock, ask about budget, location and unit preferences, book site visits through Cal.com and warm-transfer serious buyers to the sales team. This is a deployment workflow Sky is configured for, not a named client case.
+
+### Which industries can use Sky for inbound call automation?
+
+Sky suits any business whose phone calls follow a repeatable pattern. Clinics use it as an AI phone receptionist for overflow calls and Cal.com phone appointment booking, field service teams use it to capture after-hours calls and escalate urgent jobs, and B2B agencies use it to qualify enquiries and hand prospects to a discovery call.
+
+### How is Sky configured for a new industry or business?
+
+Because Sky is a multi-tenant voice AI platform, each business gets its own agent profile, phone number, knowledge base, Cal.com calendar connection, transfer rules and alert thresholds. Setting it up for a new industry means writing that business's questions, qualification criteria and escalation rules into its versioned agent profile, without changing the platform itself.
 
 ### Can Sky be used as a custom AI receptionist for a service business?
 

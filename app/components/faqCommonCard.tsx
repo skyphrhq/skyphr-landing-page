@@ -47,12 +47,14 @@ function FaqCommonCard({
           isLine ? "py-4 md:py-5" : "p-4 md:px-6 md:py-5",
         )}>
         <span className="flex items-center justify-start gap-5">
+          {/* The decorative "{ 1 }" is CSS-generated content, not text: aria-hidden alone kept it in innerText and text
+              exports, so every question read "{1}What is…" outside a screen reader */}
           <span
             aria-hidden="true"
             className="flex items-center gap-1 font-instrument-sans font-semibold text-(--cta-button-background) text-sm sm:text-base lg:text-lg leading-snug">
-            <span>{"{"}</span>
-            <span>{index + 1}</span>
-            <span>{"}"}</span>
+            <span data-faq-mark="{" className="before:content-[attr(data-faq-mark)]" />
+            <span data-faq-mark={index + 1} className="before:content-[attr(data-faq-mark)]" />
+            <span data-faq-mark="}" className="before:content-[attr(data-faq-mark)]" />
           </span>
 
           <span className="font-instrument-sans font-semibold text-(--text-main-color) text-sm sm:text-base lg:text-lg leading-snug">

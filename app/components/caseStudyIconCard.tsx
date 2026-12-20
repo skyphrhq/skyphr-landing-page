@@ -61,7 +61,7 @@ function CaseStudyIconCard({ data, index, theme = "LIGHT", className }: CaseStud
       </h3>
       <p
         className={twMerge(
-          "relative font-inter text-sm leading-6",
+          "relative font-inter text-sm leading-6 md:text-base md:leading-7",
           isDark ? "text-(--footer-links-color)" : "text-(--text-secondary-color)",
         )}>
         {data.description}

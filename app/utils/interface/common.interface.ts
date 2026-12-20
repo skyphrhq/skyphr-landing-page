@@ -3,6 +3,7 @@ import {
   CaseStudyCard,
   CaseStudyKeyResult,
   CaseStudyProjectInfo,
+  CaseStudyScreen,
   CaseStudyStack,
   CookieConsentCategoryId,
   CookieConsentDataInterface,
@@ -709,6 +710,21 @@ export interface CaseStudyFlowStepCardInterface {
 
 export interface CaseStudyOutcomeCardInterface {
   data: CaseStudyCard;
+  index: number;
+  className?: string;
+}
+
+// One screen's copy in the app screen showcase; `isActive` = the screen the sticky phone shows (lg+, others dim)
+export interface CaseStudyScreenShowcaseCardInterface {
+  data: CaseStudyScreen;
+  index: number;
+  isActive?: boolean;
+  className?: string;
+}
+
+// The phone of one app screen: screenshot, or an empty phone frame until it's added
+export interface CaseStudyScreenPreviewInterface {
+  data: CaseStudyScreen;
   index: number;
   className?: string;
 }
