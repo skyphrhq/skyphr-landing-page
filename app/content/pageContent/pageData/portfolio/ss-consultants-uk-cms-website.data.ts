@@ -75,12 +75,11 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
     projectInfo: {
       title: "Project Details",
       items: [
-        { label: "Client", value: "SS Consultants UK Limited" },
         { label: "Industry", value: "Gas Engineering & Heating Services" },
         { label: "Project Type", value: "Marketing & Lead Generation Website" },
         { label: "Location", value: "Hatfield, Hertfordshire & London, United Kingdom" },
-        { label: "Live Website", value: "sscukltd.com" },
-        { label: "Technology", value: "Next.js 16, Payload CMS 3, PostgreSQL, Twilio" },
+
+        { label: "Technology", value: "Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL (Neon)" },
       ],
     },
     heroImage: {
@@ -295,12 +294,12 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
     stack: {
       title: "Built With",
       items: [
-        "Next.js",
-        "React",
+        "Next.js 16",
+        "React 19",
         "TypeScript",
         "Tailwind CSS",
-        "Payload CMS",
-        "PostgreSQL",
+        "Payload CMS 3",
+        "PostgreSQL (Neon)",
         "Twilio",
         "Ideal Postcodes",
         "Resend",
@@ -328,7 +327,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       {
         title: "CMS-Managed Service Content",
         description:
-          "Service pages, FAQs and promotional content are managed through Payload CMS, allowing the team to make routine updates without changing application code.",
+          "Service pages, FAQs and promotional content live in structured CMS collections, so routine updates never require changes to application code.",
       },
       {
         title: "Structured Quote Data",
@@ -348,7 +347,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       {
         title: "Enquiry Status Management",
         description:
-          "The CMS lead workflow gives staff a shared view of incoming requests and supports status updates from New to Contacted and Closed.",
+          "Staff share one view of incoming requests and can see which enquiries are still waiting for a reply.",
       },
       {
         title: "Automated Email Notifications",
@@ -451,7 +450,13 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       description: [
         [
           {
-            text: "Skyphr took the project from discovery and user journey planning through UI/UX design, CMS architecture, frontend development and API integration. Testing, technical SEO and deployment brought the complete website experience together.",
+            text: "Skyphr took the project from discovery and user journey planning through UI/UX design, CMS architecture, frontend development and API integration, drawing on its ",
+          },
+          { text: "web application development", href: "/services#application" },
+          { text: " and " },
+          { text: "custom software development", href: "/services#software" },
+          {
+            text: " services. Testing, technical SEO and deployment brought the complete website experience together.",
           },
         ],
       ],
@@ -503,8 +508,12 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       description: [
         [
           {
-            text: "A modern stack of Next.js, React, TypeScript and Payload CMS powers the website, supported by PostgreSQL, Twilio, Ideal Postcodes and Resend. These technologies connect the customer experience with content management and lead workflows.",
+            text: "Next.js 16, React 19, TypeScript and Payload CMS 3 form the core of the website, on a Neon PostgreSQL database, with Twilio, Ideal Postcodes, Resend and Cloudflare R2 as supporting services for verification, address lookup, email and media. Teams planning a similar build can ",
           },
+          { text: "hire Next.js developers", href: "/hire/hire-nextjs-developers" },
+          { text: " or " },
+          { text: "TypeScript developers", href: "/hire/hire-typescript-developers" },
+          { text: " from Skyphr." },
         ],
       ],
     },
@@ -531,7 +540,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       },
       {
         title: "Database",
-        description: "PostgreSQL, Neon Serverless",
+        description: "PostgreSQL (Neon Serverless)",
         icon: createElement(LuDatabase),
       },
       {
@@ -581,8 +590,10 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       description: [
         [
           {
-            text: "The new platform gives SS Consultants UK a more manageable website, structured quote submissions and a central place to track enquiries. Dedicated service pages and technical SEO elements also establish a stronger foundation for local search visibility.",
+            text: "The new platform gives SS Consultants UK a more manageable website, structured quote submissions and a central place to track enquiries. Dedicated service pages and technical SEO elements also establish a stronger foundation for local search visibility. See more projects like this in the ",
           },
+          { text: "Skyphr portfolio", href: "/portfolio" },
+          { text: "." },
         ],
       ],
     },
@@ -600,7 +611,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       {
         title: "Independent Content Updates",
         description:
-          "The Payload CMS dashboard allows staff to maintain service pages, FAQs, reviews, gallery images and website settings.",
+          "Staff keep service details, offers, reviews and gallery images current themselves, without waiting on a developer.",
       },
       {
         title: "Dedicated Service Content",
@@ -610,7 +621,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_CASE_STUDY_PAGE_DATA: CaseStudyPageDa
       {
         title: "Organised Lead Tracking",
         description:
-          "The New, Contacted and Closed workflow helps the operations team review and manage incoming customer requests.",
+          "A simple status workflow helps the operations team keep track of which quote requests have already been followed up.",
       },
       {
         title: "Technical SEO Foundation",

@@ -35,6 +35,7 @@ function FaqCategoryGroup({ data, openItemId, onToggle, className }: FaqCategory
 
       <Link
         href={data.link.href}
+        title={data.link.label}
         className="group mt-5 inline-flex items-center gap-2 font-inter text-sm font-semibold text-(--cta-button-background) underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) md:text-base">
         {data.link.label}
         <LuArrowRight aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1" />

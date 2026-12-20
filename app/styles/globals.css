@@ -86,6 +86,16 @@
   width: 100%;
   margin: 0 auto;
 }
+
+/* Section title rows (TextChunk[][]) are inline text, not flex/block boxes, so innerText and text extractors read the
+   heading as one sentence instead of a word per line. From md each row still ends on its own line: the break is
+   generated content, which isn't part of the heading's text */
+@media (min-width: 768px) {
+  .skyphr-title-row:not(:last-child)::after {
+    content: "\A";
+    white-space: pre;
+  }
+}
 @media only screen and (max-width: 1199px) {
   .skyphr-container {
     padding: 0 16px;

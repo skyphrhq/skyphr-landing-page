@@ -50,6 +50,17 @@ const nextConfig: NextConfig = {
         destination: "/about-us",
         permanent: true,
       },
+      // The AI event photo matching case study was anonymised and moved off its old product-named slug
+      {
+        source: "/portfolio/glimps-ai-event-photo-delivery",
+        destination: "/portfolio/ai-event-photo-matching-platform",
+        permanent: true,
+      },
+      {
+        source: "/agent/portfolio/glimps-ai-event-photo-delivery",
+        destination: "/agent/portfolio/ai-event-photo-matching-platform",
+        permanent: true,
+      },
     ];
   },
   async headers() {

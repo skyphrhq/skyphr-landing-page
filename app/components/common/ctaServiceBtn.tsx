@@ -28,8 +28,7 @@ function CtaServiceButton({
   return (
     <a
       href={href}
-      // Small pills already show their full label, so skip the native tooltip that pops over the next row
-      title={isSmall ? undefined : label}
+      title={label}
       className={twMerge(
         "w-fit h-fit min-w-57.5 min-h-11.25 max-h-11.25 rounded-full font-bold font-instrument-sans overflow-hidden flex items-start justify-start text-sm md:text-base lg:text-lg hover:scale-x-105 group transition-all duration-300 relative",
         isSmall && "min-w-0 min-h-8 max-h-8 font-semibold text-xs md:text-sm lg:text-sm",

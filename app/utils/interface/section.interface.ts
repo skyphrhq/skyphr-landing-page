@@ -5,6 +5,7 @@ import type {
   CaseStudyCardSection,
   CaseStudyHeroSection,
   CaseStudyResultsSection,
+  CaseStudyScreenShowcaseSection,
   FaqPageListingSection,
   PortfolioHeroSection,
   PortfolioListingSection,
@@ -260,10 +261,16 @@ export interface CaseStudyHeroSectionInterface {
 // Layout is chosen by the page, not the data: 3 or 4 cards per row, white or grey band
 export interface CaseStudyCardGridSectionInterface {
   data: CaseStudyCardSection;
-  columns?: 3 | 4 | 5 | 6;
+  columns?: 2 | 3 | 4 | 5 | 6;
   tone?: "WHITE" | "GREY";
   // PLAIN: text card; ICON_LIGHT / ICON_DARK: numbered card with the card's icon tile
   cardStyle?: "PLAIN" | "ICON_LIGHT" | "ICON_DARK";
+  classNames?: string;
+}
+
+export interface CaseStudyScreenShowcaseSectionInterface {
+  data: CaseStudyScreenShowcaseSection;
+  tone?: "WHITE" | "GREY";
   classNames?: string;
 }
 
