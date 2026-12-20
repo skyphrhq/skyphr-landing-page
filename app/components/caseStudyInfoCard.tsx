@@ -22,7 +22,7 @@ function CaseStudyInfoCard({ data, className }: CaseStudyInfoCardInterface) {
       </h3>
       <p
         className={twMerge(
-          "font-inter text-sm leading-6",
+          "font-inter text-sm leading-6 md:text-base md:leading-7",
           data.isHighlighted ? "text-(--text-white-color)" : "text-(--text-secondary-color)",
         )}>
         {data.description}

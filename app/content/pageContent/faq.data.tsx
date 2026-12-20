@@ -1,4 +1,5 @@
 import { FaqCommonCardData } from "@/app/utils/interface/data.interface";
+import Link from "next/link";
 
 export const FAQ_DATA: FaqCommonCardData[] = [
   {
@@ -1594,31 +1595,47 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "What type of platform did Skyphr build for Kratika Yoga?",
     answer: (
       <p>
-        Skyphr developed a custom e-learning platform combining online yoga courses, protected video streaming, downloadable PDF programs, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
+        Skyphr developed a custom LMS for wellness creators that combines online yoga courses, protected video course hosting, downloadable PDF programs, student dashboards, Razorpay payments, and instructor administration tools in one digital product.
       </p>
     ),
   },
   {
-    question: "Why choose custom LMS development instead of a course marketplace?",
+    question: "How do Cloudflare Stream signed HLS tokens protect paid yoga videos from link sharing?",
     answer: (
       <p>
-        Custom LMS development provides greater control over branding, student relationships, course management, and payment experiences. It also gives independent educators more ownership over their digital learning business.
+        Lesson videos are never served from a permanent public URL. After the Node.js backend confirms that a student is logged in and enrolled in the course, it generates a signed, time-limited Cloudflare Stream playback token for that lesson. A copied link expires instead of working indefinitely, which makes casual link sharing far less useful.
       </p>
     ),
   },
   {
-    question: "How are paid yoga course videos protected?",
+    question: "How do Razorpay webhooks handle automated course enrollment and failed payments?",
     answer: (
       <p>
-        Cloudflare Stream uses signed, time-limited HLS playback tokens. The Node.js backend verifies student authentication and enrollment before generating playback access, helping prevent unauthorized video viewing and link sharing.
+        Students pay through Razorpay Checkout using UPI, cards, net banking, or other supported methods. The backend verifies the HMAC signature on each Razorpay webhook and creates the enrollment only for a confirmed payment, so a failed or unverified payment never unlocks a course and the student can simply retry checkout.
       </p>
     ),
   },
   {
-    question: "Does the platform support UPI payments?",
+    question: "Does the creator own her student data and avoid marketplace commission fees?",
     answer: (
       <p>
-        Yes. Razorpay Checkout supports UPI, debit and credit cards, net banking, and other supported payment methods, while server-side webhook verification connects successful transactions with automated course enrollment.
+        Yes. Student accounts, enrollments, and purchase records are stored in the platform&apos;s own PostgreSQL database, not on a third-party course marketplace. As an online course platform with Razorpay checkout, it takes no marketplace commission on each sale; only standard Razorpay payment gateway fees apply.
+      </p>
+    ),
+  },
+  {
+    question: "Does the platform support PDF digital products, affiliate shelves, and 1-on-1 consultations?",
+    answer: (
+      <p>
+        Yes. Alongside video courses, the platform sells downloadable PDF guides and routine planners, shows a curated affiliate shelf of yoga mats, blocks, and accessories with outbound affiliate tracking, and lets students discover and book one-on-one consultations with the instructor.
+      </p>
+    ),
+  },
+  {
+    question: "Can the instructor add new courses and maintain the platform independently?",
+    answer: (
+      <p>
+        Yes. The React admin dashboard supports course creation, lesson organization, video uploads, PDF publishing, affiliate product updates, and learner and revenue monitoring, so day-to-day changes such as launching a new course don&apos;t require a developer.
       </p>
     ),
   },
@@ -1631,18 +1648,18 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
-    question: "Can the instructor manage courses independently?",
-    answer: (
-      <p>
-        Yes. The custom instructor dashboard supports course creation, lesson organization, video uploads, PDF management, affiliate products, and learner and revenue monitoring without requiring routine developer assistance.
-      </p>
-    ),
-  },
-  {
     question: "What technologies power the platform?",
     answer: (
       <p>
-        The platform uses Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma ORM, and Tailwind CSS, alongside Razorpay for payments, Cloudflare Stream for video delivery, and Cloudinary for media management.
+        The student platform uses Next.js, React, TypeScript, and Tailwind CSS, with a Node.js and Express.js backend on PostgreSQL and Prisma ORM. The admin dashboard is built with React and Vite, while Razorpay handles payments, Cloudflare Stream handles video delivery, and Cloudinary manages media. You can{" "}
+        <Link href="/hire/hire-nextjs-developers" title="hire Next.js developers" className="font-semibold underline">
+          hire Next.js developers
+        </Link>{" "}
+        or{" "}
+        <Link href="/hire/hire-nodejs-developers" title="Node.js developers" className="font-semibold underline">
+          Node.js developers
+        </Link>{" "}
+        from Skyphr for a similar build.
       </p>
     ),
   },
@@ -1650,7 +1667,19 @@ export const ONLINE_YOGA_COURSE_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
     question: "Can this LMS architecture be used for other industries?",
     answer: (
       <p>
-        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organizations that want to sell and deliver digital learning programs.
+        Yes. This custom online learning platform approach can be adapted for fitness educators, wellness businesses, coaches, independent instructors, and organizations that want to sell and deliver digital learning programs. Skyphr builds platforms like this through its{" "}
+        <Link href="/services#software" title="custom software development" className="font-semibold underline">
+          custom software development
+        </Link>{" "}
+        and{" "}
+        <Link href="/services#application" title="web application development" className="font-semibold underline">
+          web application development
+        </Link>{" "}
+        services, and you can see more projects in the{" "}
+        <Link href="/portfolio" title="Skyphr portfolio" className="font-semibold underline">
+          Skyphr portfolio
+        </Link>
+        .
       </p>
     ),
   },
@@ -1660,7 +1689,15 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_FAQ_DATA: FaqCommonCardData[] = [
     question: "What technologies were used to build the SS Consultants UK website?",
     answer: (
       <p>
-        Skyphr used Next.js 16, React 19, TypeScript, Payload CMS 3 and PostgreSQL. The website also integrates Twilio, Ideal Postcodes, Resend and Cloudflare R2 for its quote workflow, notifications and media delivery.
+        The core stack is Next.js 16, React 19, TypeScript and Payload CMS 3 on a Neon PostgreSQL database. Twilio, Ideal Postcodes, Resend and Cloudflare R2 are supporting services for SMS verification, address lookup, email notifications and media storage. You can{" "}
+        <Link href="/hire/hire-nextjs-developers" title="hire Next.js developers" className="font-semibold underline">
+          hire Next.js developers
+        </Link>{" "}
+        or{" "}
+        <Link href="/hire/hire-typescript-developers" title="TypeScript developers" className="font-semibold underline">
+          TypeScript developers
+        </Link>{" "}
+        from Skyphr for a similar build.
       </p>
     ),
   },
@@ -1668,31 +1705,47 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_FAQ_DATA: FaqCommonCardData[] = [
     question: "Why was Payload CMS selected for this project?",
     answer: (
       <p>
-        Payload CMS provides a flexible content management system within the Next.js and TypeScript ecosystem. It allows the client to manage service pages, FAQs, testimonials, galleries and website settings through a central dashboard.
+        Payload CMS runs inside the same Next.js and TypeScript codebase as the website, so content models, the admin panel and the frontend share one set of types and one deployment instead of a separate hosted CMS.
       </p>
     ),
   },
   {
-    question: "How does the boiler quote form work?",
+    question: "How does the team edit content in Payload CMS 3?",
     answer: (
       <p>
-        The multi-step form collects property and boiler information, uses Ideal Postcodes for UK address lookup and requires the customer to verify their mobile number through a Twilio SMS passcode before submission.
+        Staff sign in to the Payload CMS 3 admin panel and edit service pages, pricing callouts, FAQs, testimonials, installation photos and global website settings using the Lexical rich text editor. The conditional questions in the boiler quote form are configured there too, so routine changes don&apos;t need a developer.
       </p>
     ),
   },
   {
-    question: "How does the website support local SEO?",
+    question: "How do Ideal Postcodes and Twilio OTP verification work in the boiler quote form?",
     answer: (
       <p>
-        The website includes dedicated pages for six heating services, along with dynamic metadata, canonical URLs, contextual FAQs and XML sitemap functionality. These elements create a technical and content foundation for local search visibility.
+        The homeowner enters a UK postcode and picks their address from Ideal Postcodes suggestions, then answers the job questions. Twilio sends a one-time passcode by SMS, and the quote request is only completed once that code is entered. The verified request is saved in Payload CMS and Resend emails the team.
       </p>
     ),
   },
   {
-    question: "Can the client update website content without a developer?",
+    question: "How do CMS updates reach the live website?",
     answer: (
       <p>
-        Yes. The Payload CMS dashboard allows the internal team to edit service information, pricing callouts, FAQs, customer testimonials, installation photos and global website settings.
+        Pages are pre-rendered with Incremental Static Regeneration (ISR) for fast loading. When the team publishes a change in Payload CMS, the affected content is revalidated, so updates appear on the live site without a full rebuild or redeploy.
+      </p>
+    ),
+  },
+  {
+    question: "How are installation photos and gallery images stored and delivered?",
+    answer: (
+      <p>
+        Images uploaded through the CMS are stored in Cloudflare R2 and delivered in modern AVIF and WebP formats, keeping installation photography and gallery pages lighter on mobile connections.
+      </p>
+    ),
+  },
+  {
+    question: "How do the six service pages support local SEO and enquiry routing?",
+    answer: (
+      <p>
+        Boiler installation, boiler servicing, boiler repairs, underfloor heating, powerflushing and central heating each have their own CMS-driven page with dynamic metadata, a canonical URL, contextual FAQs and an XML sitemap entry. Each page also has its own enquiry form, and Resend routes those requests to the appropriate business inbox.
       </p>
     ),
   },
@@ -1700,7 +1753,7 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_FAQ_DATA: FaqCommonCardData[] = [
     question: "How are customer enquiries managed?",
     answer: (
       <p>
-        Quote submissions and general enquiries are stored through the CMS workflow. Staff can review the submitted details and update each lead&apos;s status through New, Contacted and Closed.
+        Quote submissions and general enquiries are stored in Payload CMS. Staff can review the submitted details and move each lead through New, Contacted and Closed statuses.
       </p>
     ),
   },
@@ -1708,15 +1761,11 @@ export const SS_CONSULTANTS_UK_CMS_WEBSITE_FAQ_DATA: FaqCommonCardData[] = [
     question: "Why use Next.js for a lead generation website?",
     answer: (
       <p>
-        Next.js supports reusable page components, pre-rendered content, dynamic metadata and performance-focused frontend development. These capabilities make it suitable for scalable marketing and lead generation websites.
-      </p>
-    ),
-  },
-  {
-    question: "Which heating services are included on the website?",
-    answer: (
-      <p>
-        The website includes dedicated pages for boiler installation, boiler servicing, boiler repairs, underfloor heating, powerflushing and central heating systems.
+        Next.js supports reusable page templates, pre-rendered content, dynamic metadata and performance-focused frontend development, which suits marketing and lead generation websites with many service pages. You can see more Next.js projects in the{" "}
+        <Link href="/portfolio" title="Skyphr portfolio" className="font-semibold underline">
+          Skyphr portfolio
+        </Link>
+        .
       </p>
     ),
   },
@@ -1811,6 +1860,30 @@ export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
+    question: "Can Sky handle Ahmedabad real estate client calls?",
+    answer: (
+      <p>
+        Yes. For builders and real estate teams in Ahmedabad and across Gujarat, Sky can answer buyer enquiry calls around the clock, ask about budget, location and unit preferences, book site visits through Cal.com and warm-transfer serious buyers to the sales team. This is a deployment workflow Sky is configured for, not a named client case.
+      </p>
+    ),
+  },
+  {
+    question: "Which industries can use Sky for inbound call automation?",
+    answer: (
+      <p>
+        Sky suits any business whose phone calls follow a repeatable pattern. Clinics use it as an AI phone receptionist for overflow calls and Cal.com phone appointment booking, field service teams use it to capture after-hours calls and escalate urgent jobs, and B2B agencies use it to qualify enquiries and hand prospects to a discovery call.
+      </p>
+    ),
+  },
+  {
+    question: "How is Sky configured for a new industry or business?",
+    answer: (
+      <p>
+        Because Sky is a multi-tenant voice AI platform, each business gets its own agent profile, phone number, knowledge base, Cal.com calendar connection, transfer rules and alert thresholds. Setting it up for a new industry means writing that business&apos;s questions, qualification criteria and escalation rules into its versioned agent profile, without changing the platform itself.
+      </p>
+    ),
+  },
+  {
     question: "Can Sky be used as a custom AI receptionist for a service business?",
     answer: (
       <p>
@@ -1820,20 +1893,20 @@ export const SKY_AI_VOICE_CALLING_AGENT_FAQ_DATA: FaqCommonCardData[] = [
   },
 ];
 
-export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
+export const AI_EVENT_PHOTO_MATCHING_PLATFORM_FAQ_DATA: FaqCommonCardData[] = [
   {
-    question: "What is Glimps and how does its AI photo matching platform work?",
+    question: "What is this AI event photo matching platform and how does it work?",
     answer: (
       <p>
-        Glimps is an AI-powered event photo sharing platform that uses facial recognition to help guests find their photographs. Guests scan an event QR code, complete selfie liveness verification and receive a personalized gallery based on facial matching.
+        It is an AI-powered event photo delivery platform that uses facial recognition to help guests find their photographs. Guests scan an event QR code, complete selfie liveness verification and receive a personalized gallery based on facial matching.
       </p>
     ),
   },
   {
-    question: "Which AI technology powers the Glimps photo matching system?",
+    question: "Which AI technology powers the photo matching system?",
     answer: (
       <p>
-        Glimps uses AWS Rekognition for face detection, indexing and similarity-based searches across event galleries. AWS Amplify Liveness is integrated into the guest verification workflow.
+        The platform uses AWS Rekognition for face detection, indexing and similarity-based searches across event galleries. AWS Amplify Liveness is integrated into the guest verification workflow.
       </p>
     ),
   },
@@ -1846,10 +1919,10 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
     ),
   },
   {
-    question: "How does Glimps prevent fake selfie verification?",
+    question: "How does the platform defend against selfie spoofing?",
     answer: (
       <p>
-        The platform integrates AWS Amplify Liveness to verify live human presence during selfie capture. This helps reduce spoofing attempts involving printed photographs or images displayed on another device.
+        AWS Amplify Liveness runs an active check during selfie capture, asking the guest to move their face into an on-screen frame while it analyses the video for signs of a live person. Face matching only starts after the check passes, which helps reject printed photographs, screen replays and other spoofing attempts.
       </p>
     ),
   },
@@ -1865,23 +1938,47 @@ export const GLIMPS_AI_EVENT_PHOTO_DELIVERY_FAQ_DATA: FaqCommonCardData[] = [
     question: "How does the platform handle thousands of event photographs?",
     answer: (
       <p>
-        Glimps uses direct-to-cloud uploads through Cloudflare R2 and asynchronous processing through AWS Lambda and SQS. AWS Rekognition handles face indexing and matching across event-specific collections.
+        The platform uses direct-to-cloud uploads through Cloudflare R2 and asynchronous processing through AWS Lambda and SQS. AWS Rekognition handles face indexing and matching across event-specific collections.
       </p>
     ),
   },
   {
-    question: "How does Glimps protect guest biometric information?",
+    question: "How long are guest selfies and face data kept?",
     answer: (
       <p>
-        The supplied architecture automatically deletes guest reference selfies after face search completes. It also supports gallery expiration settings and optional PIN protection for private events.
+        Each event has its own AWS Rekognition face collection, so a selfie is only compared with that event&apos;s photographs. Reference selfies are stored only with their event and, when the event expires, the platform deletes them along with the event&apos;s face collection and photographs. Data is encrypted in transit over HTTPS/TLS and at rest in Cloudflare R2 and PostgreSQL. These controls are designed with India&apos;s Digital Personal Data Protection (DPDP) Act and the GDPR in mind; the platform does not hold a formal privacy or biometric certification.
       </p>
     ),
   },
   {
-    question: "Can Skyphr build similar AI-powered SaaS applications?",
+    question: "How do presigned photo uploads work, and are there upload limits?",
     answer: (
       <p>
-        Yes. Skyphr provides AI development, custom software development, SaaS application development and cloud engineering services. The team can engineer solutions involving computer vision, AI integrations, automation and scalable application architecture.
+        The studio portal requests a short-lived presigned URL for each photo, and the browser uploads that file straight to Cloudflare R2 without routing it through the backend API. Each URL covers a single file and expires shortly after it is issued, so upload links cannot be reused for long or for other files. Uploads run in parallel, and galleries of thousands of photographs per event have been tested.
+      </p>
+    ),
+  },
+  {
+    question: "Can guests find photos across a multi-day event with one QR code?",
+    answer: (
+      <p>
+        Yes. Studios can link related events, such as a wedding ceremony, reception and other days of a celebration, into a master QR group. Guests scan one code and see their matched photographs across all the linked events.
+      </p>
+    ),
+  },
+  {
+    question: "Can photography studios white-label the guest gallery?",
+    answer: (
+      <p>
+        Yes. Studios can add their own logo and accent colours to the guest gallery, and the platform attribution badge is optional. Admin, Photographer and Viewer roles let each studio manage its own team and events.
+      </p>
+    ),
+  },
+  {
+    question: "Can Skyphr build a similar AI-powered SaaS application?",
+    answer: (
+      <p>
+        Yes. Skyphr offers custom computer vision development and serverless SaaS engineering through its{" "}<Link href="/services#ai-ml" title="AI/ML services" className="font-semibold underline">AI/ML services</Link> and{" "}<Link href="/services/ai-development-services" title="AI development services" className="font-semibold underline">AI development services</Link>. You can also{" "}<Link href="/hire/hire-ai-developers" title="hire AI developers" className="font-semibold underline">hire AI developers</Link>,{" "}<Link href="/hire/hire-nodejs-developers" title="Node.js developers" className="font-semibold underline">Node.js developers</Link> or{" "}<Link href="/hire/hire-nextjs-developers" title="Next.js developers" className="font-semibold underline">Next.js developers</Link> for an existing product, or see more projects in the{" "}<Link href="/portfolio" title="Skyphr portfolio" className="font-semibold underline">Skyphr portfolio</Link>.
       </p>
     ),
   },
@@ -1937,10 +2034,13 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_FAQ_DATA: FaqCommonCardDa
     ),
   },
   {
-    question: "Does the platform include a doctor management dashboard?",
+    question: "How do the doctor and admin dashboards work alongside the patient mobile app?",
     answer: (
       <p>
-        Yes. The doctor web dashboard includes daily appointment views, appointment management, weekly availability configuration, patient file reviews and real-time messaging.
+        Patients book and manage visits in the iOS and Android app, while doctors use a web dashboard to review daily
+        appointments, confirm booking requests, set weekly availability, view patient-uploaded files and reply to
+        messages. Administrators handle doctor onboarding and platform operations from a separate dashboard, and Socket.IO
+        keeps all three in sync, so a new booking or message appears on the other side in real time.
       </p>
     ),
   },
@@ -1949,6 +2049,70 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_FAQ_DATA: FaqCommonCardDa
     answer: (
       <p>
         Yes. Patients can upload medical reports and scans using their camera, photo library or PDF files. They can also access prescriptions and organise records by family member.
+      </p>
+    ),
+  },
+  {
+    question: "How does CareSlot protect patient data, and is it HIPAA compliant?",
+    answer: (
+      <p>
+        CareSlot uses role-based access control, so patients, doctors and administrators can only reach the data and
+        actions their role allows. Data is encrypted in transit over HTTPS/TLS and at rest in the database and private
+        file storage, and sign-in uses email one-time codes with short-lived access tokens. These controls support readiness
+        for India&apos;s Digital Personal Data Protection (DPDP) Act and the GDPR. CareSlot is not HIPAA certified and does
+        not operate under a Business Associate Agreement, so any formal compliance review sits with the healthcare provider
+        that runs it.
+      </p>
+    ),
+  },
+  {
+    question: "Can CareSlot integrate with EHR/EMR systems, labs or payment gateways?",
+    answer: (
+      <p>
+        These integrations are not part of the current release: consultation fees are paid at the clinic, and medical
+        records come from prescriptions and patient uploads. The Node.js REST API, PostgreSQL data model and role-based
+        access are structured so that EHR/EMR, lab or payment gateway integrations can be added as separate services when
+        a clinic needs them.
+      </p>
+    ),
+  },
+  {
+    question: "How long does a multi-clinic rollout take, and which languages are supported?",
+    answer: (
+      <p>
+        The platform already supports many doctors, each with their own clinic, availability and dashboard, with
+        administrators handling doctor onboarding. The patient app is available in English, Hindi and Gujarati, with
+        dedicated fonts and layouts tested for longer translated text. Rollout timelines depend on the number of clinics,
+        integrations and additional languages, so Skyphr scopes them for each project.
+      </p>
+    ),
+  },
+  {
+    question: "Can Skyphr build a similar healthcare app?",
+    answer: (
+      <p>
+        Yes. Skyphr builds custom healthcare software, from patient mobile apps to doctor dashboards and real-time
+        backends, through its{" "}
+        <Link href="/services/mobile-app-development" title="mobile app development" className="font-semibold underline">
+          mobile app development
+        </Link>{" "}
+        and{" "}
+        <Link href="/services#application" title="application development services" className="font-semibold underline">
+          application development services
+        </Link>
+        . You can also{" "}
+        <Link href="/hire/hire-full-stack-developers" title="hire full-stack developers" className="font-semibold underline">
+          hire full-stack developers
+        </Link>{" "}
+        or{" "}
+        <Link href="/hire/hire-nodejs-developers" title="Node.js developers" className="font-semibold underline">
+          Node.js developers
+        </Link>{" "}
+        for an existing product, or see more projects in the{" "}
+        <Link href="/portfolio" title="Skyphr portfolio" className="font-semibold underline">
+          Skyphr portfolio
+        </Link>
+        .
       </p>
     ),
   },

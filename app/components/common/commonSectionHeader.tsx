@@ -1,6 +1,7 @@
 "use client";
-import { COMMON_SECTION_TITLE_FONT_SIZE, MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
+import { COMMON_SECTION_TITLE_FONT_SIZE, TITLE_TEXT_FLOW } from "@/app/utils/constants/common.constant";
 import { CommonSectionHeaderInterface } from "@/app/utils/interface/common.interface";
+import Link from "next/link";
 import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
 
@@ -14,52 +15,40 @@ function CommonSectionHeader({
 }: CommonSectionHeaderInterface) {
   // Each title row is its own <h2> by default; with isSingleHeading the rows become lines of one <h2>
   const TitleRow = isSingleHeading ? "span" : "h2";
-  // Below md a single heading flows as one sentence: rows go inline so words wrap naturally instead of stacking per row
-
+  // Rows and chunks are inline text (TITLE_TEXT_FLOW), not flex items: a flex item is block-level, so innerText and text
+  // extractors read the heading one word per line. The {" "} after each chunk and row is the visible word space
   const titleRows = header?.title?.map((titleRow, rowIndex) => (
-    <TitleRow
-      className={twMerge(
-        "flex flex-wrap items-center justify-center gap-2 lg:gap-4 font-instrument-sans text-(--text-main-color) font-bold",
-        COMMON_SECTION_TITLE_FONT_SIZE,
-        isSingleHeading && [MOBILE_TITLE_FLOW.ROW, "max-md:leading-tight"],
-        headerParentClass,
-      )}
-      key={rowIndex}>
-      {titleRow?.map((chunk, index) => {
-        // The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO
-        return (
+    <Fragment key={rowIndex}>
+      <TitleRow
+        className={twMerge(
+          "font-instrument-sans text-(--text-main-color) font-bold",
+          COMMON_SECTION_TITLE_FONT_SIZE,
+          isSingleHeading ? [TITLE_TEXT_FLOW.ROW, "max-md:leading-tight"] : TITLE_TEXT_FLOW.HEADING,
+          headerParentClass,
+        )}>
+        {titleRow?.map((chunk, index) => (
           <Fragment key={index}>
             <span
               className={twMerge(
-                // inline-block (not inline) on mobile so the reveal animation's y transform still applies
                 "font-instrument-sans reveal-text-animation",
-                MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
+                TITLE_TEXT_FLOW.CHUNK,
                 chunk?.variant === "italic" &&
-                  "italic! font-bold! font-playfair-display text-(--cta-button-background) px-[0.2em] -mx-[0.2em]",
-                chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE_PADDED,
+                  "italic! font-bold! font-playfair-display text-(--cta-button-background) px-[0.2em] -ml-[0.2em]",
                 chunk?.variant === "brand" && "font-bold! font-playfair-display text-(--cta-button-background)",
                 chunk?.classNames,
               )}>
               {chunk.text.trim()}
             </span>{" "}
           </Fragment>
-        );
-      })}
-    </TitleRow>
-  ));
-  // Keeps a word space between rows once they flow inline on mobile
-  const flowingTitleRows = titleRows?.map((row, rowIndex) => (
-    <Fragment key={rowIndex}>
-      {row}{" "}
+        ))}
+      </TitleRow>{" "}
     </Fragment>
   ));
 
   return (
     <div className={twMerge("skyphr-container pb-7! md:pb-15!", className)}>
       {isSingleHeading ? (
-        <h2 className={twMerge("flex flex-col items-center max-md:text-center", MOBILE_TITLE_FLOW.HEADING, h2ParentClass)}>
-          {flowingTitleRows}
-        </h2>
+        <h2 className={twMerge(TITLE_TEXT_FLOW.HEADING, COMMON_SECTION_TITLE_FONT_SIZE, h2ParentClass)}>{titleRows}</h2>
       ) : (
         titleRows
       )}
@@ -74,7 +63,15 @@ function CommonSectionHeader({
               )}
               key={index}>
               {description?.map((chunk, chunkIndex) => {
-                return (
+                return chunk?.href ? (
+                  <Link
+                    href={chunk.href}
+                    title={chunk.text}
+                    className={twMerge("font-semibold underline underline-offset-2", chunk?.classNames)}
+                    key={chunkIndex}>
+                    {chunk.text}
+                  </Link>
+                ) : (
                   <span className={twMerge(chunk?.classNames)} key={chunkIndex}>
                     {chunk.text}
                   </span>

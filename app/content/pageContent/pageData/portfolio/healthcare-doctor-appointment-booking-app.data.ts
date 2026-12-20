@@ -9,6 +9,7 @@ import CareSlotEditProfileImage from "@/app/assets/webp/portfolio/careslot/cares
 import CareSlotEmailSignInImage from "@/app/assets/webp/portfolio/careslot/careslot-email-sign-in.webp";
 import CareSlotHomeDashboardImage from "@/app/assets/webp/portfolio/careslot/careslot-home-dashboard.webp";
 import CareSlotProfileLanguageAppearanceImage from "@/app/assets/webp/portfolio/careslot/careslot-profile-language-appearance.webp";
+import CareSlotHeroImage from "@/app/assets/webp/portfolio/healthcare-doctor-appointment-booking-app.webp";
 import { HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_FAQ_DATA } from "@/app/content/pageContent/faq.data";
 import { COMMON_CONTACT_US_SECTION_DATA } from "@/app/content/pageContent/pageData/home.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
@@ -68,7 +69,12 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
       description: [
         [
           {
-            text: "A comprehensive healthcare mobile application connecting patients with doctors through real-time appointment booking, medical records, prescription management and secure communication. Built for iOS and Android with a dedicated web dashboard for healthcare professionals.",
+            text: "A comprehensive healthcare mobile application connecting patients with doctors through real-time appointment booking, medical records, prescription management and doctor-patient messaging over encrypted connections. Built for iOS and Android with a dedicated web dashboard for healthcare professionals.",
+          },
+        ],
+        [
+          {
+            text: "As a custom healthcare software development project, CareSlot brings patient booking and everyday clinic management workflows into one digital health platform, built with React Native, Expo, TypeScript, Node.js, PostgreSQL and Socket.IO.",
           },
         ],
       ],
@@ -85,6 +91,12 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
           value: "React Native, Expo, TypeScript, Node.js, PostgreSQL, Socket.IO, React, Tailwind CSS",
         },
       ],
+    },
+    heroImage: {
+      imagePath: CareSlotHeroImage,
+      alt: "Healthcare mobile app screens for doctor appointment booking, patient home dashboard and doctor profile",
+      width: 1900,
+      height: 997,
     },
   },
   brief: {
@@ -352,7 +364,7 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
       {
         title: "Patient Registration",
         description:
-          "Patients securely access the mobile application using email-based one-time verification and complete their personal profiles.",
+          "Patients sign in to the mobile application with an email one-time code, without a password, and complete their personal profiles.",
       },
       {
         title: "Doctor Discovery",
@@ -466,7 +478,7 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
       description: [
         [
           {
-            text: "The platform uses a scalable full-stack architecture combining React Native mobile development, dedicated web dashboards and a Node.js backend. REST APIs, WebSockets and PostgreSQL support connected application workflows and real-time appointment updates.",
+            text: "The platform uses a scalable full-stack architecture combining React Native mobile development, dedicated web dashboards and a Node.js backend. REST APIs, WebSockets and PostgreSQL support connected application workflows and real-time appointment updates, while role-based access control and encryption in transit and at rest protect patient data.",
           },
         ],
       ],
@@ -505,7 +517,7 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
       {
         title: "Notifications & File Storage",
         description:
-          "Push notification services, scheduled background jobs and private file storage support reminders, alerts and medical document management.",
+          "Push notification services, scheduled background jobs and private, encrypted file storage support reminders, alerts and medical document management.",
         icon: createElement(LuBellRing),
       },
     ],
@@ -555,6 +567,54 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
         title: "Offline Medicine Reminders",
         description:
           "Scheduled local notifications allow medicine reminders to work even without an active internet connection.",
+      },
+    ],
+  },
+  outcomes: {
+    id: "architecture-and-delivery-outcomes",
+    header: {
+      title: [
+        [{ text: "Architecture" }, { text: "Decisions" }, { text: "and" }],
+        [{ text: "Delivery", variant: "brand" }, { text: "Outcomes", variant: "brand" }],
+      ],
+      description: [
+        [
+          {
+            text: "The key engineering decisions behind CareSlot, the trade-offs behind them and what each one changed for patients, doctors and clinic operations.",
+          },
+        ],
+      ],
+    },
+    cards: [
+      {
+        title: "Server-Side Slot Locking",
+        description:
+          "The backend rejects a second booking for a slot that is already taken, so two patients tapping the same time at the same moment cannot double-book a doctor. Socket.IO then tells the other patient straight away.",
+      },
+      {
+        title: "Role-Based Access Control",
+        description:
+          "Patients, doctors and administrators have separate roles enforced by the API, so each role only reaches the appointments, records and actions it needs.",
+      },
+      {
+        title: "Encryption In Transit and At Rest",
+        description:
+          "All traffic between the apps, dashboards and API runs over HTTPS/TLS, and the database and private file storage that hold medical reports are encrypted at rest.",
+      },
+      {
+        title: "REST for Records, Sockets for Live Updates",
+        description:
+          "Bookings, records and authentication go through REST APIs, while WebSockets are kept for slot availability and messaging, so real-time traffic stays focused on the features that need it.",
+      },
+      {
+        title: "Pay at the Clinic",
+        description:
+          "Consultation fees are paid at the clinic, which keeps card and UPI details outside the platform and lets clinics keep their existing billing workflow.",
+      },
+      {
+        title: "Reminders That Work Offline",
+        description:
+          "Medicine reminders are scheduled as local notifications on the device, so they keep firing without an internet connection or a call to the backend.",
       },
     ],
   },
@@ -703,7 +763,7 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
       description: [
         [
           {
-            text: "Looking to develop a healthcare mobile application or doctor appointment booking platform? Skyphr combines mobile app development, backend engineering and real-time integrations to build digital healthcare solutions designed around patient and provider experiences.",
+            text: "Looking to develop a healthcare mobile application, a doctor appointment booking platform or a wider digital health platform? Skyphr offers custom healthcare software development, combining mobile app development, backend engineering and real-time integrations to support patient experiences and everyday clinic management workflows.",
           },
         ],
       ],
@@ -713,6 +773,13 @@ export const HEALTHCARE_DOCTOR_APPOINTMENT_BOOKING_APP_CASE_STUDY_PAGE_DATA: Cas
         label: "Discuss Your Healthcare App",
         href: "/contact",
         variant: "CTA_PRIMARY",
+        classNames: "min-w-55",
+      },
+      {
+        label: "View More Case Studies",
+        href: "/portfolio",
+        variant: "CTA_SECONDARY",
+        classNames: "min-w-55",
       },
     ],
   },

@@ -127,18 +127,32 @@ async function CaseStudyPage({ params }: CaseStudyPageProps) {
           <CaseStudyCardGridSection data={caseStudyData.engineering} columns={3} tone="WHITE" />
         </section>
       )}
+      {caseStudyData?.outcomes && (
+        <section className="w-full h-auto">
+          <CaseStudyCardGridSection data={caseStudyData.outcomes} columns={3} tone="GREY" />
+        </section>
+      )}
       {caseStudyData?.approach && (
         <section className="w-full h-auto">
-          <CaseStudyTimelineSection data={caseStudyData.approach} tone="WHITE" />
+          <CaseStudyTimelineSection
+            data={caseStudyData.approach}
+            tone="WHITE"
+            classNames={!caseStudyData?.engineering ? "" : caseStudyData?.outcomes ? "" : "pt-0! md:pt-0! xl:pt-0!"}
+          />
         </section>
       )}
       {caseStudyData?.technologies && (
         <section className="w-full h-auto">
+          <CaseStudyCardGridSection data={caseStudyData.technologies} columns={3} tone="GREY" cardStyle="ICON_LIGHT" />
+        </section>
+      )}
+      {caseStudyData?.useCases && (
+        <section className="w-full h-auto">
           <CaseStudyCardGridSection
-            data={caseStudyData.technologies}
-            columns={3}
-            tone="GREY"
-            cardStyle="ICON_LIGHT"
+            data={caseStudyData.useCases}
+            columns={2}
+            tone="WHITE"
+            classNames="pb-0! md:pb-0! xl:pb-0!"
           />
         </section>
       )}

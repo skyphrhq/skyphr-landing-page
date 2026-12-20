@@ -5,17 +5,16 @@ description: "Explore a healthcare mobile app built by Skyphr for doctor discove
 
 # Healthcare Mobile App for Seamless Doctor Appointment Booking
 
-A comprehensive healthcare mobile application connecting patients with doctors through real-time appointment booking, medical records, prescription management and secure communication. Built for iOS and Android with a dedicated web dashboard for healthcare professionals.
+A comprehensive healthcare mobile application connecting patients with doctors through real-time appointment booking, medical records, prescription management and doctor-patient messaging over encrypted connections. Built for iOS and Android with a dedicated web dashboard for healthcare professionals.
+
+As a custom healthcare software development project, CareSlot brings patient booking and everyday clinic management workflows into one digital health platform, built with React Native, Expo, TypeScript, Node.js, PostgreSQL and Socket.IO.
 
 ## Project Details
 
-- **Project:** CareSlot
 - **Industry:** Healthcare
 - **Category:** Mobile App Development
 - **Project Type:** Healthcare Appointment Booking Platform
 - **Platforms:** iOS, Android, Web
-- **Languages:** English, Hindi, Gujarati
-- **Services:** UI/UX Design, Mobile App Development, Web Development, Backend Development, API Integration
 - **Technology:** React Native, Expo, TypeScript, Node.js, PostgreSQL, Socket.IO, React, Tailwind CSS
 
 ## Simplifying Healthcare Access Through Digital Appointment Booking
@@ -114,7 +113,7 @@ Patients manage their name, photo, date of birth, phone number, gender and blood
 
 The platform creates a connected healthcare booking workflow where patients discover doctors and schedule appointments, doctors manage their daily consultations, and administrators oversee doctor onboarding and platform operations.
 
-1. **Patient Registration:** Patients securely access the mobile application using email-based one-time verification and complete their personal profiles.
+1. **Patient Registration:** Patients sign in to the mobile application with an email one-time code, without a password, and complete their personal profiles.
 2. **Doctor Discovery:** Patients explore nearby healthcare professionals using specialty, symptom, location and availability-based search.
 3. **Appointment Selection:** Patients choose an available date and time, select the patient profile and review booking details.
 4. **Booking Management:** The system synchronises appointment availability and sends booking confirmations and visit reminders.
@@ -136,14 +135,14 @@ Designed as a comprehensive doctor appointment booking solution, the platform co
 
 ## Building a Real-Time Architecture for Healthcare Applications
 
-The platform uses a scalable full-stack architecture combining React Native mobile development, dedicated web dashboards and a Node.js backend. REST APIs, WebSockets and PostgreSQL support connected application workflows and real-time appointment updates.
+The platform uses a scalable full-stack architecture combining React Native mobile development, dedicated web dashboards and a Node.js backend. REST APIs, WebSockets and PostgreSQL support connected application workflows and real-time appointment updates, while role-based access control and encryption in transit and at rest protect patient data.
 
 - **Cross-Platform Mobile Architecture:** React Native and Expo power the iOS and Android applications through a shared TypeScript codebase and reusable components.
 - **Web Dashboard Infrastructure:** React 19 and Vite provide dedicated interfaces for doctor appointment management and administrative platform operations.
 - **REST API Development:** Node.js and Express 5 handle application requests, authentication, appointment operations and communication between platform components.
 - **Real-Time Communication:** Socket.IO and WebSockets enable live appointment availability updates and real-time patient-doctor messaging.
 - **Database Management:** PostgreSQL and Prisma provide structured data management for users, doctors, appointments and healthcare-related information.
-- **Notifications & File Storage:** Push notification services, scheduled background jobs and private file storage support reminders, alerts and medical document management.
+- **Notifications & File Storage:** Push notification services, scheduled background jobs and private, encrypted file storage support reminders, alerts and medical document management.
 
 ## Engineering a Reliable and Accessible Healthcare Experience
 
@@ -155,6 +154,17 @@ The development focused on more than core functionality. The engineering approac
 - **Accessible Mobile Interfaces:** Screen reader support, large text compatibility and Reduce Motion preferences improve the mobile experience.
 - **Multilingual UI Engineering:** Dedicated Hindi and Gujarati font support with layouts tested for translated content and longer text.
 - **Offline Medicine Reminders:** Scheduled local notifications allow medicine reminders to work even without an active internet connection.
+
+## Architecture Decisions and Delivery Outcomes
+
+The key engineering decisions behind CareSlot, the trade-offs behind them and what each one changed for patients, doctors and clinic operations.
+
+- **Server-Side Slot Locking:** The backend rejects a second booking for a slot that is already taken, so two patients tapping the same time at the same moment cannot double-book a doctor. Socket.IO then tells the other patient straight away.
+- **Role-Based Access Control:** Patients, doctors and administrators have separate roles enforced by the API, so each role only reaches the appointments, records and actions it needs.
+- **Encryption In Transit and At Rest:** All traffic between the apps, dashboards and API runs over HTTPS/TLS, and the database and private file storage that hold medical reports are encrypted at rest.
+- **REST for Records, Sockets for Live Updates:** Bookings, records and authentication go through REST APIs, while WebSockets are kept for slot availability and messaging, so real-time traffic stays focused on the features that need it.
+- **Pay at the Clinic:** Consultation fees are paid at the clinic, which keeps card and UPI details outside the platform and lets clinics keep their existing billing workflow.
+- **Reminders That Work Offline:** Medicine reminders are scheduled as local notifications on the device, so they keep firing without an internet connection or a call to the backend.
 
 ## From Healthcare Requirements to a Connected Digital Platform
 
@@ -217,16 +227,32 @@ Yes. The application supports English, Hindi and Gujarati, with dedicated font s
 
 Yes. Patients can create family profiles and manage appointments and healthcare records for family members through a single account.
 
-### Does the platform include a doctor management dashboard?
+### How do the doctor and admin dashboards work alongside the patient mobile app?
 
-Yes. The doctor web dashboard includes daily appointment views, appointment management, weekly availability configuration, patient file reviews and real-time messaging.
+Patients book and manage visits in the iOS and Android app, while doctors use a web dashboard to review daily appointments, confirm booking requests, set weekly availability, view patient-uploaded files and reply to messages. Administrators handle doctor onboarding and platform operations from a separate dashboard, and Socket.IO keeps all three in sync, so a new booking or message appears on the other side in real time.
 
 ### Can patients upload and access medical reports?
 
 Yes. Patients can upload medical reports and scans using their camera, photo library or PDF files. They can also access prescriptions and organise records by family member.
 
+### How does CareSlot protect patient data, and is it HIPAA compliant?
+
+CareSlot uses role-based access control, so patients, doctors and administrators can only reach the data and actions their role allows. Data is encrypted in transit over HTTPS/TLS and at rest in the database and private file storage, and sign-in uses email one-time codes with short-lived access tokens. These controls support readiness for India's Digital Personal Data Protection (DPDP) Act and the GDPR. CareSlot is not HIPAA certified and does not operate under a Business Associate Agreement, so any formal compliance review sits with the healthcare provider that runs it.
+
+### Can CareSlot integrate with EHR/EMR systems, labs or payment gateways?
+
+These integrations are not part of the current release: consultation fees are paid at the clinic, and medical records come from prescriptions and patient uploads. The Node.js REST API, PostgreSQL data model and role-based access are structured so that EHR/EMR, lab or payment gateway integrations can be added as separate services when a clinic needs them.
+
+### How long does a multi-clinic rollout take, and which languages are supported?
+
+The platform already supports many doctors, each with their own clinic, availability and dashboard, with administrators handling doctor onboarding. The patient app is available in English, Hindi and Gujarati, with dedicated fonts and layouts tested for longer translated text. Rollout timelines depend on the number of clinics, integrations and additional languages, so Skyphr scopes them for each project.
+
+### Can Skyphr build a similar healthcare app?
+
+Yes. Skyphr builds custom healthcare software, from patient mobile apps to doctor dashboards and real-time backends, through its [mobile app development](/services/mobile-app-development) and [application development services](/services#application). You can also [hire full-stack developers](/hire/hire-full-stack-developers) or [Node.js developers](/hire/hire-nodejs-developers) for an existing product, or see more projects in the [Skyphr portfolio](/portfolio).
+
 ## Build Scalable Healthcare Mobile Applications with Skyphr
 
-Looking to develop a healthcare mobile application or doctor appointment booking platform? Skyphr combines mobile app development, backend engineering and real-time integrations to build digital healthcare solutions designed around patient and provider experiences.
+Looking to develop a healthcare mobile application, a doctor appointment booking platform or a wider digital health platform? Skyphr offers custom healthcare software development, combining mobile app development, backend engineering and real-time integrations to support patient experiences and everyday clinic management workflows.
 
-[Discuss Your Healthcare App](/contact)
+[Discuss Your Healthcare App](/contact) · [View More Case Studies](/portfolio)

@@ -45,6 +45,18 @@ export const MOBILE_TITLE_FLOW = {
   ITALIC_SPACE_PADDED: "max-md:mr-0",
 } as const;
 
+// Section titles as plain inline text (CommonSectionHeader, CaseStudySectionHeader, ReadyToScaleSection). Flex rows
+// make every word block-level, so innerText / text extractors got one word per line; inline rows read as one sentence.
+// Rows break from md via `.skyphr-title-row` (globals.css); keep a {" "} after every chunk and row, it's the word space
+export const TITLE_TEXT_FLOW = {
+  HEADING: "block text-center lg:[word-spacing:0.12em]",
+  ROW: "inline skyphr-title-row",
+  // inline-block so GSAP's y reveal still applies (transforms ignore plain inline elements)
+  CHUNK: "inline-block",
+  // Italic Playfair glyphs lean into the next word space; this gives the gap back
+  ITALIC_SPACE: "mr-[0.12em]",
+} as const;
+
 // Tailwind v4 hover translate uses the `translate` property, so it doesn't fight GSAP's reveal transform
 export const SKYAI_SERVICE_CARD_BASE =
   "reveal-animation h-full flex flex-col rounded-[20px] p-6 md:p-8 transition-[translate,background-color,border-color] duration-200 hover:-translate-y-0.5";

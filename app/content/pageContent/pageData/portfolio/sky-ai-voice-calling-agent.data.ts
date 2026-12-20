@@ -21,18 +21,18 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
   metadata: {
     title: "Sky AI Voice Agent Case Study | Skyphr",
     description:
-      "Explore how Skyphr engineered a multi-tenant AI voice agent with FastAPI, Plivo, VideoSDK and OpenAI to answer inbound calls, qualify leads and book appointments 24/7.",
+      "How Skyphr built Sky, a multi-tenant AI voice agent and AI phone receptionist for inbound call automation, lead qualification and Cal.com phone booking.",
     openGraph: {
       title: "Sky AI Voice Agent — Autonomous AI Phone Receptionist | Skyphr",
       description:
-        "Discover how Skyphr built Sky, a multi-tenant AI voice platform that answers inbound calls, qualifies leads, schedules appointments and transfers callers to human teams.",
+        "Sky is a multi-tenant voice AI platform that answers inbound calls 24/7, qualifies leads, books Cal.com appointments and hands callers to human teams.",
       images: "/og-image/sky-ai-voice-calling-agent.png",
       type: "website",
     },
     twitter: {
       title: "Sky AI Voice Agent — Autonomous AI Phone Receptionist | Skyphr",
       description:
-        "Discover how Skyphr built Sky, a multi-tenant AI voice platform that answers inbound calls, qualifies leads, schedules appointments and transfers callers to human teams.",
+        "Sky is a multi-tenant voice AI platform that answers inbound calls 24/7, qualifies leads, books Cal.com appointments and hands callers to human teams.",
       card: "summary_large_image",
       creator: "@skyphrhq",
       site: "@skyphrhq",
@@ -571,6 +571,44 @@ export const SKY_AI_VOICE_CALLING_AGENT_CASE_STUDY_PAGE_DATA: CaseStudyPageDataI
         title: "VideoSDK",
         description: "Powers real-time voice communication and audio streaming for natural AI phone conversations.",
         icon: createElement(LuMic),
+      },
+    ],
+  },
+  useCases: {
+    id: "use-cases-and-industry-deployments",
+    header: {
+      title: [
+        [{ text: "AI" }, { text: "Voice" }, { text: "Agent" }, { text: "Use" }, { text: "Cases" }, { text: "for" }],
+        [{ text: "Inbound", variant: "brand" }, { text: "Call", variant: "brand" }, { text: "Automation", variant: "brand" }],
+      ],
+      description: [
+        [
+          {
+            text: "Sky runs as one multi-tenant voice AI platform, configured per business. These are the inbound call workflows it is set up to handle, from Ahmedabad real estate client calls to clinic front desks. Each card describes a target deployment workflow, not a named client.",
+          },
+        ],
+      ],
+    },
+    cards: [
+      {
+        title: "Real Estate and Builders in Ahmedabad and Gujarat",
+        description:
+          "Answers buyer enquiry calls, qualifies budget and unit preferences, books site visits through Cal.com and warm-transfers hot leads to the sales team.",
+      },
+      {
+        title: "Clinics and Healthcare Practices",
+        description:
+          "Works as an AI phone receptionist for overflow calls, books and reschedules appointment slots, and saves a structured summary of each caller's request.",
+      },
+      {
+        title: "Field Services and Contractors",
+        description:
+          "Captures after-hours calls, escalates urgent jobs to an on-call number through configured rules, and flags callback requests for the next shift.",
+      },
+      {
+        title: "B2B Agencies and Consultancies",
+        description:
+          "Qualifies inbound enquiries against the agency's criteria and hands qualified prospects straight to a Cal.com discovery call.",
       },
     ],
   },

@@ -688,6 +688,11 @@ export interface CaseStudyPageDataInterface {
   security?: CaseStudyCardSection;
   // Plain cards right after `security` (Engineering & Scalability)
   engineering?: CaseStudyCardSection;
+  // Plain cards right after `engineering` (Architecture Decisions & Delivery Outcomes: verified decisions and trade-offs, no
+  // unverified metrics)
+  outcomes?: CaseStudyCardSection;
+  // Use Cases & Industry Deployments: target workflows per industry (never named clients), rendered before impact
+  useCases?: CaseStudyCardSection;
   // Numbered vertical timeline (Development Approach)
   approach?: CaseStudyCardSection;
   // Light icon cards (Technology & Development Expertise)

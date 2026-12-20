@@ -8,7 +8,7 @@ import {
   COMMON_SECTION_PADDING,
   COMMON_SECTION_TITLE_FONT_SIZE,
   COMPACT_SECTION_HEADING_CLASS,
-  MOBILE_TITLE_FLOW,
+  TITLE_TEXT_FLOW,
 } from "@/app/utils/constants/common.constant";
 import { ReadyToScaleSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
@@ -41,37 +41,35 @@ function ReadyToScaleSection({ data, classNames, headingSize = "DEFAULT" }: Read
             ref={animationContainer}
             className="w-ful h-full relative z-20 flex flex-col items-center lg:max-w-4xl mx-auto justify-center">
             <div className="w-full h-auto flex flex-col items-center justify-center gap-5">
-              {/* Below md the rows flow inline as one sentence, so the title wraps by word instead of stacking per row */}
-              <div
+              {/* One <h2> whose rows are inline text (TITLE_TEXT_FLOW): flex rows read one word per line in innerText and
+                  split the title into several headings. Rows still break from md, and flow as one sentence below it */}
+              <h2
                 className={twMerge(
-                  "flex flex-col items-center justify-center gap-2 lg:gap-4 max-md:text-center",
-                  MOBILE_TITLE_FLOW.HEADING,
+                  "reveal-text-animation font-instrument-sans font-bold tracking-tight text-(--text-main-color)",
+                  TITLE_TEXT_FLOW.HEADING,
+                  COMMON_SECTION_TITLE_FONT_SIZE,
+                  headingSize === "COMPACT" && COMPACT_SECTION_HEADING_CLASS,
                 )}>
                 {data?.header?.title?.map((text, index) => (
                   <Fragment key={index}>
-                    <h2
-                      className={twMerge(
-                        "reveal-text-animation font-instrument-sans text-center font-bold tracking-tight text-(--text-main-color) flex flex-row items-center justify-center gap-2.5 lg:gap-4",
-                        COMMON_SECTION_TITLE_FONT_SIZE,
-                        MOBILE_TITLE_FLOW.ROW,
-                        headingSize === "COMPACT" && COMPACT_SECTION_HEADING_CLASS,
-                      )}>
+                    <span className={TITLE_TEXT_FLOW.ROW}>
                       {text?.map((word, wordIndex) => (
                         <Fragment key={wordIndex}>
                           <span
                             className={twMerge(
-                              `${word?.variant === "italic" ? "font-playfair-display italic font-semibold text-(--cta-button-background)!" : ""}`,
-                              word?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
+                              word?.variant === "italic" &&
+                                "font-playfair-display italic font-semibold text-(--cta-button-background)!",
+                              word?.variant === "italic" && TITLE_TEXT_FLOW.ITALIC_SPACE,
                               word?.classNames,
                             )}>
                             {word?.text.trim()}
                           </span>{" "}
                         </Fragment>
                       ))}
-                    </h2>{" "}
+                    </span>{" "}
                   </Fragment>
                 ))}
-              </div>
+              </h2>
 
               {data?.header?.description?.map((text, index) => (
                 <p
