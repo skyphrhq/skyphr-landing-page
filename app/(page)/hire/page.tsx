@@ -70,6 +70,7 @@ function HireHubPage() {
                       <Link
                         key={link.id}
                         href={link.href}
+                        title={/^hire\b/i.test(link.label) ? link.label : `Hire ${link.label}`}
                         className={twMerge(
                           "group flex flex-col justify-between border border-(--border-color) bg-(--about-us-card-bg) p-6 transition-colors duration-200 hover:border-(--cta-button-background)",
                           COMMON_BORDER_RADIUS,

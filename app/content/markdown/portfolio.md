@@ -15,7 +15,15 @@ Discover how we design and develop AI-powered solutions, SaaS applications, and 
 
 Categories: AI & Machine Learning, SaaS & Web Applications, Custom Software, Web & Mobile Applications, Automation & AI Agents.
 
-### [Glimps – AI Event Photo Matching Platform](/portfolio/glimps-ai-event-photo-delivery)
+### [CareSlot – Healthcare Doctor Appointment Booking App](/portfolio/healthcare-doctor-appointment-booking-app)
+
+**Category:** Web & Mobile Applications
+
+A healthcare mobile app for iOS and Android with real-time doctor appointment booking, medical records and doctor-patient messaging.
+
+Technologies: React Native, Expo, Node.js, PostgreSQL, Socket.IO
+
+### [AI-Powered Event Photo Matching Platform](/portfolio/ai-event-photo-matching-platform)
 
 **Category:** AI & Machine Learning
 

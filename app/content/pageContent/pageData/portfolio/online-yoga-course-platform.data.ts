@@ -59,7 +59,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "Skyphr designed and developed a custom online yoga course platform for Kratika Saraswat, transforming her independent teaching business into a complete digital learning experience. The platform combines online course sales, protected video streaming, downloadable PDF programs, automated Razorpay payments, and student management in one scalable product.",
+            text: "Skyphr designed and developed a custom online yoga course platform for Kratika Saraswat, transforming her independent teaching business into a complete digital learning experience. Built as a custom LMS for wellness creators, it combines online course sales, protected video course hosting, downloadable PDF programs, automated Razorpay payments, and student management in one scalable product.",
           },
         ],
       ],
@@ -77,7 +77,8 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
         { label: "Industry", value: "Wellness & E-Learning" },
         { label: "Services", value: "UI/UX Design, Web Development, LMS Development" },
         { label: "Platform", value: "Web, Mobile Web" },
-        { label: "Technology", value: "Next.js, Node.js, React, PostgreSQL" },
+        { label: "Technology", value: "Next.js, React, Node.js, Express.js, PostgreSQL, Prisma ORM, Vite" },
+        { label: "Integrations", value: "Razorpay, Cloudflare Stream, Cloudinary" },
       ],
     },
   },
@@ -110,7 +111,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Protect Premium Content",
         description:
-          "Prevent unauthorized sharing of paid yoga lessons through secure video streaming, signed playback URLs, and verified student access, ensuring that premium learning content remains available to enrolled students.",
+          "Prevent unauthorized sharing of paid yoga lessons by limiting playback to verified, enrolled students, so premium learning content stays behind the paywall instead of circulating as public video links.",
       },
       {
         title: "Improve Student Engagement",
@@ -120,7 +121,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Simplify Course Management",
         description:
-          "Provide the instructor with a dedicated administration dashboard to create courses, organize lessons, upload videos, manage PDF programs, update affiliate products, and monitor student enrolments independently.",
+          "Provide the instructor with a dedicated administration dashboard to create courses, organize lessons, upload videos, manage PDF programs, update affiliate products, and monitor student enrollments independently.",
       },
       {
         title: "Build for Future Growth",
@@ -190,7 +191,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "We developed a connected e-learning ecosystem with dedicated modules for course discovery, student management, digital product sales, and protected content delivery, creating a consistent learning experience across desktop and mobile devices.",
+            text: "We developed an online course platform with Razorpay checkout, protected lessons, digital product sales, and student management, organized into dedicated modules that keep the learning experience consistent across desktop and mobile devices.",
           },
         ],
       ],
@@ -275,7 +276,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Protected Delivery",
         description:
-          "Cloudflare Stream delivers adaptive-bitrate HLS video through signed, time-limited playback tokens. Cloudinary manages media assets, while automated emails handle account verification and purchase receipts.",
+          "Lesson videos are hosted on Cloudflare Stream and played back through access-checked sessions issued by the backend. Cloudinary manages media assets, while automated emails handle account verification and purchase receipts.",
       },
       {
         title: "Student Experience",
@@ -298,6 +299,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
         "Cloudflare Stream",
         "Cloudinary",
         "Tailwind CSS",
+        "Vite",
       ],
     },
   },
@@ -334,7 +336,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Protected Content Delivery",
         description:
-          "Signed Cloudflare Stream HLS playback tokens help protect paid video lessons from unauthorized access and link sharing, ensuring that course content is delivered through verified student sessions.",
+          "Paid lessons play only inside verified student sessions, and a copied playback link expires instead of working indefinitely, keeping the course library available to paying students.",
       },
       {
         title: "Independent Management",
@@ -367,7 +369,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "We engineered a connected security architecture that verifies purchases, validates student enrolments, and controls access to paid video content. This ensures that payment processing and protected video streaming work together throughout the online learning experience.",
+            text: "We engineered a connected security architecture that verifies purchases, validates student enrollments, and controls access to paid video content, so payment processing and lesson playback work together throughout the online learning experience.",
           },
         ],
       ],
@@ -394,7 +396,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Signed HLS Streaming",
         description:
-          "Cloudflare Stream delivers adaptive-bitrate video through signed, time-limited playback tokens generated after enrollment verification, reducing the risk of unauthorized video access and shared playback links.",
+          "Cloudflare Stream delivers adaptive-bitrate HLS video through signed, time-limited playback tokens that the backend generates only after enrollment verification, providing anti-piracy HLS streaming without exposing permanent video URLs.",
         icon: createElement(LuCirclePlay),
       },
       {
@@ -420,9 +422,11 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       ],
       description: [
         [
-          {
-            text: "We approached Kratika Yoga as a complete digital product, focusing on student experience, course monetization, backend reliability, and secure content delivery. Every development stage contributed to building a scalable custom e-learning platform.",
-          },
+          { text: "We approached Kratika Yoga as a complete digital product, focusing on student experience, course monetization, backend reliability, and secure content delivery. Every stage drew on Skyphr's " },
+          { text: "web application development", href: "/services#application" },
+          { text: " and " },
+          { text: "custom software development", href: "/services#software" },
+          { text: " services to build a scalable custom e-learning platform." },
         ],
       ],
     },
@@ -473,9 +477,11 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       ],
       description: [
         [
-          {
-            text: "The platform combines modern frontend and backend technologies with dedicated payment and media infrastructure. This architecture supports course management, student authentication, digital purchases, and protected video delivery.",
-          },
+          { text: "The platform combines modern frontend and backend technologies with dedicated payment and media infrastructure, supporting course management, student authentication, digital purchases, and secure lesson playback. Teams planning a similar build can " },
+          { text: "hire Next.js developers", href: "/hire/hire-nextjs-developers" },
+          { text: " or " },
+          { text: "Node.js developers", href: "/hire/hire-nodejs-developers" },
+          { text: " from Skyphr." },
         ],
       ],
     },
@@ -501,7 +507,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Video Infrastructure",
         description:
-          "Cloudflare Stream provides protected adaptive-bitrate HLS video delivery through signed playback tokens, helping secure premium course content and control student access.",
+          "Cloudflare Stream handles video uploads, encoding, and adaptive-bitrate delivery, giving the platform protected video course hosting without running its own media servers.",
         icon: createElement(LuClapperboard),
       },
       {
@@ -527,9 +533,9 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       ],
       description: [
         [
-          {
-            text: "Kratika Yoga now operates through a brand-owned online learning platform that brings marketing, course sales, content delivery, and student management into one connected digital product.",
-          },
+          { text: "Kratika Yoga now operates through a brand-owned online learning platform that brings marketing, course sales, content delivery, and student management into one connected digital product. See more products like it in the " },
+          { text: "Skyphr portfolio", href: "/portfolio" },
+          { text: "." },
         ],
       ],
     },
@@ -542,7 +548,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Centralized Course Management",
         description:
-          "Video courses, downloadable PDF programs, student enrolments, and affiliate recommendations are managed through a dedicated instructor administration dashboard.",
+          "Video courses, downloadable PDF programs, student enrollments, and affiliate recommendations are managed through a dedicated instructor administration dashboard.",
       },
       {
         title: "Automated Course Delivery",
@@ -552,7 +558,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       {
         title: "Protected Learning Content",
         description:
-          "Signed HLS video streaming provides controlled access to paid yoga lessons, helping protect the instructor's digital content from unauthorized sharing.",
+          "Premium yoga lessons stay available to paying students only, helping protect the instructor's digital content from unauthorized sharing and resale.",
       },
       {
         title: "Expandable Digital Products",
@@ -594,7 +600,7 @@ export const ONLINE_YOGA_COURSE_PLATFORM_CASE_STUDY_PAGE_DATA: CaseStudyPageData
       description: [
         [
           {
-            text: "Launch your online learning business with a custom e-learning platform designed around your courses, students, and business model. Skyphr builds scalable online course websites with secure payments, protected video streaming, custom LMS functionality, and powerful administration dashboards.",
+            text: "Launch your online learning business with a custom e-learning platform designed around your courses, students, and business model. Skyphr builds custom LMS platforms for wellness creators and independent educators, with secure Razorpay payments, anti-piracy HLS streaming, and an admin dashboard you can run yourself.",
           },
         ],
       ],

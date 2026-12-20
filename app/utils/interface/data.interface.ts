@@ -656,16 +656,43 @@ export interface CaseStudyResultsSection {
   cards: CaseStudyCard[];
 }
 
+// One app screen of the "Inside the Product" showcase: copy on the left, the screenshot on the right
+export interface CaseStudyScreen {
+  // Screen name shown above the headline ("Welcome & Onboarding"); the number comes from the array index
+  title: string;
+  headline: string;
+  description: string;
+  // Portrait app screenshot; until it's added the card shows an empty phone frame
+  image?: ImageOptionsInterface;
+}
+
+// "Inside the Product" for app case studies: one row per screen instead of the product card grid
+export interface CaseStudyScreenShowcaseSection {
+  id: string;
+  header: SectionHeader;
+  screens: CaseStudyScreen[];
+}
+
 export interface CaseStudyPageDataInterface {
   metadata: Metadata;
   hero: CaseStudyHeroSection;
   brief: CaseStudyCardSection;
   challenges: CaseStudyCardSection;
-  product: CaseStudyCardSection;
+  // Inside the Product as a card grid; app case studies use `screens` instead
+  product?: CaseStudyCardSection;
+  // Inside the Product as app screens, text left / screenshot right
+  screens?: CaseStudyScreenShowcaseSection;
   architecture: CaseStudyArchitectureSection;
   results: CaseStudyResultsSection;
   // Dark icon cards (Technical Engineering & Security)
   security?: CaseStudyCardSection;
+  // Plain cards right after `security` (Engineering & Scalability)
+  engineering?: CaseStudyCardSection;
+  // Plain cards right after `engineering` (Architecture Decisions & Delivery Outcomes: verified decisions and trade-offs, no
+  // unverified metrics)
+  outcomes?: CaseStudyCardSection;
+  // Use Cases & Industry Deployments: target workflows per industry (never named clients), rendered before impact
+  useCases?: CaseStudyCardSection;
   // Numbered vertical timeline (Development Approach)
   approach?: CaseStudyCardSection;
   // Light icon cards (Technology & Development Expertise)

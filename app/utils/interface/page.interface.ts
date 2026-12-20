@@ -25,6 +25,8 @@ export interface TextChunk {
   text: string;
   variant?: TextVariant;
   classNames?: string;
+  // Description chunks only: renders the chunk as an internal next/link (titles ignore it)
+  href?: string;
 }
 
 // ===============================

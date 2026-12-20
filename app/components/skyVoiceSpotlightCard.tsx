@@ -156,6 +156,7 @@ function SkyVoiceSpotlightCard({ data, className }: SkyVoiceSpotlightCardInterfa
 
             <Link
               href={data.pageLink.href}
+              title={data.pageLink.label}
               className="group/link mt-6 inline-flex items-center gap-2 rounded-full font-instrument-sans text-sm font-semibold text-(--skyai-periwinkle-light) transition-colors duration-200 hover:text-(--root-white-color) focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--skyai-periwinkle-light)">
               {data.pageLink.label}
               <LuArrowRight

@@ -27,7 +27,7 @@ function CaseStudyOutcomeCard({ data, index, className }: CaseStudyOutcomeCardIn
       <h3 className="pt-2 font-instrument-sans text-lg font-semibold leading-snug tracking-tight text-(--text-main-color) md:text-xl">
         {data.title}
       </h3>
-      <p className="font-inter text-sm leading-6 text-(--text-secondary-color)">{data.description}</p>
+      <p className="font-inter text-sm leading-6 text-(--text-secondary-color) md:text-base md:leading-7">{data.description}</p>
       <span
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-linear-to-r from-(--cta-button-background) to-(--bg-blue-shade) transition-transform duration-500 group-hover:scale-x-100"

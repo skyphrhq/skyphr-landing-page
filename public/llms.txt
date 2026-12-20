@@ -58,8 +58,9 @@ For LLMs and AI agents, this file summarizes the public Skyphr website and point
 
 ## Case Studies
 
-- [Glimps – AI Event Photo Matching Platform](https://skyphr.com/portfolio/glimps-ai-event-photo-delivery): AI event photo sharing platform (in development) using AWS Rekognition facial recognition, liveness verification and a serverless AWS architecture.
-- [Sky – AI Voice Calling Agent](https://skyphr.com/portfolio/sky-ai-voice-calling-agent): Skyphr's in-house multi-tenant AI voice agent built with FastAPI, Plivo, VideoSDK and OpenAI that answers inbound calls, qualifies leads and books appointments.
+- [AI-Powered Event Photo Matching Platform](https://skyphr.com/portfolio/ai-event-photo-matching-platform): AI event photo sharing platform using AWS Rekognition facial recognition, liveness verification and a serverless AWS architecture.
+- [CareSlot – Healthcare Doctor Appointment Booking App](https://skyphr.com/portfolio/healthcare-doctor-appointment-booking-app): Healthcare mobile app for iOS and Android with doctor and admin web dashboards, built with React Native, Expo, Node.js, PostgreSQL and Socket.IO for real-time appointment booking, medical records and doctor-patient messaging.
+- [Sky – AI Voice Calling Agent](https://skyphr.com/portfolio/sky-ai-voice-calling-agent): Skyphr's in-house multi-tenant AI voice agent built with FastAPI, Plivo, VideoSDK and OpenAI that answers inbound calls, qualifies leads and books appointments, with inbound call automation workflows for real estate, clinics, field services and B2B agencies.
 - [Online Yoga Course Platform](https://skyphr.com/portfolio/online-yoga-course-platform): Custom e-learning platform for yoga educator Kratika Saraswat with course sales, protected video streaming, Razorpay payments and student management.
 - [SS Consultants UK – Lead Generation Website](https://skyphr.com/portfolio/ss-consultants-uk-cms-website): Next.js and Payload CMS website for a UK heating services company with a multi-step boiler quote form and SMS-verified leads.
 

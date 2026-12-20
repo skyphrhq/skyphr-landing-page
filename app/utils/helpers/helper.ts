@@ -127,8 +127,10 @@ export const GetNodeText = (node: ReactNode): string => {
     return String(node);
   }
 
+  // Joined with no separator, like the rendered text: JSX writes its word spaces as explicit {" "} children, and an extra
+  // space here put a gap before punctuation after a link ("call ." for `call</a>.`), so FAQ JSON-LD didn't match the page
   if (Array.isArray(node)) {
-    return node.map(GetNodeText).join(" ");
+    return node.map(GetNodeText).join("");
   }
 
   if (isValidElement<{ children?: ReactNode }>(node)) {
