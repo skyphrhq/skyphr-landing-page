@@ -170,23 +170,89 @@
   display: none;
 }
 
-/* ===== Above-the-fold hero reveal (GSAP: HERO_REVEAL_ANIMATION) =====
- * Start states live in CSS so the server HTML paints in its final layout with no flash before hydration;
- * GSAP then tweens them to opacity 1 / y 0. Only opacity/transform (compositor-only, no blur).
- * `.skyphr-hero-rise` keeps full opacity: use it on the LCP element (the hero <h1> rows) so LCP isn't delayed.
+/* ===== Above-the-fold hero entrance (pure CSS) =====
+ * Runs from the first paint, so it never waits for JS or hydration and can't delay LCP.
+ * Only opacity/transform (compositor-only, no blur). Stagger with `.skyphr-hero-delay-N` (HERO_REVEAL_DELAY_CLASS).
+ * `.skyphr-hero-rise` never hides its element: use it on the large text blocks (title rows, description) that can be
+ * the LCP element on mobile. `.skyphr-hero-fade` is for the rest (pills, CTAs, images, cards).
  */
+@keyframes skyphr-hero-rise {
+  from {
+    transform: translate3d(0, 24px, 0);
+  }
+}
+@keyframes skyphr-hero-fade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+}
+@keyframes skyphr-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.skyphr-hero-rise,
+.skyphr-hero-fade {
+  animation-duration: 800ms;
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: both;
+}
 .skyphr-hero-rise {
-  transform: translate3d(0, 24px, 0);
+  animation-name: skyphr-hero-rise;
 }
 .skyphr-hero-fade {
-  opacity: 0;
-  transform: translate3d(0, 24px, 0);
+  animation-name: skyphr-hero-fade;
+}
+.skyphr-hero-delay-1 {
+  animation-delay: 70ms;
+}
+.skyphr-hero-delay-2 {
+  animation-delay: 140ms;
+}
+.skyphr-hero-delay-3 {
+  animation-delay: 210ms;
+}
+.skyphr-hero-delay-4 {
+  animation-delay: 280ms;
+}
+.skyphr-hero-delay-5 {
+  animation-delay: 350ms;
+}
+.skyphr-hero-delay-6 {
+  animation-delay: 420ms;
 }
 @media (prefers-reduced-motion: reduce) {
-  .skyphr-hero-rise,
+  /* Gentler, not zero: no movement, the faded pieces still fade in */
+  .skyphr-hero-rise {
+    animation: none;
+  }
   .skyphr-hero-fade {
-    opacity: 1;
-    transform: none;
+    animation-name: skyphr-fade-in;
+    animation-duration: 400ms;
+  }
+}
+
+/* ===== Cookie consent banner: slides up from the bottom edge, Sonner-style (400ms ease) =====
+ * Rendered in the server HTML, so it paints with the page instead of appearing late after hydration (LCP).
+ * The inline script in app/layout.tsx marks <html data-skyphr-consent> before paint when a choice is already saved,
+ * which hides the server-rendered copy so returning visitors never see it flash.
+ */
+@keyframes skyphr-cookie-banner-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 100%, 0);
+  }
+}
+.skyphr-cookie-banner {
+  animation: skyphr-cookie-banner-in 400ms ease both;
+}
+html[data-skyphr-consent] .skyphr-cookie-banner[data-consent-pending] {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skyphr-cookie-banner {
+    animation-name: skyphr-fade-in;
   }
 }
 

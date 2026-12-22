@@ -1,32 +1,26 @@
-import { CreateScrollTrigger } from "@/app/utils/helpers/helper";
+import { CreateScrollTrigger, PrefersReducedMotion } from "@/app/utils/helpers/helper";
 import { ANIMATION_DIRECTION } from "@/app/utils/interface/common.interface";
 
+// Scroll reveal: opacity + a short rise only. No `filter: blur()`: it repaints every frame and is the
+// expensive part of a reveal, especially on mobile while Lenis is scrolling.
 export const COMMON_REVEL_ANIMATION: { FROM: gsap.TweenVars; TO: gsap.TweenVars } = {
   FROM: {
-    y: 50,
+    y: 24,
     opacity: 0,
-    filter: "blur(3px)",
   },
   TO: {
     y: 0,
     opacity: 1,
-    filter: "blur(0px)",
-    // A leftover `filter` makes iOS Safari clip text to its box, cutting off slanted italic glyphs
-    clearProps: "filter",
-    duration: 1,
+    duration: 0.6,
     ease: "power3.out",
     stagger: 0.1,
   },
 };
 
-// Above-the-fold hero: start states are the `.skyphr-hero-rise` / `.skyphr-hero-fade` classes, so GSAP only tweens to the end state
-export const HERO_REVEAL_ANIMATION: gsap.TweenVars = {
-  y: 0,
-  opacity: 1,
-  duration: 0.8,
-  ease: "power3.out",
-  stagger: 0.1,
-};
+// Above-the-fold hero entrance runs in CSS (`.skyphr-hero-rise` / `.skyphr-hero-fade` in app/styles/animation.css), so it
+// starts on first paint instead of after hydration. This picks the stagger step (70ms each, capped at 6) in reading order.
+export const HERO_REVEAL_DELAY_CLASS = (order: number) =>
+  order > 0 ? `skyphr-hero-delay-${Math.min(Math.round(order), 6)}` : "";
 
 export const COMMON_SCROLL_TRIGGER_ANIMATION = ({
   trigger,
@@ -41,20 +35,14 @@ export const COMMON_SCROLL_TRIGGER_ANIMATION = ({
   markers?: boolean;
   stagger?: number;
 }): { FROM: gsap.TweenVars; TO: gsap.TweenVars } => {
+  const reduceMotion = typeof window !== "undefined" && PrefersReducedMotion();
+
   return {
-    FROM: {
-      y: 50,
-      opacity: 0,
-      filter: "blur(3px)",
-    },
+    // Reduced motion: a gentle fade, no movement
+    FROM: reduceMotion ? { opacity: 0 } : { ...COMMON_REVEL_ANIMATION.FROM },
     TO: {
-      y: 0,
-      opacity: 1,
-      filter: "blur(0px)",
-      // A leftover `filter` makes iOS Safari clip text to its box, cutting off slanted italic glyphs
-      clearProps: "filter",
-      duration: 1,
-      ease: "power3.out",
+      ...COMMON_REVEL_ANIMATION.TO,
+      ...(reduceMotion && { duration: 0.3 }),
       stagger: stagger || 0.1,
       scrollTrigger: CreateScrollTrigger({
         trigger: trigger,

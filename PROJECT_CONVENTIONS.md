@@ -217,9 +217,11 @@ Naming rule for new tokens: kebab-case, **role-based** (`--text-*-color`, `--*-b
 | Card radius | `COMMON_BORDER_RADIUS` in `common.constant.ts` | `"rounded-lg md:rounded-xl lg:rounded-2xl"` |
 | Buttons | `GET_BUTTON_STYLE(btnStyle, theme)` in `common.constant.ts`, used by `CTAButton` | `CTA_PRIMARY`, `CTA_SECONDARY` × `LIGHT` / `DARK` |
 | SkyAI card base | `SKYAI_SERVICE_CARD_BASE` in `common.constant.ts` | Shared class string for SkyAI service cards |
-| Scroll reveal | `COMMON_SCROLL_TRIGGER_ANIMATION` / `COMMON_REVEL_ANIMATION` in `animation.constant.ts` | y 50 → 0, blur 10px → 0, 1s `power3.out`, stagger 0.1 |
-| Above-the-fold hero reveal | `HERO_REVEAL_ANIMATION` in `animation.constant.ts` + start-state classes `.skyphr-hero-rise` / `.skyphr-hero-fade` in `app/styles/animation.css` | GSAP `to()` only (no `from`/`fromTo`, so there's no flash on hydration), opacity + y only, no blur. The LCP element (the hero `<h1>` rows) gets `.skyphr-hero-rise`, which never hides it; everything else gets `.skyphr-hero-fade` |
-| Spacing / shadow / radius / transition vars | none | There are **no** spacing, shadow, radius or transition CSS variables. Use Tailwind's scale; transitions are `duration-200` / `duration-300` in utilities and `0.2s ease` in CSS |
+| Scroll reveal | `COMMON_SCROLL_TRIGGER_ANIMATION` / `COMMON_REVEL_ANIMATION` in `animation.constant.ts` | y 24 → 0 + opacity, 0.6s `power3.out`, stagger 0.1. **No `filter: blur()`** (repaints every frame). Reduced motion: opacity only, 0.3s |
+| Above-the-fold hero reveal | CSS classes `.skyphr-hero-rise` / `.skyphr-hero-fade` in `app/styles/animation.css` + `HERO_REVEAL_DELAY_CLASS(order)` in `animation.constant.ts` for the stagger (70ms steps) | **Pure CSS, no GSAP**: it runs from first paint, so it never waits for hydration and can't delay LCP. 800ms `var(--ease-out)`, opacity + y only. Large text blocks that can be the mobile LCP element (title rows **and** description) get `.skyphr-hero-rise`, which never hides them; pills, CTAs, images and cards get `.skyphr-hero-fade`. Heroes need no `"use client"` for this |
+| Easing | `:root` in `globals.css` | `--ease-out: cubic-bezier(0.23, 1, 0.32, 1)` (entrances, exits, hover fills, press), `--ease-in-out: cubic-bezier(0.77, 0, 0.175, 1)` (on-screen morphs/rotations). Use as `ease-(--ease-out)` in Tailwind, `var(--ease-out)` in CSS. Never `ease-in` on UI |
+| Press feedback | Tailwind on the element | `active:scale-[0.97]` with `transition-[scale] duration-160 ease-(--ease-out)` (built into `GET_BUTTON_STYLE`, `CtaServiceButton`). Never `scale-x` alone (stretches text) |
+| Spacing / shadow / radius vars | none | There are **no** spacing, shadow or radius CSS variables. Use Tailwind's scale; durations are `duration-200` / `duration-300` in utilities and `0.2s ease` in CSS |
 
 ### 3.4 How to consume tokens
 
@@ -550,6 +552,8 @@ Pages are thin: they only read a data object, render sections conditionally (`DA
 - Use `next/image` with `alt` + `title` for every image; `.webp` in `app/assets/`.
 - Give every link (`Link`, `<a>`) a `title`, usually its visible label (SEO audits flag links without one). `CTAButton` and `CtaServiceButton` set it from the label; blog rich-text links get theirs from `SanitizeRichText`.
 - Use `twMerge` to combine class strings.
+- Name the properties you transition (`transition-[translate,box-shadow]`, `transition-colors`, `transition-opacity`); never `transition-all`. Animate `transform`/`opacity` (or `clip-path` for fills/wipes), never `width`/`min-width`/`height`/`left`/`top`.
+- Keep above-the-fold content visible without JS: hero entrances use the CSS hero classes, and the cookie banner is rendered in the server HTML (hidden before paint by the inline script in `app/layout.tsx` when consent is saved).
 - Add `aria-hidden="true"` to decorative elements and `sr-only` text where meaning is only visual (existing pattern in SkyAI components).
 - Respect `prefers-reduced-motion` for new CSS animations (as `globals.css` does for the SkyAI pill).
 - Write conventional commits (`feat(sky-ai): add voice agent card`).

@@ -47,7 +47,7 @@ function ContactFormSuccessModal({ isOpen, onClose }: ContactFormSuccessModalPro
       data-lenis-prevent-touch
       data-lenis-prevent-wheel
       className={twMerge(
-        "fixed inset-0 z-500000 flex items-start justify-center overflow-y-auto overscroll-contain bg-(--root-black-color)/70 px-4 py-6 sm:items-center transition-all",
+        "fixed inset-0 z-500000 flex items-start justify-center overflow-y-auto overscroll-contain bg-(--root-black-color)/70 px-4 py-6 sm:items-center transition-[opacity,visibility] duration-200 ease-(--ease-out)",
         isMounted ? "visible pointer-events-auto opacity-100" : "pointer-events-none opacity-0 invisible",
       )}
       role="dialog">
@@ -64,9 +64,9 @@ function ContactFormSuccessModal({ isOpen, onClose }: ContactFormSuccessModalPro
         data-lenis-prevent-touch
         data-lenis-prevent-wheel
         className={twMerge(
-          "relative z-10 my-auto w-full max-w-200 shrink-0 transform-gpu overflow-y-auto rounded-2xl border border-(--border-color) bg-(--root-white-color) text-(--text-main-color) shadow-xl md:max-h-[calc(100dvh-48px)] transition-all delay-200",
+          "relative z-10 my-auto w-full max-w-200 shrink-0 transform-gpu overflow-y-auto rounded-2xl border border-(--border-color) bg-(--root-white-color) text-(--text-main-color) shadow-xl md:max-h-[calc(100dvh-48px)] transition-[opacity,scale,visibility] duration-300 ease-(--ease-out)",
           isMounted
-            ? "visible pointer-events-auto opacity-100 scale-100"
+            ? "visible pointer-events-auto opacity-100 scale-100 delay-75"
             : "pointer-events-none opacity-0 invisible scale-95",
           COMMON_BORDER_RADIUS,
         )}>
@@ -75,7 +75,7 @@ function ContactFormSuccessModal({ isOpen, onClose }: ContactFormSuccessModalPro
           aria-label="Close thank you popup"
           title="Close thank you popup"
           onClick={handleClose}
-          className="absolute right-4 top-4 z-30 flex size-10 items-center justify-center rounded-full border border-(--border-color) bg-(--root-white-color) text-(--text-main-color) transition-all hover:bg-(--root-black-color) hover:text-(--text-white-color)">
+          className="absolute right-4 top-4 z-30 flex size-10 items-center justify-center rounded-full border border-(--border-color) bg-(--root-white-color) text-(--text-main-color) transition-colors duration-200 hover:bg-(--root-black-color) hover:text-(--text-white-color)">
           <FiX className="size-5" aria-hidden="true" />
         </button>
 

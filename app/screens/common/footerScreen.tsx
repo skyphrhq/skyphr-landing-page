@@ -160,7 +160,7 @@ function FooterScreen() {
                     rel="noopener noreferrer"
                     aria-label={label}
                     title={label}
-                    className="group w-11 h-11 flex items-center justify-center rounded-full border border-white/20 text-(--root-white-color) hover:border-(--root-white-color) hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(255,255,255,0.12)] transition-all duration-300">
+                    className="group w-11 h-11 flex items-center justify-center rounded-full border border-white/20 text-(--root-white-color) hover:border-(--root-white-color) hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(255,255,255,0.12)] transition-[translate,border-color,box-shadow] duration-300 ease-(--ease-out)">
                     <Icon className="text-xl transition-transform duration-300 group-hover:scale-110" />
                   </Link>
                 ))}

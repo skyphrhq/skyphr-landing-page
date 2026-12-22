@@ -1,25 +1,18 @@
-"use client";
 import CTAButton from "@/app/components/common/ctaButton";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
 import TrustedPill from "@/app/components/trustedPill";
-import { gsap } from "@/app/lib/gsap";
-import { HERO_REVEAL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { HERO_REVEAL_DELAY_CLASS } from "@/app/utils/constants/animation.constant";
 import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { HeroSectionElementInterface } from "@/app/utils/interface/section.interface";
-import { useGSAP } from "@gsap/react";
-import { Fragment, useRef } from "react";
+import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
 
 function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
-  const animationContainer = useRef(null);
-  // The <h1> rows are the LCP element: they only rise (`.skyphr-hero-rise`, never hidden); the rest fades in (`.skyphr-hero-fade`)
-  useGSAP(
-    () => {
-      const elements = gsap.utils.toArray(".skyphr-hero-rise, .skyphr-hero-fade");
-      gsap.to(elements, HERO_REVEAL_ANIMATION);
-    },
-    { scope: animationContainer },
-  );
+  // CSS entrance from first paint (no JS). The <h1> rows and the description can be the LCP element on mobile, so they
+  // only rise (`.skyphr-hero-rise`, never hidden); the pill and CTAs fade in. Staggered in reading order.
+  const pillOffset = data?.trustedBy && data?.trustedBy?.length > 0 ? 1 : 0;
+  const descriptionOrder = pillOffset + (data?.header?.title?.length ?? 0);
+  const ctaOrder = descriptionOrder + (data?.header?.description?.length ?? 0);
 
   return (
     <div
@@ -28,9 +21,7 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
         classNames,
       )}>
       <HeroBgAbstract />
-      <div
-        ref={animationContainer}
-        className="w-ful h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center">
+      <div className="w-ful h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center">
         {data?.trustedBy && data?.trustedBy?.length > 0 && <TrustedPill className="skyphr-hero-fade mb-10 xl:mb-14" />}
         <div className="flex flex-col items-center justify-center gap-2">
           <h1 className={twMerge("flex flex-col items-center justify-center gap-2 max-md:text-center", MOBILE_TITLE_FLOW.HEADING)}>
@@ -38,7 +29,9 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
               <Fragment key={rowIndex}>
                 <span
                   className={twMerge(
-                    "skyphr-hero-rise font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)",
+                    "skyphr-hero-rise",
+                    HERO_REVEAL_DELAY_CLASS(pillOffset + rowIndex),
+                    "font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)",
                     MOBILE_TITLE_FLOW.ROW,
                   )}>
                   {titleRow?.map((chunk, index) => {
@@ -61,10 +54,13 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
             ))}
           </h1>
         </div>
-        <div ref={animationContainer} className="w-full flex flex-col items-start justify-start gap-5">
+        <div className="w-full flex flex-col items-start justify-start gap-5">
           {data?.header?.description?.map((description, index) => (
             <p
-              className="skyphr-hero-fade font-instrument-sans text-base lg:text-lg max-w-3xl font-medium text-pretty text-center pt-5 text-(--text-main-color) mx-auto"
+              className={twMerge(
+                "skyphr-hero-rise font-instrument-sans text-base lg:text-lg max-w-3xl font-medium text-pretty text-center pt-5 text-(--text-main-color) mx-auto",
+                HERO_REVEAL_DELAY_CLASS(descriptionOrder + index),
+              )}
               key={index}>
               {description?.map((chunk, chunkIndex) => {
                 return (
@@ -79,7 +75,6 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
 
         {data?.ctas && (
           <div
-            ref={animationContainer}
             className="w-full flex flex-col xs:flex-row items-center justify-center gap-6 max-w-62  xs:max-w-xl mx-auto pt-10 @container">
             {data?.ctas?.map((button, index) => (
               <CTAButton
@@ -88,6 +83,7 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
                 className={twMerge(
                   button?.classNames,
                   "skyphr-hero-fade w-full @max-xs:max-w-62! @max-xs:min-w-62! xs:w-fit",
+                  HERO_REVEAL_DELAY_CLASS(ctaOrder + index),
                 )}
                 href={button.href as string}
                 target={button.target as "_blank" | "_self" | "_parent" | "_top"}

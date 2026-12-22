@@ -7,19 +7,19 @@ export const GET_BUTTON_STYLE = (btnStyle: "CTA_PRIMARY" | "CTA_SECONDARY", them
     case "CTA_PRIMARY":
       return {
         parentWrapper:
-          "px-6 min-w-[270px] min-h-[45px] py-2.5 bg-(--cta-button-background) text-(--root-white-color) font-instrument-sans text-sm sm:text-base rounded-full border-0 outline-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) font-semibold flex items-center justify-between gap-4 group/btn overflow-hidden relative cursor-pointer ring-[1px] ring-(--cta-button-background) pr-13",
-        childrenWrapper: "group-hover/btn:translate-x-8 transition-all duration-300",
+          "px-6 min-w-[270px] min-h-[45px] py-2.5 bg-(--cta-button-background) text-(--root-white-color) font-instrument-sans text-sm sm:text-base rounded-full border-0 outline-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) font-semibold flex items-center justify-between gap-4 group/btn overflow-hidden relative cursor-pointer ring-[1px] ring-(--cta-button-background) pr-13 transition-[scale] duration-160 ease-(--ease-out) active:scale-[0.97]",
+        childrenWrapper: "group-hover/btn:translate-x-8 transition-[translate] duration-300 ease-(--ease-out)",
       };
     case "CTA_SECONDARY":
       return {
         parentWrapper: twMerge(
-          "px-6 min-w-[170px] py-2.5 min-h-[45px] font-instrument-sans text-sm sm:text-base rounded-full border-0 outline-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) font-semibold group/btn overflow-hidden relative cursor-pointer flex items-center justify-between gap-6 pr-10",
+          "px-6 min-w-[170px] py-2.5 min-h-[45px] font-instrument-sans text-sm sm:text-base rounded-full border-0 outline-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) font-semibold group/btn overflow-hidden relative cursor-pointer flex items-center justify-between gap-6 pr-10 transition-[scale] duration-160 ease-(--ease-out) active:scale-[0.97]",
           theme === "DARK"
             ? "bg-(--root-black-color) text-(--root-white-color)"
             : "bg-(--root-white-color) text-(--root-black-color)",
         ),
         childrenWrapper: twMerge(
-          "relative z-10  transition-all duration-300 w-fit-content",
+          "relative z-10 transition-colors duration-300 w-fit-content",
           theme === "DARK" ? "group-hover/btn:text-(--root-black-color)" : "group-hover/btn:text-(--root-white-color)",
         ),
       };

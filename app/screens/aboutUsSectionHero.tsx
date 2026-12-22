@@ -1,25 +1,15 @@
-"use client";
-
 import CTAButton from "@/app/components/common/ctaButton";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
-import { gsap } from "@/app/lib/gsap";
-import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { HERO_REVEAL_DELAY_CLASS } from "@/app/utils/constants/animation.constant";
 import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { AboutUsHeroSectionInterface } from "@/app/utils/interface/section.interface";
-import { useGSAP } from "@gsap/react";
-import { Fragment, useRef } from "react";
+import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
 
 function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterface) {
-  const animationContainer = useRef<HTMLDivElement>(null);
-
-  useGSAP(
-    () => {
-      const elements = gsap.utils.toArray<HTMLElement>(".reveal-animation");
-      gsap.fromTo(elements, COMMON_REVEL_ANIMATION.FROM, COMMON_REVEL_ANIMATION.TO);
-    },
-    { scope: animationContainer },
-  );
+  // CSS entrance from first paint (no JS): title rows and description only rise (never hidden, LCP-safe); CTAs fade in
+  const descriptionOrder = data?.header?.title?.length ?? 0;
+  const ctaOrder = descriptionOrder + (data?.header?.description?.length ?? 0);
 
   return (
     <div
@@ -30,16 +20,15 @@ function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterfac
       <HeroBgAbstract />
 
       <div className="skyphr-container">
-        <div
-          ref={animationContainer}
-          className="w-full h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center text-center">
+        <div className="w-full h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center text-center">
           {/* One <h1> per page: title rows are block spans inside it, not separate <h1>s */}
           <h1 className={twMerge("flex flex-col items-center justify-center gap-1.5", MOBILE_TITLE_FLOW.HEADING)}>
             {data?.header?.title?.map((text, index) => (
               <Fragment key={index}>
                 <span
                   className={twMerge(
-                    "block reveal-animation font-instrument-sans text-4xl sm:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-[-0.025em] leading-[1.06] text-(--text-main-color)",
+                    "block skyphr-hero-rise font-instrument-sans text-4xl sm:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-[-0.025em] leading-[1.06] text-(--text-main-color)",
+                    HERO_REVEAL_DELAY_CLASS(index),
                     MOBILE_TITLE_FLOW.ROW,
                   )}>
                   {text?.map((word, wordIndex) => (
@@ -62,7 +51,10 @@ function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterfac
             {data?.header?.description?.map((text, index) => (
               <p
                 key={index}
-                className="reveal-animation font-instrument-sans text-base lg:text-lg max-w-2xl font-medium leading-[1.65] text-pretty text-(--text-secondary-color)">
+                className={twMerge(
+                  "skyphr-hero-rise font-instrument-sans text-base lg:text-lg max-w-2xl font-medium leading-[1.65] text-pretty text-(--text-secondary-color)",
+                  HERO_REVEAL_DELAY_CLASS(descriptionOrder + index),
+                )}>
                 {text?.map((word, wordIndex) => (
                   <span key={wordIndex} className={twMerge("block", word?.classNames)}>
                     {word?.text}
@@ -72,7 +64,11 @@ function AboutUsSectionHeroElem({ data, classNames }: AboutUsHeroSectionInterfac
             ))}
           </div>
 
-          <div className="reveal-animation pt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <div
+            className={twMerge(
+              "skyphr-hero-fade pt-8 flex flex-wrap items-center justify-center gap-3.5",
+              HERO_REVEAL_DELAY_CLASS(ctaOrder),
+            )}>
             <CTAButton btnStyle="CTA_PRIMARY" href="/contact" className="w-full xs:w-fit">
               Start a Project
             </CTAButton>

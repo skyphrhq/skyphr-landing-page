@@ -1,36 +1,29 @@
-"use client";
 import CTAButton from "@/app/components/common/ctaButton";
 import HeroVideo from "@/app/components/common/heroVideo";
-import { gsap } from "@/app/lib/gsap";
-import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { HERO_REVEAL_DELAY_CLASS } from "@/app/utils/constants/animation.constant";
 import { COMMON_BORDER_RADIUS } from "@/app/utils/constants/common.constant";
 import { ServicesSectionHeroInterface } from "@/app/utils/interface/section.interface";
-import { useGSAP } from "@gsap/react";
 import Image from "next/image";
-import { Fragment, useRef } from "react";
+import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
 
 function ServicesSectionHero({ data, classNames }: ServicesSectionHeroInterface) {
-  const animationContainer = useRef(null);
-  useGSAP(
-    () => {
-      const elements = gsap.utils.toArray(".reveal-animation");
-      gsap.fromTo(elements, COMMON_REVEL_ANIMATION.FROM, COMMON_REVEL_ANIMATION.TO);
-    },
-    { scope: animationContainer },
-  );
+  // CSS entrance from first paint (no JS): title rows and description only rise (never hidden, LCP-safe); CTAs fade in
+  const descriptionOrder = data?.header?.title?.length ?? 0;
+  const ctaOrder = descriptionOrder + (data?.header?.description?.length ?? 0);
   return (
     <div className={twMerge("w-full h-fit relative overflow-hidden pt-28 pb-10 px-4 xl:pt-40 xl:pb-22", classNames)}>
       <div className="skyphr-container px-0!">
-        <div
-          ref={animationContainer}
-          className="w-ful h-full relative z-20 flex flex-col gap-10 xl:gap-20 md:flex-row items-center justify-center">
+        <div className="w-ful h-full relative z-20 flex flex-col gap-10 xl:gap-20 md:flex-row items-center justify-center">
           <div className="w-full md:w-1/2">
             {/* All title rows sit in one heading so crawlers read the full title, not one heading per row */}
             <h1 className="flex flex-col items-start justify-start gap-2">
               {data?.header?.title?.map((titleRow, rowIndex) => (
                 <span
-                  className="font-instrument-sans text-start text-4xl lg:text-[42px] 2xl:text-[54px] font-bold tracking-tight text-(--text-main-color) flex flex-wrap items-start justify-start gap-2 lg:gap-2.5 xl:gap-4"
+                  className={twMerge(
+                    "skyphr-hero-rise font-instrument-sans text-start text-4xl lg:text-[42px] 2xl:text-[54px] font-bold tracking-tight text-(--text-main-color) flex flex-wrap items-start justify-start gap-2 lg:gap-2.5 xl:gap-4",
+                    HERO_REVEAL_DELAY_CLASS(rowIndex),
+                  )}
                   key={rowIndex}>
                   {/* The trailing " " is invisible between flex items but keeps real word spaces in the HTML for SEO */}
                   {titleRow?.map((chunk, index) => {
@@ -38,9 +31,8 @@ function ServicesSectionHero({ data, classNames }: ServicesSectionHeroInterface)
                       <Fragment key={index}>
                         <span
                           className={twMerge(
-                            "font-instrument-sans reveal-animation",
+                            "font-instrument-sans",
                             chunk?.classNames,
-                            "reveal-animation",
                             chunk?.variant === "italic" && "italic font-semibold font-playfair-display",
                           )}>
                           {chunk.text.trim()}
@@ -54,7 +46,10 @@ function ServicesSectionHero({ data, classNames }: ServicesSectionHeroInterface)
             <div className="w-full flex flex-col items-start justify-start gap-4 pt-6">
               {data?.header?.description?.map((desc, index) => (
                 <p
-                  className="font-instrument-sans text-sm sm:text-base lg:text-lg max-w-xl font-medium text-pretty text-start  text-(--text-main-color)  reveal-animation"
+                  className={twMerge(
+                    "skyphr-hero-rise font-instrument-sans text-sm sm:text-base lg:text-lg max-w-xl font-medium text-pretty text-start text-(--text-main-color)",
+                    HERO_REVEAL_DELAY_CLASS(descriptionOrder + index),
+                  )}
                   key={index}>
                   {desc?.map((chunk, chunkIndex) => (
                     <span
@@ -78,7 +73,7 @@ function ServicesSectionHero({ data, classNames }: ServicesSectionHeroInterface)
                   <CTAButton
                     key={index}
                     btnStyle={button.variant as "CTA_PRIMARY" | "CTA_SECONDARY"}
-                    className={twMerge(button?.classNames, "reveal-animation")}
+                    className={twMerge(button?.classNames, "skyphr-hero-fade", HERO_REVEAL_DELAY_CLASS(ctaOrder + index))}
                     href={button.href as string}
                     target={button.target as "_blank" | "_self" | "_parent" | "_top"}
                     rel={button.rel as string}>

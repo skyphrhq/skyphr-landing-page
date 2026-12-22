@@ -62,10 +62,11 @@ function BlogListingSection({ data, posts, classNames }: BlogListingSectionInter
 
           {posts.length ? (
             <div className="w-full grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 lg:gap-6">
-              {posts.map((post) => (
+              {posts.map((post, index) => (
                 <BlogListingCard
                   key={post.slug}
                   data={post}
+                  isPriority={index === 0}
                   readMoreLabel={data.readMoreLabel}
                   featuredLabel={data.featuredLabel}
                 />

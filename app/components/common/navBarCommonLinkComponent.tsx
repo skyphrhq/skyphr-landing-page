@@ -36,7 +36,7 @@ export function NavBarCommonLinkComponent({
     </>
   );
   const navLinkClassName = twMerge(
-    "skyphr-nav-link flex items-center justify-between gap-2 font-medium font-instrument-sans transition-all text-(--text-secondary-color)",
+    "skyphr-nav-link flex items-center justify-between gap-2 font-medium font-instrument-sans transition-colors duration-200 text-(--text-secondary-color)",
     "h-9 px-3.5 text-lg rounded-full",
     !shouldRenderLink && hasDropdown && "cursor-pointer",
     !shouldRenderLink && !hasDropdown && "cursor-default",

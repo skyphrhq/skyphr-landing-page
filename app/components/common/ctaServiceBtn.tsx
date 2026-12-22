@@ -30,7 +30,8 @@ function CtaServiceButton({
       href={href}
       title={label}
       className={twMerge(
-        "w-fit h-fit min-w-57.5 min-h-11.25 max-h-11.25 rounded-full font-bold font-instrument-sans overflow-hidden flex items-start justify-start text-sm md:text-base lg:text-lg hover:scale-x-105 group transition-all duration-300 relative",
+        // Press dips the whole pill (scale, both axes); the old hover:scale-x-105 stretched the label sideways
+        "w-fit h-fit min-w-57.5 min-h-11.25 max-h-11.25 rounded-full font-bold font-instrument-sans overflow-hidden flex items-start justify-start text-sm md:text-base lg:text-lg group relative [transition:scale_160ms_var(--ease-out),color_300ms_ease] active:scale-[0.97]",
         isSmall && "min-w-0 min-h-8 max-h-8 font-semibold text-xs md:text-sm lg:text-sm",
         isBlackTheme
           ? "bg-(--root-black-color) text-(--root-white-color) hover:text-(--root-black-color)"
@@ -39,7 +40,7 @@ function CtaServiceButton({
       )}>
       <span
         className={twMerge(
-          "flex flex-col gap-2 items-start justify-start group-hover:-translate-y-13.25 transition-all duration-300 relative z-2 w-full",
+          "flex flex-col gap-2 items-start justify-start group-hover:-translate-y-13.25 transition-[translate] duration-300 ease-(--ease-out) relative z-2 w-full",
           isSmall && "group-hover:-translate-y-10",
         )}>
         <span className={rowClassName}>
@@ -53,7 +54,8 @@ function CtaServiceButton({
       </span>
       <span
         className={twMerge(
-          "absolute top-1/2 right-0 -translate-y-1/2 w-0 h-full min-w-0 min-h-0 block rounded-full group-hover:min-w-full group-hover:min-h-full group-hover:right-0 transition-all duration-300 z-0",
+          // Fill wipes in from the right edge with clip-path instead of animating width/min-width (layout every frame)
+          "absolute inset-0 block rounded-full [clip-path:inset(0_0_0_100%_round_9999px)] group-hover:[clip-path:inset(0_0_0_0_round_9999px)] transition-[clip-path] duration-300 ease-(--ease-out) z-0",
         isBlackTheme ? "bg-(--root-white-color)" : "bg-(--root-black-color)",
         )}></span>
       {/* Outline drawn above the hover fill, so the fill's anti-aliased curved edge can't thicken the line at the rounded ends */}

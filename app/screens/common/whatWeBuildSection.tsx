@@ -82,7 +82,7 @@ function WhatWeBuildSection({ data, classNames }: WhatWeBuildSectionProps) {
                     )}
                   </div>
 
-                  <span className="bg-(--bg-blue-shade) flex absolute top-0 left-0 w-full h-full opacity-10 group-hover:opacity-20 transition-all"></span>
+                  <span className="bg-(--bg-blue-shade) flex absolute top-0 left-0 w-full h-full opacity-10 group-hover:opacity-20 transition-opacity duration-300"></span>
                 </div>
               </div>
             );

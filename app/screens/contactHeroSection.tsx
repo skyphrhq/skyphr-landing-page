@@ -1,24 +1,17 @@
 "use client";
 import HumanRoboHand from "@/app/assets/webp/skyphr-robo-human-hand.webp";
 import CTAButton from "@/app/components/common/ctaButton";
-import { gsap } from "@/app/lib/gsap";
-import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { HERO_REVEAL_DELAY_CLASS } from "@/app/utils/constants/animation.constant";
 import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { ContactHeroSectionInterface } from "@/app/utils/interface/section.interface";
-import { useGSAP } from "@gsap/react";
 import Image from "next/image";
-import { Fragment, useRef } from "react";
+import { Fragment } from "react";
 import { twMerge } from "tailwind-merge";
 
 function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHeroSectionInterface) {
-  const animationContainer = useRef(null);
-  useGSAP(
-    () => {
-      const elements = gsap.utils.toArray(".reveal-animation");
-      gsap.fromTo(elements, COMMON_REVEL_ANIMATION.FROM, COMMON_REVEL_ANIMATION.TO);
-    },
-    { scope: animationContainer },
-  );
+  // CSS entrance from first paint (no JS): title rows and description only rise (never hidden, LCP-safe); CTAs fade in
+  const descriptionOrder = data?.header?.title?.length ?? 0;
+  const ctaOrder = descriptionOrder + (data?.header?.description?.length ?? 0);
 
   return (
     <div className={twMerge("w-full h-fit relative bg-white overflow-hidden pt-32 pb-20 xl:pt-55 xl:pb-35", classNames)}>
@@ -32,9 +25,7 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
         loading="eager"
       />
       <div className="skyphr-container">
-        <div
-          ref={animationContainer}
-          className="w-ful h-full relative z-20 flex flex-col items-center max-w-4xl mx-auto justify-center">
+        <div className="w-ful h-full relative z-20 flex flex-col items-center max-w-4xl mx-auto justify-center">
           {/* One <h1> per page: title rows are block spans inside it, not separate <h1>s */}
           <h1 className={twMerge("flex flex-col items-center justify-center leading-[1.1] max-md:text-center", MOBILE_TITLE_FLOW.HEADING)}>
             {data?.header?.title?.map((title, rowIndex) => {
@@ -42,16 +33,16 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
                 <Fragment key={rowIndex}>
                   <span
                     className={twMerge(
-                      "block font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)",
+                      "block skyphr-hero-rise font-instrument-sans text-center text-4xl lg:text-5xl xl:text-[62px] 2xl:text-[72px] font-bold tracking-tight text-(--text-main-color)",
+                      HERO_REVEAL_DELAY_CLASS(rowIndex),
                       MOBILE_TITLE_FLOW.ROW,
                     )}>
                     {title?.map((chunk, index) => {
                       return (
                         <span
                           className={twMerge(
-                            "font-instrument-sans reveal-animation",
+                            "font-instrument-sans",
                             chunk?.classNames,
-                            "reveal-animation",
                             chunk?.variant === "italic" && "italic font-semibold font-playfair-display text-(--cta-button-background)",
                             chunk?.variant === "italic" && MOBILE_TITLE_FLOW.ITALIC_SPACE,
                           )}
@@ -70,7 +61,8 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
               <p
                 key={index}
                 className={twMerge(
-                  "reveal-animation font-instrument-sans text-xl max-w-xl font-medium text-pretty text-center pt-4 text-(--text-main-color)",
+                  "skyphr-hero-rise font-instrument-sans text-xl max-w-xl font-medium text-pretty text-center pt-4 text-(--text-main-color)",
+                  HERO_REVEAL_DELAY_CLASS(descriptionOrder + index),
                 )}>
                 {description.map((text, index) => {
                   return (
@@ -95,7 +87,11 @@ function ContactHeroSection({ data, onStartProjectClick, classNames }: ContactHe
                   <CTAButton
                     key={index}
                     btnStyle={cta.variant}
-                    className={twMerge("reveal-animation w-full xs:w-auto max-w-[60%] xs:max-w-max", cta.classNames)}
+                    className={twMerge(
+                      "skyphr-hero-fade w-full xs:w-auto max-w-[60%] xs:max-w-max",
+                      HERO_REVEAL_DELAY_CLASS(ctaOrder + index),
+                      cta.classNames,
+                    )}
                     onClick={!cta?.href ? onStartProjectClick : undefined}
                     href={cta.href as string}
                     target={cta.target as "_blank" | "_self" | "_parent" | "_top"}

@@ -14,6 +14,7 @@ function CookieConsentBanner({
   initialChoices,
   isCustomisingByDefault = false,
   canClose = false,
+  isPending = false,
   onAcceptAll,
   onRejectAll,
   onSave,
@@ -34,8 +35,9 @@ function CookieConsentBanner({
       aria-modal="false"
       aria-labelledby="cookie-consent-title"
       aria-describedby="cookie-consent-description"
+      data-consent-pending={isPending ? "" : undefined}
       className={twMerge(
-        "fixed z-10000 bottom-3 left-3 right-3 sm:bottom-6 sm:left-6 sm:right-auto sm:w-[min(520px,calc(100vw-48px))] bg-(--root-white-color) border border-(--border-color) shadow-2xl p-5 sm:p-6",
+        "skyphr-cookie-banner fixed z-10000 bottom-3 left-3 right-3 sm:bottom-6 sm:left-6 sm:right-auto sm:w-[min(520px,calc(100vw-48px))] bg-(--root-white-color) border border-(--border-color) shadow-2xl p-5 sm:p-6",
         COMMON_BORDER_RADIUS,
         className,
       )}>

@@ -4,6 +4,7 @@ import NavBarComponent from "@/app/components/navbar/navBar";
 import FooterScreen from "@/app/screens/common/footerScreen";
 import "@/app/styles/globals.css";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
+import { COOKIE_CONSENT_COOKIE_NAME } from "@/app/utils/constants/cookieConsent.constant";
 import { createPageMetadata } from "@/app/utils/seo/metadata";
 import { generateOrganizationSchema, generateWebsiteSchema } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
@@ -52,6 +53,10 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
 };
 
+// Runs before first paint: a saved consent choice marks <html>, so the server-rendered cookie banner stays hidden
+// (no flash for returning visitors). Static string, no user input.
+const COOKIE_CONSENT_PRE_PAINT_SCRIPT = `try{if(document.cookie.indexOf("${COOKIE_CONSENT_COOKIE_NAME}=")>-1)document.documentElement.setAttribute("data-skyphr-consent","")}catch(e){}`;
+
 export default function RootLayout({ children }: RootLayoutInterface) {
   return (
     <html
@@ -59,6 +64,9 @@ export default function RootLayout({ children }: RootLayoutInterface) {
       dir="ltr"
       suppressHydrationWarning
       className={`${playfairDisplay.variable} ${inter.variable} ${instrumentSans.variable} antialiased`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: COOKIE_CONSENT_PRE_PAINT_SCRIPT }} />
+      </head>
       <body className="w-full">
         <JsonLd data={[generateOrganizationSchema(), generateWebsiteSchema()]} />
 

@@ -356,7 +356,7 @@ function CommonContactUsForm() {
             {submitState === "submitting" ? "Submitting..." : "Start a Conversation"}
           </span>
           <span className="absolute top-0 left-0 w-full h-full bg-(--root-black-color)"></span>
-          <span className="absolute top-0 left-0 w-[110%] h-[110%] bg-(--root-white-color) scale-y-0 group-hover:scale-y-100 transition-all origin-bottom"></span>
+          <span className="absolute top-0 left-0 w-[110%] h-[110%] bg-(--root-white-color) scale-y-0 group-hover:scale-y-100 transition-[scale] duration-300 ease-(--ease-out) origin-bottom"></span>
         </button>
 
         <p className="text-xs leading-5 font-inter text-(--text-secondary-color) text-center">

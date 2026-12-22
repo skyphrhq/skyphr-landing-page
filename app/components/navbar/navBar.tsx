@@ -286,7 +286,7 @@ function NavBarComponent() {
             aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(true)}
             className="block xmd:hidden">
-            <GiHamburgerMenu className="text-2xl text-(--text-main-color) transition-all" />
+            <GiHamburgerMenu className="text-2xl text-(--text-main-color)" />
           </Button>
         </div>
       </div>

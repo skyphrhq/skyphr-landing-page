@@ -105,6 +105,8 @@ export interface BlogListingCardInterface {
   data: BlogPostData;
   readMoreLabel: string;
   featuredLabel: string;
+  // The first card on /blog is the mobile LCP element: load its image eagerly with high priority
+  isPriority?: boolean;
   className?: string;
 }
 
@@ -203,6 +205,9 @@ export interface CookieConsentBannerInterface {
   initialChoices: CookieConsentChoices;
   isCustomisingByDefault?: boolean;
   canClose?: boolean;
+  // True in the server HTML / during hydration, before the consent cookie has been read: CSS hides the banner then if
+  // the pre-paint script in app/layout.tsx found a saved choice
+  isPending?: boolean;
   onAcceptAll: () => void;
   onRejectAll: () => void;
   onSave: (choices: CookieConsentChoices) => void;

@@ -92,9 +92,9 @@ function ClientTestimonial({ data, classNames }: ClientTestimonialSectionInterfa
             aria-label="previous"
             type="button"
             onClick={() => instanceRef.current?.prev()}
-            className="w-12 h-12 rounded-full bg-(--root-black-color) flex items-center justify-center text-(--root-white-color) group relative ring-1 ring-(--root-black-color) hover:text-(--root-black-color) cursor-pointer">
+            className="w-12 h-12 rounded-full bg-(--root-black-color) flex items-center justify-center text-(--root-white-color) group relative ring-1 ring-(--root-black-color) hover:text-(--root-black-color) cursor-pointer [transition:scale_160ms_var(--ease-out),color_300ms_ease] active:scale-[0.95]">
             <FaArrowLeftLong className="relative z-10 text-xl" />
-            <span className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 w-0 h-0 min-w-0 min-h-0 bg-(--root-white-color) block rounded-full group-hover:min-w-full group-hover:min-h-full transition-all duration-300"></span>
+            <span className="absolute inset-0 bg-(--root-white-color) block rounded-full scale-[0.2] opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-[scale,opacity] duration-300 ease-(--ease-out)"></span>
           </button>
           <button
             title="next"
@@ -102,9 +102,9 @@ function ClientTestimonial({ data, classNames }: ClientTestimonialSectionInterfa
             aria-label="next"
             type="button"
             onClick={() => instanceRef.current?.next()}
-            className="w-12 h-12 rounded-full bg-(--root-black-color) flex items-center justify-center text-(--root-white-color) group relative ring-1 ring-(--root-black-color) hover:text-(--root-black-color) cursor-pointer">
+            className="w-12 h-12 rounded-full bg-(--root-black-color) flex items-center justify-center text-(--root-white-color) group relative ring-1 ring-(--root-black-color) hover:text-(--root-black-color) cursor-pointer [transition:scale_160ms_var(--ease-out),color_300ms_ease] active:scale-[0.95]">
             <FaArrowRightLong className="relative z-10 text-xl" />
-            <span className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 w-0 h-0 min-w-0 min-h-0 bg-(--root-white-color) block rounded-full group-hover:min-w-full group-hover:min-h-full transition-all duration-300"></span>
+            <span className="absolute inset-0 bg-(--root-white-color) block rounded-full scale-[0.2] opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-[scale,opacity] duration-300 ease-(--ease-out)"></span>
           </button>
         </div>
       </div>

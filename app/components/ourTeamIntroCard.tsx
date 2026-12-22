@@ -83,7 +83,7 @@ function OurTeamIntroCard({ data }: { data: OurTeamMembersDataArrayInterface }) 
                             title={socialMedia.title}
                             target={socialMedia.target}
                             rel={socialMedia.rel}
-                            className="w-12 h-12 md:w-14 md:h-14 shrink-0 flex items-center justify-center rounded-full bg-(--cta-button-background) text-(--root-white-color) text-xl md:text-2xl hover:bg-(--root-black-color) hover:scale-105 transition-all duration-300">
+                            className="w-12 h-12 md:w-14 md:h-14 shrink-0 flex items-center justify-center rounded-full bg-(--cta-button-background) text-(--root-white-color) text-xl md:text-2xl hover:bg-(--root-black-color) hover:scale-105 transition-[scale,background-color] duration-300 ease-(--ease-out)">
                             {socialMedia.icon}
                           </Link>
                         );

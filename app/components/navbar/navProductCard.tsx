@@ -35,7 +35,7 @@ function NavProductCard({ item, isPanelOpen, pathname, onNavigate, className }: 
       onClick={onNavigate}
       aria-current={isActive ? "page" : undefined}
       className={twMerge(
-        "group relative isolate flex h-full min-h-48 flex-col gap-5 overflow-hidden rounded-2xl p-6 text-(--root-white-color) shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl motion-reduce:hover:translate-y-0 focus-visible:-translate-y-0.5 focus-visible:shadow-xl focus-visible:outline-3 focus-visible:outline-offset-5 focus-visible:outline-(--skyai-navy) motion-reduce:focus-visible:translate-y-0",
+        "group relative isolate flex h-full min-h-48 flex-col gap-5 overflow-hidden rounded-2xl p-6 text-(--root-white-color) shadow-md transition-[translate,box-shadow] duration-300 ease-(--ease-out) hover:-translate-y-0.5 hover:shadow-xl motion-reduce:hover:translate-y-0 focus-visible:-translate-y-0.5 focus-visible:shadow-xl focus-visible:outline-3 focus-visible:outline-offset-5 focus-visible:outline-(--skyai-navy) motion-reduce:focus-visible:translate-y-0",
         CARD_THEME_CLASS_NAME[theme],
         isActive && "ring-2 ring-(--skyai-voice-haze) ring-offset-2 ring-offset-(--root-white-color)",
         className,
@@ -70,7 +70,7 @@ function NavProductCard({ item, isPanelOpen, pathname, onNavigate, className }: 
         ) : null}
         <ArrowIcon
           aria-hidden="true"
-          className="shrink-0 text-lg text-(--root-white-color)/80 transition-all duration-200 group-hover:translate-x-0.5 group-hover:text-(--root-white-color)"
+          className="shrink-0 text-lg text-(--root-white-color)/80 transition-[translate,color] duration-200 ease-(--ease-out) group-hover:translate-x-0.5 group-hover:text-(--root-white-color)"
         />
       </div>
 

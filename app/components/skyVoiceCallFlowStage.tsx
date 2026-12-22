@@ -32,8 +32,9 @@ function SkyVoiceCallFlowStage({ data, steps, activeIndex, isAnimating, classNam
       gsap.to(inner, {
         opacity: 0,
         y: -8,
-        duration: PrefersReducedMotion() ? 0 : 0.25,
-        ease: "power2.in",
+        // Exits ease out too (never ease-in on UI): it leaves fast, so the next step isn't held back
+        duration: PrefersReducedMotion() ? 0 : 0.15,
+        ease: "power2.out",
         // Kills an exit still running from a quick earlier click, so only the latest step is shown
         overwrite: true,
         onComplete: () => setDisplayedIndex(activeIndex),

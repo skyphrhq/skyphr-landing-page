@@ -24,14 +24,17 @@ function CTAButton({
   return (
     <Tag {...props} href={href} target={target} rel={rel} title={title} className={twMerge(parentWrapper, className)}>
       {btnStyle === "CTA_PRIMARY" ? (
-        <span aria-hidden="true" className="w-8 h-8 min-w-8 min-h-8 rounded-full bg-(--root-white-color) text-(--cta-button-background) flex items-center justify-center absolute top-1/2 -left-full -translate-y-1/2 group-hover/btn:left-1.5 transition-all duration-300">
+        // Slides in from just outside the left edge: animates translate (compositor), not `left`
+        <span aria-hidden="true" className="w-8 h-8 min-w-8 min-h-8 rounded-full bg-(--root-white-color) text-(--cta-button-background) flex items-center justify-center absolute top-1/2 left-1.5 -translate-y-1/2 -translate-x-[calc(100%+0.5rem)] group-hover/btn:translate-x-0 transition-[translate] duration-300 ease-(--ease-out)">
           {icon}
         </span>
       ) : (
+        // The resting dot and the hover fill are one shape: a clip-path circle (centred on the dot) that grows to cover
+        // the button. clip-path is compositor-friendly; the old version animated min-width/min-height (layout every frame).
         <span
           aria-hidden="true"
           className={twMerge(
-            "absolute top-1/2 right-6 -translate-y-1/2 w-2 h-2 min-w-2 min-h-2 block rounded-full group-hover/btn:min-w-full group-hover/btn:min-h-full  group-hover/btn:right-0 transition-all duration-300",
+            "absolute inset-0 block rounded-full [clip-path:circle(4px_at_calc(100%-28px)_50%)] group-hover/btn:[clip-path:circle(150%_at_calc(100%-28px)_50%)] transition-[clip-path] duration-300 ease-(--ease-out)",
             theme === "DARK" ? "bg-(--root-white-color)" : "bg-(--root-black-color)",
           )}></span>
       )}
@@ -40,14 +43,15 @@ function CTAButton({
         {target === "_blank" ? <span className="sr-only"> {NEW_TAB_SR_LABEL}</span> : null}
       </span>
       {btnStyle === "CTA_PRIMARY" ? (
-        <span aria-hidden="true" className="w-8 h-8 min-w-8 min-h-8 rounded-full bg-(--root-white-color) text-(--cta-button-background) flex items-center justify-center absolute top-1/2 right-1.5 -translate-y-1/2 group-hover/btn:translate-x-[130%] transition-all duration-300">
+        <span aria-hidden="true" className="w-8 h-8 min-w-8 min-h-8 rounded-full bg-(--root-white-color) text-(--cta-button-background) flex items-center justify-center absolute top-1/2 right-1.5 -translate-y-1/2 group-hover/btn:translate-x-[130%] transition-[translate] duration-300 ease-(--ease-out)">
           {icon}
         </span>
       ) : (
+        // Contrast dot that appears on top of the fill: scale + opacity from 0.2 (never scale(0)), not min-width/min-height
         <span
           aria-hidden="true"
           className={twMerge(
-            "absolute top-1/2 right-6 -translate-y-1/2 min-w-0 min-h-0  block rounded-full group-hover/btn:min-h-2.5 group-hover/btn:min-w-2.5  transition-all duration-500 z-10",
+            "absolute top-1/2 right-6 -translate-y-1/2 size-2.5 block rounded-full scale-[0.2] opacity-0 group-hover/btn:scale-100 group-hover/btn:opacity-100 transition-[scale,opacity] duration-300 ease-(--ease-out) z-10",
             theme === "DARK" ? "bg-(--root-black-color)" : "bg-(--root-white-color)",
           )}></span>
       )}

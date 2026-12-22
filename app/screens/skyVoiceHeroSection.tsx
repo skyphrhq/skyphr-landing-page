@@ -1,28 +1,20 @@
-"use client";
 import CTAButton from "@/app/components/common/ctaButton";
 import SkyVoiceCallConsole from "@/app/components/skyVoiceCallConsole";
-import { gsap } from "@/app/lib/gsap";
-import { COMMON_REVEL_ANIMATION } from "@/app/utils/constants/animation.constant";
+import { HERO_REVEAL_DELAY_CLASS } from "@/app/utils/constants/animation.constant";
 import { MOBILE_TITLE_FLOW } from "@/app/utils/constants/common.constant";
 import { SkyVoiceHeroSectionInterface } from "@/app/utils/interface/section.interface";
-import { useGSAP } from "@gsap/react";
-import { Fragment, useRef } from "react";
+import { Fragment } from "react";
 import { LuArrowRight } from "react-icons/lu";
 import { twMerge } from "tailwind-merge";
 
 function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface) {
-  const animationContainer = useRef(null);
-  useGSAP(
-    () => {
-      const elements = gsap.utils.toArray(".reveal-animation");
-      gsap.fromTo(elements, COMMON_REVEL_ANIMATION.FROM, COMMON_REVEL_ANIMATION.TO);
-    },
-    { scope: animationContainer },
-  );
+  // CSS entrance from first paint (no JS): headline chunks and description only rise (never hidden, LCP-safe);
+  // CTAs and the call console fade in, staggered in reading order
+  const descriptionOrder = data?.header?.title?.length ?? 0;
+  const ctaOrder = descriptionOrder + (data.header.description?.length ?? 0);
 
   return (
     <div
-      ref={animationContainer}
       id={data.id}
       className={twMerge(
         "relative isolate w-full h-auto overflow-hidden text-(--text-main-color)",
@@ -50,7 +42,8 @@ function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface)
                     return (
                       <span
                         className={twMerge(
-                          "font-instrument-sans reveal-animation px-2",
+                          "font-instrument-sans skyphr-hero-rise px-2",
+                          HERO_REVEAL_DELAY_CLASS(rowIndex),
                           // Chunks have no spaces between them, so below md each must be its own inline-block or the row can't wrap
                           MOBILE_TITLE_FLOW.ANIMATED_CHUNK,
                           chunk?.classNames,
@@ -69,7 +62,10 @@ function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface)
 
           {data.header.description?.map((description, index) => (
             <p
-              className="mt-6 max-w-145 font-instrument-sans text-base leading-[1.6] text-pretty text-(--skyai-voice-muted) sm:text-lg reveal-animation"
+              className={twMerge(
+                "skyphr-hero-rise mt-6 max-w-145 font-instrument-sans text-base leading-[1.6] text-pretty text-(--skyai-voice-muted) sm:text-lg",
+                HERO_REVEAL_DELAY_CLASS(descriptionOrder + index),
+              )}
               key={index}>
               {description.map((chunk, chunkIndex) => (
                 <span className={twMerge(chunk?.classNames)} key={chunkIndex}>
@@ -89,14 +85,21 @@ function SkyVoiceHeroSection({ data, classNames }: SkyVoiceHeroSectionInterface)
                   target={button.target}
                   rel={button.rel}
                   icon={<LuArrowRight aria-hidden="true" />}
-                  className={twMerge("w-full min-w-0 xs:w-fit xs:min-w-[270px] reveal-animation", button.classNames)}>
+                  className={twMerge(
+                    "skyphr-hero-fade w-full min-w-0 xs:w-fit xs:min-w-[270px]",
+                    HERO_REVEAL_DELAY_CLASS(ctaOrder + index),
+                    button.classNames,
+                  )}>
                   {button.label}
                 </CTAButton>
               ))}
             </div>
           )}
 
-          <SkyVoiceCallConsole data={data.console} className=" mt-11 sm:mt-16 reveal-animation" />
+          <SkyVoiceCallConsole
+            data={data.console}
+            className={twMerge("mt-11 sm:mt-16 skyphr-hero-fade", HERO_REVEAL_DELAY_CLASS(ctaOrder + (data.ctas?.length ?? 0)))}
+          />
         </div>
       </div>
     </div>

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { GoArrowUpRight } from "react-icons/go";
 import { twMerge } from "tailwind-merge";
 
-function BlogListingCard({ data, readMoreLabel, featuredLabel, className }: BlogListingCardInterface) {
+function BlogListingCard({ data, readMoreLabel, featuredLabel, isPriority = false, className }: BlogListingCardInterface) {
   const { listing } = data;
   const displayDate = FormatBlogDate(data.publishedAt);
 
@@ -30,7 +30,8 @@ function BlogListingCard({ data, readMoreLabel, featuredLabel, className }: Blog
           // Without sizes, next/image serves the full 1200px file to a ~500px card. Covers both grids:
           // /blog (1 → 2 → 3 cols) and the home Insights row (85% → 60% → 3 cols); 3-col cards cap at ~500px
           sizes="(max-width: 767px) 100vw, (max-width: 1279px) 60vw, 500px"
-          loading="lazy"
+          loading={isPriority ? "eager" : "lazy"}
+          fetchPriority={isPriority ? "high" : undefined}
           className="w-full h-full object-cover transition-transform duration-500 group-hover/blog-card:scale-105"
         />
         {listing.isFeatured && (

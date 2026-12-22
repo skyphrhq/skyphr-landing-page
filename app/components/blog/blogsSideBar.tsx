@@ -108,7 +108,7 @@ export const UIComponent = ({ tags, newsletterTitle, newsletterDescription }: Bl
             data-lenis-prevent-touch
             data-lenis-prevent-wheel
             className={twMerge(
-              "fixed inset-0 z-500000 flex items-start justify-center overflow-y-auto overscroll-contain bg-(--root-black-color)/70 px-4 py-6 sm:items-center transition-all",
+              "fixed inset-0 z-500000 flex items-start justify-center overflow-y-auto overscroll-contain bg-(--root-black-color)/70 px-4 py-6 sm:items-center transition-[opacity,visibility] duration-200 ease-(--ease-out)",
               isSubscribeModalOpen
                 ? "visible pointer-events-auto opacity-100"
                 : "pointer-events-none opacity-0 invisible",
@@ -126,9 +126,9 @@ export const UIComponent = ({ tags, newsletterTitle, newsletterDescription }: Bl
               data-lenis-prevent-touch
               data-lenis-prevent-wheel
               className={twMerge(
-                "relative z-10 my-auto w-full max-w-120 shrink-0 transform-gpu overflow-y-auto rounded-2xl border border-(--border-color) bg-(--root-white-color) p-6 text-(--text-main-color) shadow-xl md:max-h-[calc(100dvh-48px)] md:p-8 transition-all delay-200",
+                "relative z-10 my-auto w-full max-w-120 shrink-0 transform-gpu overflow-y-auto rounded-2xl border border-(--border-color) bg-(--root-white-color) p-6 text-(--text-main-color) shadow-xl md:max-h-[calc(100dvh-48px)] md:p-8 transition-[opacity,scale,visibility] duration-300 ease-(--ease-out)",
                 isSubscribeModalOpen
-                  ? "visible pointer-events-auto opacity-100 scale-100"
+                  ? "visible pointer-events-auto opacity-100 scale-100 delay-75"
                   : "pointer-events-none opacity-0 invisible scale-95",
               )}>
               <div className="flex items-start justify-between gap-5">
@@ -145,7 +145,7 @@ export const UIComponent = ({ tags, newsletterTitle, newsletterDescription }: Bl
                   type="button"
                   aria-label="Close newsletter popup"
                   onClick={() => setIsSubscribeModalOpen(false)}
-                  className="flex size-10 shrink-0 items-center justify-center rounded-full border border-(--border-color) text-(--text-main-color) hover:bg-(--root-black-color) hover:text-(--text-white-color) transition-all">
+                  className="flex size-10 shrink-0 items-center justify-center rounded-full border border-(--border-color) text-(--text-main-color) hover:bg-(--root-black-color) hover:text-(--text-white-color) transition-colors duration-200">
                   <FiX className="size-5" aria-hidden="true" />
                 </Button>
               </div>

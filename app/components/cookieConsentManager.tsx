@@ -25,7 +25,9 @@ import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 
 const loadsGtm = (choices?: CookieConsentChoices) => !!choices && (choices.analytics || choices.marketing);
 
-// Server snapshot is null, so nothing renders until the browser has read the consent cookie (no hydration mismatch)
+// Server snapshot is null: the server HTML (and hydration) render the banner as "pending". It paints with the page
+// instead of appearing late after hydration, which made it the slow LCP element on mobile. The pre-paint script in
+// app/layout.tsx hides that copy when a choice is already saved, and after hydration it unmounts.
 const getServerSnapshot = () => null;
 
 // DPDP Act 2023: no analytics / advertising processing until the visitor opts in (Sec 6(1)),
@@ -65,7 +67,7 @@ function CookieConsentManager() {
   };
 
   const isHydrated = rawConsent !== null;
-  const isBannerVisible = isHydrated && (!consent || isPreferencesOpen);
+  const isBannerVisible = !isHydrated || !consent || isPreferencesOpen;
   const choices = consent?.choices;
 
   return (
@@ -96,6 +98,7 @@ function CookieConsentManager() {
           initialChoices={choices ?? COOKIE_CONSENT_DEFAULT_CHOICES}
           isCustomisingByDefault={isPreferencesOpen}
           canClose={!!consent}
+          isPending={!isHydrated}
           onAcceptAll={() => handleSave(COOKIE_CONSENT_ALL_GRANTED)}
           onRejectAll={() => handleSave(COOKIE_CONSENT_DEFAULT_CHOICES)}
           onSave={handleSave}

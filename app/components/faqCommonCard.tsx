@@ -71,7 +71,7 @@ function FaqCommonCard({
           <span className="min-w-3 w-3 md:min-w-3.75 md:w-3.75 h-0.5 block bg-(--root-black-color) absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></span>
 
           <span
-            className={`w-0.5 min-h-3 h-3 md:min-h-3.75 md:h-3.75 block bg-(--root-black-color) absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transition-all duration-300 ${
+            className={`w-0.5 min-h-3 h-3 md:min-h-3.75 md:h-3.75 block bg-(--root-black-color) absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transition-[rotate] duration-300 ease-(--ease-in-out) ${
               isOpen ? "rotate-90" : ""
             }`}></span>
         </span>
