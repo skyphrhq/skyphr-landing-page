@@ -15,7 +15,8 @@ html[data-skyphr-christmas] .skyphr-christmas-off {
  * wordmark), so it gets its own size: wordmark about as big as the plain logo's, hat overflowing upward, and the same
  * 30px of layout height so the navbar keeps its usual height */
 @media only screen and (max-width: 991px) {
-  .skyphr-navbar-main-wrapper .skyphr-navbar-logo-wrapper img.skyphr-christmas {
+  /* Scoped to the season attribute so it also beats the open menu's logo cap (`.skyphr-mobile-nav-close-btn-wrapper`) */
+  html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyphr-navbar-logo-wrapper img.skyphr-christmas {
     width: auto !important;
     height: 40px !important;
     max-width: none !important;
