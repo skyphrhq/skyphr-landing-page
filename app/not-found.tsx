@@ -1,5 +1,7 @@
+import ChristmasNote from "@/app/components/christmasNote";
 import JsonLd from "@/app/components/JsonLd";
 import NotFoundImage from "@/app/assets/webp/skyphr-404.webp";
+import { CHRISTMAS_THEME_DATA } from "@/app/content/pageContent/christmas.data";
 import { HOME_PAGE_DATA } from "@/app/content/pageContent/pageData/home.data";
 import { createPageMetadata } from "@/app/utils/seo/metadata";
 import { generateBreadcrumbSchema, generateWebPageSchema } from "@/app/utils/seo/schema";
@@ -60,6 +62,8 @@ function PageNotFound() {
           <p className="text-(--text-main-color) text-lg pt-4 max-w-md">
             The page you&apos;re trying to access doesn&apos;t exist or may have been moved.
           </p>
+
+          <ChristmasNote text={CHRISTMAS_THEME_DATA.notFoundNote} className="text-(--christmas-red) pt-3 max-w-md" />
 
           <div className="flex gap-4 mt-8 flex-wrap justify-center">
             <CTAButton btnStyle="CTA_PRIMARY" href="/" rel="noopener noreferrer">

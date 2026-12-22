@@ -1,4 +1,5 @@
 "use client";
+import SkyPhrChristmasLogo from "@/app/assets/logo/skyphr-christmas-logo-transparent-black.webp";
 import SkyPhrLogo from "@/app/assets/logo/skyphr-logo-transparent-black.webp";
 import Button from "@/app/components/common/button";
 import CTAButton from "@/app/components/common/ctaButton";
@@ -190,8 +191,18 @@ function NavBarComponent() {
               src={SkyPhrLogo}
               alt="Skyphr"
               title="Skyphr"
-              className="w-45  h-10"
+              className="skyphr-christmas-off w-45  h-10"
               priority
+            />
+            {/* Seasonal logo with a Santa hat, swapped in only during CHRISTMAS_SEASON */}
+            <Image
+              width={158}
+              height={52}
+              src={SkyPhrChristmasLogo}
+              alt="Skyphr"
+              title="Skyphr"
+              sizes="158px"
+              className="skyphr-christmas w-39.5 h-13 -my-1.5 ml-2"
             />
           </Link>
           <div
@@ -217,8 +228,17 @@ function NavBarComponent() {
                   src={SkyPhrLogo}
                   alt="Skyphr"
                   title="Skyphr"
-                  className="w-45  h-10"
+                  className="skyphr-christmas-off w-45  h-10"
                   priority
+                />
+                <Image
+                  width={158}
+                  height={52}
+                  src={SkyPhrChristmasLogo}
+                  alt="Skyphr"
+                  title="Skyphr"
+                  sizes="158px"
+                  className="skyphr-christmas w-39.5 h-13 -my-1.5 ml-2"
                 />
               </Link>
               <Button

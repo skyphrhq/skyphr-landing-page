@@ -203,6 +203,7 @@ There is **no** `hooks/`, `services/` or `api/` folder. No custom hooks exist to
 | `--skyai-voice-green` / `-green-bright` / `-green-light` | `#16a34a` / `#22c55e` / `#4ade80` | Sky voice agent: live dot, start-call button, booked icon |
 | `--skyai-voice-red` / `-red-light` | `#ef4444` / `#f87171` | Sky voice agent: end-call button, "who it's for" important note |
 | `--skyai-voice-success-bg` / `-bg-end` / `-border` / `-text` | `#f0fbf4` / `#e6f7ec` / `#cbebd6` / `#3f5b48` | Sky voice agent: "Consultation booked" card |
+| `--christmas-red` / `--christmas-snow-color` | `#c8102e` / `#aab1ee` | Seasonal Christmas theme only: 404 greeting text, the red SkyAI pill and Santa's sleigh (shades via `color-mix` with white/black), hero snowflakes (see "Seasonal theme" in 3.3) |
 
 Naming rule for new tokens: kebab-case, **role-based** (`--text-*-color`, `--*-bg`, `--*-border`), and prefix page-specific tokens with the page/brand (`--skyai-*`).
 
@@ -219,7 +220,9 @@ Naming rule for new tokens: kebab-case, **role-based** (`--text-*-color`, `--*-b
 | SkyAI card base | `SKYAI_SERVICE_CARD_BASE` in `common.constant.ts` | Shared class string for SkyAI service cards |
 | Scroll reveal | `COMMON_SCROLL_TRIGGER_ANIMATION` / `COMMON_REVEL_ANIMATION` in `animation.constant.ts` | y 50 → 0, blur 10px → 0, 1s `power3.out`, stagger 0.1 |
 | Above-the-fold hero reveal | `HERO_REVEAL_ANIMATION` in `animation.constant.ts` + start-state classes `.skyphr-hero-rise` / `.skyphr-hero-fade` in `app/styles/animation.css` | GSAP `to()` only (no `from`/`fromTo`, so there's no flash on hydration), opacity + y only, no blur. The LCP element (the hero `<h1>` rows) gets `.skyphr-hero-rise`, which never hides it; everything else gets `.skyphr-hero-fade` |
-| Spacing / shadow / radius / transition vars | none | There are **no** spacing, shadow, radius or transition CSS variables. Use Tailwind's scale; transitions are `duration-200` / `duration-300` in utilities and `0.2s ease` in CSS |
+| Seasonal theme (Christmas) | `CHRISTMAS_SEASON` / `CHRISTMAS_PRE_PAINT_SCRIPT` / `CHRISTMAS_SNOWFLAKES` in `common.constant.ts`, styles in `app/styles/christmas.css`, copy in `app/content/pageContent/christmas.data.ts` | Festive pieces are server-rendered with `.skyphr-christmas` and stay `display: none` unless the `<head>` script sets `data-skyphr-christmas` on `<html>` (1 Dec to 1 Jan), so they switch off by themselves with no client JS and no layout shift. The navbar and footer swap to the Santa-hat logos (`app/assets/logo/skyphr-christmas-logo-transparent-black|white.webp`): the plain logo gets `.skyphr-christmas-off`, the seasonal one `.skyphr-christmas`. The SkyAI navbar pill uses one colour (red) in two faces, snow-white (default) and red: each hover (mouse only) flips it to the other face and it stays, with Santa's sleigh (`christmasSleigh.tsx`) pulling the new face in on a rope (WAAPI, `CHRISTMAS_PILL_FLIP`, one flip per hover). Reduced motion gets a cross-fade. Snow is CSS-only (transform, linear), 10 flakes on phones, none with reduced motion |
+| Easing | `--ease-in-out` in `:root` | `cubic-bezier(0.77, 0, 0.175, 1)`: strong ease-in-out for on-screen movement (the Christmas SkyAI pill ride) |
+| Spacing / shadow / radius / transition vars | none | There are **no** spacing, shadow or radius CSS variables (only the easing above). Use Tailwind's scale; transitions are `duration-200` / `duration-300` in utilities and `0.2s ease` in CSS |
 
 ### 3.4 How to consume tokens
 

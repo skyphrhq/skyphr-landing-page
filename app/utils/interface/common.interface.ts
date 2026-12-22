@@ -812,3 +812,16 @@ export interface FaqCategoryGroupInterface {
   onToggle: (itemId: string) => void;
   className?: string;
 }
+
+export interface ChristmasSnowfallInterface {
+  className?: string;
+}
+
+export interface ChristmasNoteInterface {
+  text: string;
+  className?: string;
+}
+
+export interface ChristmasSleighInterface {
+  className?: string;
+}
