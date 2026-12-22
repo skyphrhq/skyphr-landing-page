@@ -804,3 +804,9 @@ export interface FaqPageDataInterface {
   listing: FaqPageListingSection;
   readyToScale: ReadyToScaleSectionDataInterface;
 }
+
+// Seasonal Christmas copy (app/content/pageContent/christmas.data.ts)
+export interface ChristmasThemeData {
+  footerNote: string;
+  notFoundNote: string;
+}

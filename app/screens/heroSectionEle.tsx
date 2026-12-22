@@ -1,4 +1,5 @@
 "use client";
+import ChristmasSnowfall from "@/app/components/christmasSnowfall";
 import CTAButton from "@/app/components/common/ctaButton";
 import HeroBgAbstract from "@/app/components/heroBgAbstract";
 import TrustedPill from "@/app/components/trustedPill";
@@ -28,6 +29,7 @@ function HeroSectionElement({ data, classNames }: HeroSectionElementInterface) {
         classNames,
       )}>
       <HeroBgAbstract />
+      <ChristmasSnowfall />
       <div
         ref={animationContainer}
         className="w-ful h-full relative z-20 flex flex-col items-center max-w-5xl mx-auto justify-center">
