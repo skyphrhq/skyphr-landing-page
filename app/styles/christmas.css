@@ -1,0 +1,244 @@
+/* ===== Christmas theme =====
+ * Every festive piece is server-rendered with `.skyphr-christmas` and hidden unless <html> has `data-skyphr-christmas`,
+ * which CHRISTMAS_PRE_PAINT_SCRIPT (common.constant.ts) sets before first paint during CHRISTMAS_SEASON.
+ * So it switches itself off after the season, ships no client JS, and causes no layout shift.
+ */
+html:not([data-skyphr-christmas]) .skyphr-christmas {
+  display: none !important;
+}
+/* The everyday version of a swapped piece (e.g. the plain logo while the Santa-hat logo shows) */
+html[data-skyphr-christmas] .skyphr-christmas-off {
+  display: none !important;
+}
+
+/* Mobile navbar: globals.css caps every navbar logo at 130x30. The Santa-hat logo is taller (the hat sits above the
+ * wordmark), so it gets its own size: wordmark about as big as the plain logo's, hat overflowing upward, and the same
+ * 30px of layout height so the navbar keeps its usual height */
+@media only screen and (max-width: 991px) {
+  .skyphr-navbar-main-wrapper .skyphr-navbar-logo-wrapper img.skyphr-christmas {
+    width: auto !important;
+    height: 40px !important;
+    max-width: none !important;
+    max-height: 40px !important;
+    margin: -6px 0 -4px 12px !important;
+  }
+}
+
+/* Hero snowfall: plain CSS, transform-only, linear (constant motion). Slow and low-opacity on purpose */
+@keyframes skyphr-snowfall {
+  from {
+    transform: translate3d(0, -12px, 0);
+  }
+  to {
+    transform: translate3d(var(--flake-drift), 105cqh, 0);
+  }
+}
+.skyphr-snowfall {
+  container-type: size;
+}
+.skyphr-snowflake {
+  position: absolute;
+  top: 0;
+  left: var(--flake-left);
+  width: var(--flake-size);
+  height: var(--flake-size);
+  border-radius: 9999px;
+  background-color: var(--christmas-snow-color);
+  opacity: var(--flake-opacity);
+  animation: skyphr-snowfall var(--flake-duration) linear var(--flake-delay) infinite;
+  will-change: transform;
+}
+/* Fewer flakes on phones */
+@media (max-width: 767px) {
+  .skyphr-snowflake:nth-child(n + 11) {
+    display: none;
+  }
+}
+/* Reduced motion: no snow at all */
+@media (prefers-reduced-motion: reduce) {
+  .skyphr-snowfall {
+    display: none !important;
+  }
+}
+
+/* ===== SkyAI navbar pill, Christmas edition =====
+ * One colour (red), two faces: snow-white with red text (default) and red with white text. Each hover flips it to the
+ * other face and it stays there (SkyAiNavPill, WAAPI): Santa's sleigh rides in from the right, pulling the new face in
+ * behind it on a rope. The red face is one layer revealed with clip-path; `data-shown` holds the current face.
+ * Reduced motion: no flakes, no turning, the flip is a cross-fade. */
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill {
+  background: conic-gradient(
+    from var(--skyai-pill-angle),
+    var(--christmas-red),
+    color-mix(in srgb, var(--christmas-red) 25%, var(--root-white-color)),
+    var(--christmas-red),
+    color-mix(in srgb, var(--christmas-red) 60%, var(--root-black-color)),
+    var(--christmas-red)
+  );
+}
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill-inner {
+  overflow: hidden;
+  background-image: linear-gradient(
+    135deg,
+    var(--root-white-color) 0%,
+    color-mix(in srgb, var(--christmas-red) 8%, var(--root-white-color)) 50%,
+    var(--root-white-color) 100%
+  );
+}
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill-inner::before {
+  background-color: color-mix(in srgb, var(--christmas-red) 12%, var(--root-white-color));
+}
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill-text {
+  background-image: none;
+  color: var(--christmas-red);
+  font-weight: 600;
+  animation: none;
+}
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-item.is-active > .skyai-nav-pill {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--christmas-red) 15%, transparent);
+}
+/* No hover grow on the snowflake: the flip is the hover feedback */
+html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill:hover .skyai-nav-pill-sparkle-wrapper {
+  transform: none;
+}
+
+@keyframes skyai-pill-snowflake-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snowflake {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--christmas-red);
+  animation: skyai-pill-snowflake-turn 8s linear infinite;
+}
+
+@keyframes skyai-pill-snow-fall {
+  from {
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    transform: translate3d(var(--pill-flake-drift), 40px, 0);
+  }
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snow > span {
+  position: absolute;
+  top: 0;
+  width: 3px;
+  height: 3px;
+  border-radius: 9999px;
+  background-color: var(--christmas-red);
+  opacity: 0.35;
+  animation: skyai-pill-snow-fall 4.5s linear infinite;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snow > span:nth-child(1) {
+  left: 18%;
+  --pill-flake-drift: 4px;
+  animation-duration: 4s;
+  animation-delay: -1s;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snow > span:nth-child(2) {
+  left: 52%;
+  --pill-flake-drift: -3px;
+  animation-duration: 5.2s;
+  animation-delay: -3.4s;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-snow > span:nth-child(3) {
+  left: 80%;
+  --pill-flake-drift: 3px;
+  animation-duration: 4.6s;
+  animation-delay: -2.2s;
+}
+
+/* Red face: same layout as the pill content (same padding and gap), white on red. Hidden (clipped away) by default */
+.skyphr-navbar-main-wrapper .skyai-nav-pill-red {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 20px;
+  isolation: isolate;
+  pointer-events: none;
+  background-image: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--christmas-red) 80%, var(--root-white-color)) 0%,
+    var(--christmas-red) 50%,
+    color-mix(in srgb, var(--christmas-red) 75%, var(--root-black-color)) 100%
+  );
+  color: var(--root-white-color);
+  clip-path: inset(0 0 0 100%);
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-red[data-shown="true"] {
+  clip-path: inset(0 0 0 0);
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-red-text {
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-red .skyai-nav-pill-snowflake {
+  color: var(--root-white-color);
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-red .skyai-nav-pill-snow > span {
+  background-color: var(--root-white-color);
+  opacity: 0.7;
+}
+
+/* Santa's ride: sleigh + rope, parked just right of the pill. Its colour contrasts with the face it drives over */
+.skyphr-navbar-main-wrapper .skyai-nav-pill-ride {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  color: var(--christmas-red);
+  /* Thin halo in the face colour it drives over, so it stays readable when it crosses the text */
+  filter: drop-shadow(0 0 1.5px var(--root-white-color)) drop-shadow(0 0 1px var(--root-white-color));
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-ride[data-direction="to-white"] {
+  color: var(--root-white-color);
+  filter: drop-shadow(0 0 1.5px var(--christmas-red)) drop-shadow(0 0 1px var(--christmas-red));
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-ride-sleigh {
+  width: 38px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.skyphr-navbar-main-wrapper .skyai-nav-pill-ride-rope {
+  width: 14px;
+  height: 0;
+  margin-left: -2px;
+  margin-top: 1px;
+  border-top: 1.5px solid currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skyphr-navbar-main-wrapper .skyai-nav-pill-snow {
+    display: none !important;
+  }
+  .skyphr-navbar-main-wrapper .skyai-nav-pill-snowflake {
+    animation: none;
+  }
+  /* The flip is a cross-fade of the red face */
+  .skyphr-navbar-main-wrapper .skyai-nav-pill-red {
+    clip-path: none;
+    opacity: 0;
+  }
+  .skyphr-navbar-main-wrapper .skyai-nav-pill-red[data-shown="true"] {
+    opacity: 1;
+  }
+}
