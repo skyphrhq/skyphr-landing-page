@@ -118,3 +118,40 @@ export const NAV_MEGA_PANEL_HEADING_CLASS =
 export const NEW_TAB_SR_LABEL = "(opens in a new tab)";
 // Badge on a navbar product card when its page is the current one
 export const NAV_CURRENT_PAGE_LABEL = "Current page";
+
+// Christmas theme window, inclusive (month 1-12). It wraps the new year, so it ends on 1 January and switches off by
+// itself after that: no deploy needed to turn it on or off
+export const CHRISTMAS_SEASON = {
+  START: { MONTH: 12, DAY: 1 },
+  END: { MONTH: 1, DAY: 1 },
+};
+
+// Runs in <head> before first paint: marks <html> during the season so the server-rendered festive pieces show
+// without a layout shift. Outside the season they stay `display: none` (see app/styles/christmas.css)
+export const CHRISTMAS_PRE_PAINT_SCRIPT = `try{var d=new Date(),v=(d.getMonth()+1)*100+d.getDate();if(v>=${
+  CHRISTMAS_SEASON.START.MONTH * 100 + CHRISTMAS_SEASON.START.DAY
+}||v<=${CHRISTMAS_SEASON.END.MONTH * 100 + CHRISTMAS_SEASON.END.DAY})document.documentElement.setAttribute("data-skyphr-christmas","")}catch(e){}`;
+
+// Hero snowfall flakes. Fixed values (not Math.random) so server and client HTML match. Negative delays spread the
+// flakes over the hero on first paint instead of all starting at the top
+export const CHRISTMAS_SNOWFLAKES = Array.from({ length: 24 }, (_, index) => {
+  const duration = 14 + ((index * 7) % 10);
+  return {
+    left: `${(index * 41 + 7) % 100}%`,
+    size: `${3 + (index % 4)}px`,
+    opacity: 0.35 + (index % 3) * 0.1,
+    duration: `${duration}s`,
+    delay: `-${(index * 13) % duration}s`,
+    drift: `${(index % 2 === 0 ? 1 : -1) * (12 + (index % 3) * 10)}px`,
+  };
+});
+
+// SkyAI navbar pill, Christmas season: each hover flips it white <-> red, with Santa's sleigh pulling the new colour in
+// (SkyAiNavPill). The easing is read from the `--ease-in-out` token; the fallback is the same curve
+export const CHRISTMAS_PILL_FLIP = {
+  HOVER_QUERY: "(hover: hover) and (pointer: fine)",
+  REDUCED_MOTION_QUERY: "(prefers-reduced-motion: reduce)",
+  DURATION_MS: 900,
+  FADE_MS: 200,
+  FALLBACK_EASING: "cubic-bezier(0.77, 0, 0.175, 1)",
+};

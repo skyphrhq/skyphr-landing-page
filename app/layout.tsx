@@ -3,7 +3,7 @@ import JsonLd from "@/app/components/JsonLd";
 import NavBarComponent from "@/app/components/navbar/navBar";
 import FooterScreen from "@/app/screens/common/footerScreen";
 import "@/app/styles/globals.css";
-import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
+import { CHRISTMAS_PRE_PAINT_SCRIPT, SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { createPageMetadata } from "@/app/utils/seo/metadata";
 import { generateOrganizationSchema, generateWebsiteSchema } from "@/app/utils/seo/schema";
 import type { Metadata } from "next";
@@ -59,6 +59,10 @@ export default function RootLayout({ children }: RootLayoutInterface) {
       dir="ltr"
       suppressHydrationWarning
       className={`${playfairDisplay.variable} ${inter.variable} ${instrumentSans.variable} antialiased`}>
+      <head>
+        {/* Turns the Christmas theme on before first paint, only during CHRISTMAS_SEASON */}
+        <script dangerouslySetInnerHTML={{ __html: CHRISTMAS_PRE_PAINT_SCRIPT }} />
+      </head>
       <body className="w-full">
         <JsonLd data={[generateOrganizationSchema(), generateWebsiteSchema()]} />
 

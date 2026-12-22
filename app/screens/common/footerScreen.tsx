@@ -1,7 +1,10 @@
 "use client";
 
+import SkyphrChristmasWhiteLogo from "@/app/assets/logo/skyphr-christmas-logo-transparent-white.webp";
 import SkyphrWhiteLogo from "@/app/assets/logo/skyphr-logo-transparent-white.webp";
+import ChristmasNote from "@/app/components/christmasNote";
 import CookiePreferencesButton from "@/app/components/cookiePreferencesButton";
+import { CHRISTMAS_THEME_DATA } from "@/app/content/pageContent/christmas.data";
 import { EXTRA_PAGE_LINKS_DATA, NAVBAR_LINKS_DATA } from "@/app/content/pageContent/navbar.data";
 import { SOCIAL_LINKS } from "@/app/content/pageContent/socilaLinks.data";
 import { FindNavItem } from "@/app/utils/helpers/helper";
@@ -139,7 +142,17 @@ function FooterScreen() {
                     title="Skyphr"
                     width={220}
                     height={57}
-                    className="w-55 h-14.25 object-contain -ml-2.5"
+                    className="skyphr-christmas-off w-55 h-14.25 object-contain -ml-2.5"
+                  />
+                  {/* Seasonal logo with a Santa hat, swapped in only during CHRISTMAS_SEASON */}
+                  <Image
+                    src={SkyphrChristmasWhiteLogo}
+                    alt="Skyphr"
+                    title="Skyphr"
+                    width={216}
+                    height={70}
+                    sizes="216px"
+                    className="skyphr-christmas w-54 h-17.5 object-contain"
                   />
                 </div>
                 <p className="text-neutral-300 text-sm leading-6">
@@ -257,6 +270,7 @@ function FooterScreen() {
           <p className="text-(--footer-links-color) text-sm">
             © {new Date().getFullYear()} Skyphr. All rights reserved.
           </p>
+          <ChristmasNote text={CHRISTMAS_THEME_DATA.footerNote} className="text-(--text-white-color)" />
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/privacy-policy"
