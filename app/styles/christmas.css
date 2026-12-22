@@ -158,16 +158,17 @@ html[data-skyphr-christmas] .skyphr-navbar-main-wrapper .skyai-nav-pill:hover .s
   animation-delay: -2.2s;
 }
 
-/* Red face: same layout as the pill content (same padding and gap), white on red. Hidden (clipped away) by default */
+/* Red face: same layout as the pill content (inherits its alignment, padding and gap), white on red. Hidden (clipped away) by default */
 .skyphr-navbar-main-wrapper .skyai-nav-pill-red {
   position: absolute;
   inset: 0;
   z-index: 1;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 0 20px;
+  /* Copy the pill's own layout so both faces line up exactly at any width (left-aligned in the full-width mobile menu) */
+  justify-content: inherit;
+  gap: inherit;
+  padding: inherit;
   isolation: isolate;
   pointer-events: none;
   background-image: linear-gradient(
