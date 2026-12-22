@@ -64,6 +64,21 @@ For LLMs and AI agents, this file summarizes the public Skyphr website and point
 - [Online Yoga Course Platform](https://skyphr.com/portfolio/online-yoga-course-platform): Custom e-learning platform for yoga educator Kratika Saraswat with course sales, protected video streaming, Razorpay payments and student management.
 - [SS Consultants UK – Lead Generation Website](https://skyphr.com/portfolio/ss-consultants-uk-cms-website): Next.js and Payload CMS website for a UK heating services company with a multi-step boiler quote form and SMS-verified leads.
 
+## Blog Posts
+
+- [AI Voice Agent for Business: How It Works and Why It Pays Off](https://skyphr.com/blog/ai-voice-agent-for-business): What an AI voice agent does for a business, where it pays off, what it costs and how to set one up.
+- [24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do](https://skyphr.com/blog/how-24-7-ai-voice-agents-capture-after-hours-leads): How an AI voice agent answers after-hours calls, qualifies prospects and books meetings into the calendar and CRM.
+- [How AI Is Revolutionizing Hospital Management Systems](https://skyphr.com/blog/ai-hospital-management-systems): AI for bed allocation, staff scheduling, early-warning alerts, inventory and EHR integration in hospitals.
+- [Biometric Authentication in Mobile Apps: Beyond Face ID](https://skyphr.com/blog/biometric-authentication-in-mobile-apps): Guide to passkeys, liveness detection, injection attacks, fallback design, and GDPR/DPDP considerations for mobile biometric login.
+- [Gamification in Health and Fitness Apps: Balancing Fun and Effectiveness](https://skyphr.com/blog/gamification-in-health-and-fitness-apps): How streaks, challenges and rewards build habits in health and fitness apps, and where gamification backfires.
+- [Generative AI for CEOs: 10 Things You Should Know](https://skyphr.com/blog/generative-ai-for-ceos): How generative AI works, real use cases, risks, costs, and how to pick a first AI project.
+- [Questions to Ask When Implementing AI](https://skyphr.com/blog/questions-to-ask-when-implementing-ai): Checklist covering AI strategy, data, integration, security, cost and choosing an AI partner.
+- [From Reacting to Predicting: The Shift Every Brand Needs to Make](https://skyphr.com/blog/from-reacting-to-predicting-ai-for-business): Using AI to predict demand, churn and cash flow from existing ERP and CRM data.
+- [The True Cost of Technical Debt at Enterprise Scale](https://skyphr.com/blog/true-cost-of-technical-debt-enterprise-scale): Why technical debt compounds, why rewrites fail, and how architecture reviews reduce the cost.
+- [6 Success Stories Where Application Modernization Helped Reduce Tech Debt](https://skyphr.com/blog/application-modernization-success-stories-reduce-tech-debt): Real examples of modernizing legacy apps to cut tech debt and costs without a full rebuild.
+- [9 Signs Your Website or App Needs a UX Redesign](https://skyphr.com/blog/ux-redesign-signs-website-app): Nine signs a product needs a UX redesign, what waiting costs, and how to fix it.
+- [What Is a Sovereign Cloud? Why Is It Important?](https://skyphr.com/blog/what-is-a-sovereign-cloud): How sovereign cloud works, how it differs from public cloud, and why it matters under India's DPDP Act.
+
 ## Services
 
 - [UI UX Design](https://skyphr.com/services/ui-ux-design): Product discovery, wireframes, user interface design, usability, accessibility-minded UX, and conversion-focused product experience work.
