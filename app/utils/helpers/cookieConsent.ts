@@ -101,7 +101,7 @@ export const GetGoogleConsentState = (choices: CookieConsentChoices) => {
 };
 
 // Sends the choice to GTM: Consent Mode update (GA4 / Google Ads honour it) + a custom event used as the
-// trigger for the Clarity tag. `function` + `arguments` on purpose: gtag only accepts the arguments object.
+// trigger for the Clarity and Meta Pixel tags. `function` + `arguments` on purpose: gtag only accepts the arguments object.
 export function PushGoogleConsent(mode: "default" | "update", choices: CookieConsentChoices) {
   window.dataLayer = window.dataLayer || [];
 

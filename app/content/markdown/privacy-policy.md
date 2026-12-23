@@ -7,7 +7,7 @@ description: "Read Skyphr's Privacy Policy to understand how we collect, use, st
 
 We keep your data handling clear, careful, and limited to what helps us operate Skyphr and respond to your requests.
 
-**Last Updated:** 7 December 2026
+**Last Updated:** 23 December 2026
 
 Welcome to Skyphr ("Company," "we," "our," or "us"). We are committed to protecting your privacy and ensuring transparency about how we collect, use, store, and protect your personal information.
 
@@ -133,7 +133,7 @@ The cookies and technologies we use are:
 - **IPinfo (IPinfo, functional):** Looks up your approximate country from your IP address to pre-fill the phone code on our contact forms. Sets no cookie. Runs only with your consent.
 - **_ga, _ga_* (Google Analytics, analytics):** Distinguish visitors and sessions so we can measure website traffic and page performance. Expire after up to 2 years.
 - **_clck, _clsk, CLID, SM, MUID, MR, SRM_B, ANONCHK (Microsoft Clarity, analytics):** Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognize the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.
-- **Marketing technologies:** We do not currently use any marketing or advertising cookies. If we add advertising measurement in future (for example Google Ads, Microsoft Advertising, LinkedIn or Meta), we will list it here and it will run only if you allow "Marketing" in Cookie Preferences.
+- **_fbp, _fbc, fr (Meta Pixel, marketing):** Tells Meta (Facebook, Instagram) which pages you visit on our site so we can measure how our ads perform and show our ads to people who have visited it. _fbp and _fbc are set on skyphr.com and expire after 3 months; fr is set on facebook.com and expires after 3 months. Runs only if you allow "Marketing" in Cookie Preferences.
 
 ## 6. How We Share Information
 

@@ -29,7 +29,7 @@ const loadsGtm = (choices?: CookieConsentChoices) => !!choices && (choices.analy
 const getServerSnapshot = () => null;
 
 // DPDP Act 2023: no analytics / advertising processing until the visitor opts in (Sec 6(1)),
-// and withdrawing must be as easy as giving consent (Sec 6(4)). GTM (GA4, Microsoft Clarity) loads only from here.
+// and withdrawing must be as easy as giving consent (Sec 6(4)). GTM (GA4, Microsoft Clarity, Meta Pixel) loads only from here.
 function CookieConsentManager() {
   const rawConsent = useSyncExternalStore(SubscribeCookieConsent, GetCookieConsentRaw, getServerSnapshot);
   const consent = useMemo(() => (rawConsent ? ParseCookieConsent(rawConsent) : null), [rawConsent]);

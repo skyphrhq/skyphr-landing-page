@@ -69,7 +69,7 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
     highlightedTitle: "Policy",
     description:
       "We keep your data handling clear, careful, and limited to what helps us operate Skyphr and respond to your requests.",
-    lastUpdated: "7 December 2026",
+    lastUpdated: "23 December 2026",
   },
   sections: [
     {
@@ -372,9 +372,9 @@ export const PRIVACY_POLICY_PAGE_DATA: PrivacyPolicyPageData = {
                 "Record how visitors interact with pages (clicks, scrolling, heatmaps and session recordings) so we can improve usability. MUID, MR and SRM_B are set on Microsoft domains (clarity.ms, bing.com) to recognize the same browser. _clck, CLID, MUID and SRM_B expire after up to 1 year, _clsk after 1 day, MR after 7 days, ANONCHK after 10 minutes, and SM at the end of the session.",
             },
             {
-              label: "Marketing technologies:",
+              label: "_fbp, _fbc, fr (Meta Pixel, marketing):",
               description:
-                "We do not currently use any marketing or advertising cookies. If we add advertising measurement in future (for example Google Ads, Microsoft Advertising, LinkedIn or Meta), we will list it here and it will run only if you allow \"Marketing\" in Cookie Preferences.",
+                "Tells Meta (Facebook, Instagram) which pages you visit on our site so we can measure how our ads perform and show our ads to people who have visited it. _fbp and _fbc are set on skyphr.com and expire after 3 months; fr is set on facebook.com and expires after 3 months. Runs only if you allow \"Marketing\" in Cookie Preferences.",
             },
           ],
         },

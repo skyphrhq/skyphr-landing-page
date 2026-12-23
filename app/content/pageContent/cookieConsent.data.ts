@@ -45,8 +45,8 @@ export const COOKIE_CONSENT_DATA: CookieConsentDataInterface = {
       id: "marketing",
       title: "Marketing",
       description:
-        "Measures how our ads perform and which campaigns bring visitors to the site. We don't use any marketing tools today; if we add them, they will only run if you switch this on.",
-      providers: "None at present (for example Google Ads, Microsoft Advertising, LinkedIn or Meta in future)",
+        "Measures how our ads perform and which campaigns bring visitors to the site, and lets us show our ads to people who have visited it.",
+      providers: "Meta Pixel (Facebook, Instagram)",
     },
   ],
   footerLinkLabel: "Cookie Preferences",
