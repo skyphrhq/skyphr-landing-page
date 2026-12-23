@@ -43,7 +43,9 @@ export interface NavbarLinksInterface {
   panelLayout?: "LINKS" | "CARDS";
   // Shown on the link's product card when its category uses panelLayout: "CARDS"
   icon?: IconType;
-  // Product card look: NIGHT = deep night gradient + live voice wave (Sky), INDIGO = brand-blue gradient + scan bars
+  // Product logo on its card, shown instead of `icon` when set (e.g. the Sky app logo)
+  logo?: StaticImageData;
+  // Product card preview: NIGHT = live Sky call (navSkyPreview), INDIGO = SkyLens audit (navSkyLensPreview)
   cardTheme?: "NIGHT" | "INDIGO";
 }
 
@@ -412,6 +414,8 @@ export interface SkyVoiceHeroSection extends HeroSection {
   chip?: string;
   console: SkyVoiceCallConsoleData;
   stackNote?: string;
+  // Short proof points under the CTAs ("Answers 24/7", ...)
+  highlights?: string[];
 }
 
 // Home "Our Products" card for Sky: copy, CTAs and the call snippet are taken from AI_VOICE_AGENT_PAGE_DATA,
@@ -520,10 +524,102 @@ export interface SkyVoiceAfterCallCard extends SkyVoiceInfoCardData {
   points: string[];
 }
 
+// One saved call as your team sees it: summary (pending → ready), outcome, lead fields and the transcript
+export type SkyVoiceCallOutcomeId = "BOOKED" | "LEAD" | "ENQUIRY" | "DROPPED" | "SILENT";
+
+export interface SkyVoiceCallOutcome {
+  id: SkyVoiceCallOutcomeId;
+  label: string;
+  description: string;
+}
+
+export interface SkyVoiceCallRecordLine {
+  time: string;
+  speaker: SkyVoiceSpeaker;
+  name: string;
+  text: string;
+}
+
+export interface SkyVoiceCallRecord {
+  title: string;
+  caller: { name: string; detail: string };
+  meta: string;
+  outcome: { label: string; id: SkyVoiceCallOutcomeId };
+  summary: { label: string; pendingLabel: string; readyLabel: string; text: string };
+  leadTitle: string;
+  lead: SkyVoiceCallFlowDetail[];
+  transcriptTitle: string;
+  transcript: SkyVoiceCallRecordLine[];
+}
+
 export interface SkyVoiceAfterCallSection {
   id?: string;
   header: SectionHeader;
   cards: SkyVoiceAfterCallCard[];
+  record?: SkyVoiceCallRecord;
+  outcomesTitle?: string;
+  outcomes?: SkyVoiceCallOutcome[];
+}
+
+// Icon + title + one line, used in the transfer and hours sections
+export interface SkyVoiceFeaturePoint {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+}
+
+// "Hands off to your team": human transfer, contacts rung in priority order with fallback
+export type SkyVoiceTransferAttempt = "BUSY" | "NO_ANSWER" | "SKIPPED" | "CONNECTED";
+
+export interface SkyVoiceTransferContact {
+  name: string;
+  role: string;
+  // 1 rings first
+  priority: number;
+  // What happens to this contact in the demo call
+  attempt: SkyVoiceTransferAttempt;
+  attemptLabel: string;
+  hours?: string;
+}
+
+export interface SkyVoiceTransferSection {
+  id?: string;
+  header: SectionHeader;
+  points: SkyVoiceFeaturePoint[];
+  demo: {
+    title: string;
+    request: { speaker: SkyVoiceSpeaker; name: string; text: string };
+    priorityLabel: string;
+    ringingLabel: string;
+    contacts: SkyVoiceTransferContact[];
+    reportTitle: string;
+    report: SkyVoiceCallFlowDetail[];
+  };
+}
+
+// "Transfer hours": team hours + one contact's hours, combined into when that contact can take a transfer
+// Times are "HH:MM" (24h); a day with no ranges is closed. Overnight windows are already split across the two days
+export interface SkyVoiceHoursDay {
+  day: string;
+  team: [string, string][];
+  contact: [string, string][];
+  // Small note on the row, e.g. "Split shift" or "Overnight, continues Sat"
+  note?: string;
+}
+
+export interface SkyVoiceHoursSection {
+  id?: string;
+  header: SectionHeader;
+  points: SkyVoiceFeaturePoint[];
+  schedule: {
+    title: string;
+    timezone: string;
+    legend: { team: string; contact: string; effective: string };
+    closedLabel: string;
+    days: SkyVoiceHoursDay[];
+    // Shown under the grid: what happens to a contact outside their hours
+    footnote: string;
+  };
 }
 
 export interface SkyVoiceTrustPrinciple extends SkyVoiceInfoCardData {
@@ -552,6 +648,8 @@ export interface AiVoiceAgentPageDataInterface extends Omit<CommonPageDataInterf
   demoVideo?: SkyVoiceDemoVideoSection;
   callFlow?: SkyVoiceCallFlowSection;
   whoFor?: SkyVoiceWhoForSection;
+  transfer?: SkyVoiceTransferSection;
+  hours?: SkyVoiceHoursSection;
   afterCall?: SkyVoiceAfterCallSection;
   trust?: SkyVoiceTrustSection;
 }

@@ -1414,6 +1414,58 @@ export const AI_VOICE_AGENT_FAQ_DATA: FaqCommonCardData[] = [
       </p>
     ),
   },
+  {
+    question: "Can Sky transfer a call to a person on my team?",
+    answer: (
+      <p>
+        Yes, if you turn <span className="font-semibold">human transfer</span> on. You add transfer contacts with a
+        name, phone number and role, and choose the order they ring in. If a contact is busy, declines or doesn&apos;t
+        answer, Sky tries the next person on the list.
+      </p>
+    ),
+  },
+  {
+    question: "Can I control when my team receives transferred calls?",
+    answer: (
+      <p>
+        Yes. You can set <span className="font-semibold">transfer hours for the whole team</span> and separate hours
+        for each contact, including split shifts and overnight windows. Sky works out availability in your timezone and
+        skips anyone who is outside their hours when the call comes in.
+      </p>
+    ),
+  },
+  {
+    question: "What does my team get after each call?",
+    answer: (
+      <p>
+        A timestamped <span className="font-semibold">transcript</span> of both sides of the call, a short{" "}
+        <span className="font-semibold">summary</span>, the lead details Sky captured and an{" "}
+        <span className="font-semibold">outcome</span>: booked, lead, enquiry, dropped or silent. If a transfer was
+        requested, you also see why, who was tried and whether a person connected.
+      </p>
+    ),
+  },
+  {
+    question: "Is Sky an AI phone receptionist?",
+    answer: (
+      <p>
+        Yes. Sky works as an <span className="font-semibold">AI phone receptionist</span> for inbound calls. It
+        answers every call 24/7, answers questions from the information you approve, takes messages for your staff,
+        qualifies leads, books appointments on Cal.com and transfers the caller to your team when a person is needed.
+      </p>
+    ),
+  },
+  {
+    question: "Can Sky answer after-hours calls for clinics, law firms and home services?",
+    answer: (
+      <p>
+        Yes. Sky answers <span className="font-semibold">after-hours and weekend calls</span> so callers are not sent
+        to voicemail. A clinic can let patients book appointments, a law firm can capture new client enquiries, and a
+        home service company can take job details. Your team can review the transcript, summary and lead details
+        afterwards.
+      </p>
+    ),
+  },
 ];
 export const AI_CONSULTING_FAQ_DATA: FaqCommonCardData[] = [
   {

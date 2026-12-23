@@ -30,6 +30,14 @@ export const FormatCallTime = (totalSeconds: number) =>
 // Client-only: call from effects or event handlers, never during render (the server has no window)
 export const PrefersReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+// For useSyncExternalStore(SubscribeReducedMotion, PrefersReducedMotion, () => false): reads the setting during
+// render (no setState in an effect) and updates if the visitor changes it
+export const SubscribeReducedMotion = (onChange: () => void) => {
+  const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+};
+
 // "2026-09-21T09:00:00+05:30" -> "Sep 21, 2026". Uses the date part only, so the day never shifts with the timezone
 export const FormatBlogDate = (isoDate: string) => {
   const datePart = isoDate.slice(0, 10);
@@ -152,3 +160,20 @@ export const PickFaqItems = (items: FaqCommonCardData[], questions: string[]): F
 
     return { ...item, question: item.question.trim() };
   });
+
+// "09:30" -> 570 minutes from midnight; "24:00" -> 1440 (end of day)
+export const TimeToMinutes = (time: string) => {
+  const [hours, minutes] = time.split(":").map(Number);
+  return (hours || 0) * 60 + (minutes || 0);
+};
+
+// Union of time ranges in minutes: sorted, with overlapping or touching ranges merged into one
+export const MergeTimeRanges = (ranges: [number, number][]) => {
+  const sorted = [...ranges].filter(([start, end]) => end > start).sort((a, b) => a[0] - b[0]);
+  return sorted.reduce<[number, number][]>((merged, [start, end]) => {
+    const last = merged[merged.length - 1];
+    if (last && start <= last[1]) last[1] = Math.max(last[1], end);
+    else merged.push([start, end]);
+    return merged;
+  }, []);
+};

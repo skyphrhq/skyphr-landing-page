@@ -16,7 +16,11 @@ function SkyVoiceCallFlowBookStage({ data }: SkyVoiceCallFlowBookStageInterface)
     () => {
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.fromTo(".skyai-voice-flow-in", SKY_VOICE_CALL_FLOW_STAGE_ANIMATION.FROM, SKY_VOICE_CALL_FLOW_STAGE_ANIMATION.TO);
+        gsap.fromTo(
+          ".skyai-voice-flow-in",
+          SKY_VOICE_CALL_FLOW_STAGE_ANIMATION.FROM,
+          SKY_VOICE_CALL_FLOW_STAGE_ANIMATION.TO,
+        );
         // The booked slot pops in once Sky has offered it
         gsap.fromTo(
           ".skyai-voice-flow-slot-pick",
@@ -30,33 +34,37 @@ function SkyVoiceCallFlowBookStage({ data }: SkyVoiceCallFlowBookStageInterface)
 
   return (
     <div ref={containerRef} className="flex w-full max-w-105 flex-col gap-3.5 font-instrument-sans">
-      <div data-flow-delay={0.1} className="skyai-voice-flow-in skyai-voice-card rounded-[18px] px-4.5 py-4">
+      <div
+        data-flow-delay={0.1}
+        className="skyai-voice-flow-in skyai-voice-card rounded-[18px] px-3.5 py-3.5 sm:px-4.5 sm:py-4">
         <div className="mb-3 flex items-center gap-2 text-[13px] font-semibold text-(--cta-button-background)">
           <LuCalendarCheck aria-hidden="true" className="size-4" />
           {data.calendarTitle}
         </div>
         {/* Visual only; the bubble below says which slot is offered */}
-        <div aria-hidden="true" className="grid grid-cols-[44px_repeat(5,1fr)] items-center gap-1.5">
+        <div
+          aria-hidden="true"
+          className="grid grid-cols-[34px_repeat(5,1fr)] items-center gap-1 sm:grid-cols-[44px_repeat(5,1fr)] sm:gap-1.5">
           <span />
           {data.days.map((day) => (
-            <b key={day} className="text-center text-xs font-semibold text-(--skyai-voice-muted)">
+            <b key={day} className="text-center text-[11px] font-semibold sm:text-xs text-(--skyai-voice-muted)">
               {day}
             </b>
           ))}
           {data.times.map((time) => (
             <Fragment key={time}>
-              <em className="text-xs not-italic tabular-nums text-(--skyai-voice-subtle)">{time}</em>
+              <em className="text-[11px] not-italic tabular-nums sm:text-xs text-(--skyai-voice-subtle)">{time}</em>
               {data.days.map((day) => {
                 const slotId = `${day}-${time}`;
                 return (
                   <span
                     key={slotId}
                     className={twMerge(
-                      "skyai-voice-flow-slot relative h-6.5 rounded-lg",
+                      "skyai-voice-flow-slot relative h-6 rounded-md sm:h-6.5 sm:rounded-lg",
                       data.busySlots.includes(slotId) && "is-busy",
                     )}>
                     {slotId === data.bookedSlot && (
-                      <span className="skyai-voice-flow-slot-pick absolute -inset-px rounded-lg" />
+                      <span className="skyai-voice-flow-slot-pick absolute -inset-px rounded-md sm:rounded-lg" />
                     )}
                   </span>
                 );

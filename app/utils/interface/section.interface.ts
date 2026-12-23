@@ -20,6 +20,8 @@ import type {
   SkyVoiceCallFlowSection,
   SkyVoiceDemoVideoSection,
   SkyVoiceHeroSection,
+  SkyVoiceHoursSection,
+  SkyVoiceTransferSection,
   SkyVoiceTrustSection,
   SkyVoiceWhoForSection,
 } from "@/app/utils/interface/data.interface";
@@ -234,6 +236,16 @@ export interface SkyVoiceWhoForSectionInterface {
 
 export interface SkyVoiceAfterCallSectionInterface {
   data: SkyVoiceAfterCallSection;
+  classNames?: string;
+}
+
+export interface SkyVoiceTransferSectionInterface {
+  data: SkyVoiceTransferSection;
+  classNames?: string;
+}
+
+export interface SkyVoiceHoursSectionInterface {
+  data: SkyVoiceHoursSection;
   classNames?: string;
 }
 

@@ -8,6 +8,8 @@ import SkyVoiceAfterCallSection from "@/app/screens/skyVoiceAfterCallSection";
 import SkyVoiceCallFlowSection from "@/app/screens/skyVoiceCallFlowSection";
 import SkyVoiceDemoVideoSection from "@/app/screens/skyVoiceDemoVideoSection";
 import SkyVoiceHeroSection from "@/app/screens/skyVoiceHeroSection";
+import SkyVoiceHoursSection from "@/app/screens/skyVoiceHoursSection";
+import SkyVoiceTransferSection from "@/app/screens/skyVoiceTransferSection";
 import SkyVoiceTrustSection from "@/app/screens/skyVoiceTrustSection";
 import SkyVoiceWhoForSection from "@/app/screens/skyVoiceWhoForSection";
 import { COMMON_SECTION_PADDING } from "@/app/utils/constants/common.constant";
@@ -43,20 +45,22 @@ function AiVoiceAgentPage() {
       id: "https://skyphr.com/ai-voice-agent#software",
       name: "Sky",
       alternateName: "Sky AI Voice Agent",
-      // Keep in step with the page: inLanguage = the demo's language options in aiVoiceAgent.data.ts (hero.console.languages)
       description:
-        "Multilingual AI voice agent for 24/7 call answering, lead qualification, appointment booking, message taking and call transcription.",
+        "AI voice calling agent and AI phone receptionist for 24/7 inbound call answering, lead qualification, Cal.com appointment booking, human call transfer and call transcripts.",
       url: "https://skyphr.com/ai-voice-agent",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Cloud-based (SaaS)",
-      inLanguage: ["en", "hi", "es", "fr", "de"],
       featureList: [
-        "24/7 AI call answering",
-        "Multilingual support",
+        "24/7 AI call answering for inbound calls",
+        "AI phone receptionist",
         "Lead qualification",
-        "Appointment booking",
+        "Appointment booking on Cal.com",
         "Message taking for staff",
+        "Human call transfer with priority order and fallback",
+        "Transfer hours per team and per contact",
         "Call transcription",
+        "Call outcome tagging",
+        "Post-call summaries and lead extraction",
       ],
     }),
     AI_VOICE_AGENT_PAGE_DATA.faq ? generateFaqSchema(AI_VOICE_AGENT_PAGE_DATA.faq.faqsItems) : null,
@@ -88,14 +92,24 @@ function AiVoiceAgentPage() {
           <SkyVoiceCallFlowSection data={AI_VOICE_AGENT_PAGE_DATA.callFlow} />
         </section>
       )}
-      {AI_VOICE_AGENT_PAGE_DATA?.whoFor && (
+      {AI_VOICE_AGENT_PAGE_DATA?.transfer && (
         <section className="w-full h-auto">
-          <SkyVoiceWhoForSection data={AI_VOICE_AGENT_PAGE_DATA.whoFor} />
+          <SkyVoiceTransferSection data={AI_VOICE_AGENT_PAGE_DATA.transfer} />
+        </section>
+      )}
+      {AI_VOICE_AGENT_PAGE_DATA?.hours && (
+        <section className="w-full h-auto">
+          <SkyVoiceHoursSection data={AI_VOICE_AGENT_PAGE_DATA.hours} />
         </section>
       )}
       {AI_VOICE_AGENT_PAGE_DATA?.afterCall && (
         <section className="w-full h-auto">
           <SkyVoiceAfterCallSection data={AI_VOICE_AGENT_PAGE_DATA.afterCall} />
+        </section>
+      )}
+      {AI_VOICE_AGENT_PAGE_DATA?.whoFor && (
+        <section className="w-full h-auto">
+          <SkyVoiceWhoForSection data={AI_VOICE_AGENT_PAGE_DATA.whoFor} />
         </section>
       )}
       {AI_VOICE_AGENT_PAGE_DATA?.trust && (

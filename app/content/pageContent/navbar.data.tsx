@@ -1,3 +1,4 @@
+import SKY_VOICE_AGENT_LOGO from "@/app/assets/webp/navbar/sky-voice-agent-logo.webp";
 import { NavbarLinksInterface } from "@/app/utils/interface/data.interface";
 import { LuScanSearch } from "react-icons/lu";
 import { PiWaveformBold } from "react-icons/pi";
@@ -444,6 +445,7 @@ export const NAVBAR_LINKS_DATA: NavbarLinksInterface[] = [
             target: "_self",
             priority: 0.8,
             icon: PiWaveformBold,
+            logo: SKY_VOICE_AGENT_LOGO,
             cardTheme: "NIGHT",
             dropDown: [],
           },

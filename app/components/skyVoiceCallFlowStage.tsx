@@ -57,19 +57,19 @@ function SkyVoiceCallFlowStage({ data, steps, activeIndex, isAnimating, classNam
       ref={stageRef}
       aria-live="polite"
       className={twMerge(
-        "skyai-voice-card relative flex min-h-107.5 flex-col overflow-hidden rounded-3xl xmd:min-h-117.5",
+        "skyai-voice-card relative flex min-h-92 flex-col overflow-hidden rounded-3xl sm:min-h-107.5 xmd:min-h-117.5",
         className,
       )}>
       <span
         aria-hidden="true"
-        className="skyai-voice-flow-stage-glow pointer-events-none absolute top-[55%] left-1/2 size-105 -translate-x-1/2 -translate-y-1/2 rounded-full"
+        className="skyai-voice-flow-stage-glow pointer-events-none absolute top-[55%] left-1/2 size-80 -translate-x-1/2 sm:size-105 -translate-y-1/2 rounded-full"
       />
-      <div className="skyai-voice-line-border relative flex items-center gap-2 border-b px-5.5 py-4.5 font-instrument-sans text-[13px] font-semibold text-(--text-main-color)">
+      <div className="skyai-voice-line-border relative hidden items-center gap-2 border-b lg:flex px-5.5 py-4.5 font-instrument-sans text-[13px] font-semibold text-(--text-main-color)">
         <span aria-hidden="true" className="skyai-voice-live-dot size-2 rounded-full" />
         <span className="tabular-nums">{step.time}</span>
         {step.title}
       </div>
-      <div ref={innerRef} className="relative grid flex-1 place-items-center px-4 py-5 sm:p-7">
+      <div ref={innerRef} className="relative grid flex-1 place-items-center px-3.5 py-6 sm:p-7">
         {displayedIndex === 0 && <SkyVoiceCallFlowRingStage data={data.ring} isAnimating={isAnimating} />}
         {displayedIndex === 1 && <SkyVoiceCallFlowGreetStage data={data.greet} />}
         {displayedIndex === 2 && <SkyVoiceCallFlowUnderstandStage data={data.understand} />}

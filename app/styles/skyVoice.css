@@ -12,12 +12,7 @@
       color-mix(in srgb, var(--cta-button-background) 3%, transparent) 0 1px,
       transparent 1px 80px
     ),
-    linear-gradient(
-      180deg,
-      var(--root-white-color) 0%,
-      var(--skyai-voice-bg-mid) 55%,
-      var(--skyai-voice-bg-end) 100%
-    );
+    linear-gradient(180deg, var(--root-white-color) 0%, var(--skyai-voice-bg-mid) 55%, var(--skyai-voice-bg-end) 100%);
 }
 
 .skyai-voice-blob {
@@ -88,10 +83,11 @@
   border: 1px solid color-mix(in srgb, var(--root-white-color) 90%, transparent);
   -webkit-backdrop-filter: blur(20px) saturate(1.3);
   backdrop-filter: blur(20px) saturate(1.3);
+  /* Soft and layered: a hairline ring, a 1px contact shadow and a short, faint drop. No big blurred halo */
   box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--skyai-navy) 6%, transparent),
-    0 2px 4px color-mix(in srgb, var(--skyai-navy) 4%, transparent),
-    0 40px 100px -40px color-mix(in srgb, var(--skyai-navy) 45%, transparent);
+    0 0 0 1px color-mix(in srgb, var(--skyai-navy) 7%, transparent),
+    0 1px 2px color-mix(in srgb, var(--skyai-navy) 5%, transparent),
+    0 12px 28px -16px color-mix(in srgb, var(--skyai-navy) 16%, transparent);
 }
 
 .skyai-voice-stage {
@@ -113,11 +109,6 @@
   box-shadow:
     0 1px 0 var(--root-white-color) inset,
     0 10px 24px -12px color-mix(in srgb, var(--skyai-navy) 35%, transparent);
-}
-.skyai-voice-avatar-sky {
-  background: linear-gradient(160deg, var(--skyai-voice-periwinkle), var(--cta-button-background) 55%, var(--skyai-navy));
-  color: var(--root-white-color);
-  box-shadow: 0 12px 28px -10px color-mix(in srgb, var(--cta-button-background) 60%, transparent);
 }
 
 /* ---------- Waveform bars ---------- */
@@ -149,77 +140,15 @@
   animation: skyai-voice-eq-calm 2.8s ease-in-out infinite;
 }
 
-/* ---------- Orb ---------- */
-.skyai-voice-orb-glow {
-  background: radial-gradient(
-    circle,
-    color-mix(in srgb, var(--skyai-voice-indigo) 55%, transparent),
-    transparent 70%
-  );
-  filter: blur(28px);
-}
-
 /* The orb video has a flat light background and a particle haze; fade its edges so it never shows as a square */
 .skyai-voice-orb-video {
   -webkit-mask-image: radial-gradient(circle at center, black 52%, transparent 70%);
   mask-image: radial-gradient(circle at center, black 52%, transparent 70%);
 }
 
-/* ---------- Call control ---------- */
-.skyai-voice-call-end {
-  background: linear-gradient(180deg, var(--skyai-voice-red-light), var(--skyai-voice-red));
-  box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--skyai-voice-red) 70%, transparent);
-}
-.skyai-voice-call-start {
-  background: linear-gradient(180deg, var(--skyai-voice-green-light), var(--skyai-voice-green));
-  box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--skyai-voice-green) 70%, transparent);
-}
-.skyai-voice-call-replay {
-  background: var(--text-main-color);
-  box-shadow: 0 12px 26px -12px color-mix(in srgb, var(--text-main-color) 70%, transparent);
-}
-
-/* ---------- Transcript ---------- */
-.skyai-voice-line-dot-sky {
-  background-color: var(--cta-button-background);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--cta-button-background) 15%, transparent);
-}
-
-.skyai-voice-caret {
-  display: inline-block;
-  width: 2px;
-  height: 1em;
-  margin-left: 2px;
-  vertical-align: -2px;
-  background-color: var(--cta-button-background);
-  animation: skyai-voice-blink 0.8s infinite;
-}
-
 .skyai-voice-booked {
   background: linear-gradient(180deg, var(--skyai-voice-success-bg), var(--skyai-voice-success-bg-end));
   border: 1px solid var(--skyai-voice-success-border);
-}
-
-/* Keep the transcript scrollable without a heavy scrollbar */
-.skyai-voice-scroll {
-  scrollbar-width: thin;
-  scrollbar-color: var(--skyai-voice-idle) transparent;
-}
-
-/* ===== Call flow ("What happens in 90 seconds") =====
- * All motion is GSAP (skyVoiceCallFlowSection.tsx + the stage components). These are only the static looks.
- * Default states here are the final ones, so reduced motion and pre-hydration HTML look complete.
- */
-.skyai-voice-panel {
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--root-white-color) 50%, var(--skyai-voice-bg-mid)),
-    color-mix(in srgb, var(--skyai-voice-bg-mid) 50%, var(--skyai-voice-bg-end))
-  );
-  border: 1px solid color-mix(in srgb, var(--root-white-color) 90%, transparent);
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--skyai-navy) 6%, transparent),
-    0 40px 100px -50px color-mix(in srgb, var(--skyai-navy) 40%, transparent);
 }
 
 .skyai-voice-card {
@@ -228,45 +157,24 @@
   box-shadow: 0 18px 40px -30px color-mix(in srgb, var(--skyai-navy) 50%, transparent);
 }
 
-/* ---------- Scrubber ---------- */
-.skyai-voice-flow-track {
-  background-color: color-mix(in srgb, var(--skyai-voice-idle) 40%, var(--skyai-lavender-soft));
-}
-.skyai-voice-flow-fill {
-  background: linear-gradient(90deg, var(--cta-button-background), var(--skyai-voice-periwinkle));
-}
-.skyai-voice-flow-dot {
-  background-color: var(--root-white-color);
-  border: 2px solid color-mix(in srgb, var(--skyai-voice-idle) 70%, var(--skyai-lavender-border));
-}
-/* Layers stacked on the dot; GSAP fades them in as the fill reaches the dot */
-.skyai-voice-flow-dot-done {
-  background-color: var(--root-white-color);
-  border: 2px solid var(--cta-button-background);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--cta-button-background) 12%, transparent);
-}
-.skyai-voice-flow-dot-complete {
-  background-color: var(--cta-button-background);
-  box-shadow:
-    0 0 0 5px color-mix(in srgb, var(--cta-button-background) 16%, transparent),
-    0 0 18px 2px color-mix(in srgb, var(--cta-button-background) 45%, transparent);
-}
-
-/* ---------- Steps ---------- */
-.skyai-voice-flow-step {
-  transition:
-    background-color 0.35s ease,
-    box-shadow 0.35s ease;
-}
-/* Shared "raised" white card: the active call-flow step and the active industry row */
-.skyai-voice-raised {
-  background-color: var(--root-white-color);
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--skyai-navy) 8%, transparent),
-    0 18px 40px -26px color-mix(in srgb, var(--skyai-navy) 45%, transparent);
-}
-
 /* ---------- Stage ---------- */
+/* Mobile step bar: the active segment fills over the auto-advance time (duration set inline) */
+.skyai-voice-flow-progress {
+  transform: scaleX(0);
+  animation: skyai-voice-flow-progress linear forwards;
+}
+@keyframes skyai-voice-flow-progress {
+  to {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skyai-voice-flow-progress {
+    animation: none;
+    transform: scaleX(1);
+  }
+}
+
 .skyai-voice-flow-stage-glow {
   background: radial-gradient(
     circle,
@@ -291,7 +199,7 @@
 
 .skyai-voice-bubble-sky {
   background: linear-gradient(160deg, var(--skyai-voice-indigo), var(--cta-button-background));
-  box-shadow: 0 14px 30px -16px color-mix(in srgb, var(--cta-button-background) 70%, transparent);
+  box-shadow: 0 8px 18px -12px color-mix(in srgb, var(--cta-button-background) 55%, transparent);
 }
 
 .skyai-voice-flow-slot {
@@ -299,11 +207,7 @@
   border: 1px solid color-mix(in srgb, var(--cta-button-background) 12%, transparent);
 }
 .skyai-voice-flow-slot.is-busy {
-  background: repeating-linear-gradient(
-    135deg,
-    color-mix(in srgb, var(--skyai-navy) 4%, var(--root-white-color)) 0 6px,
-    color-mix(in srgb, var(--skyai-navy) 7%, var(--root-white-color)) 6px 12px
-  );
+  background-color: color-mix(in srgb, var(--skyai-navy) 4%, var(--root-white-color));
   border-color: transparent;
 }
 .skyai-voice-flow-slot-pick {
@@ -311,31 +215,12 @@
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--cta-button-background) 18%, transparent);
 }
 
-/* ===== Who it's for (industries) =====
- * GSAP fades these layers in and out (skyVoiceWhoForIndex / skyVoiceWhoForSection); gradients can't be tweened directly.
- */
-.skyai-voice-who-tile-active {
-  background: linear-gradient(160deg, var(--skyai-voice-indigo), var(--cta-button-background));
-  box-shadow: 0 8px 18px -8px color-mix(in srgb, var(--cta-button-background) 60%, transparent);
-}
-
 .skyai-voice-who-cta {
   box-shadow: 0 20px 50px -40px color-mix(in srgb, var(--skyai-navy) 45%, transparent);
 }
 
 /* ---------- Entrance animations ---------- */
-@keyframes skyai-voice-up {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-}
-@keyframes skyai-voice-rise {
-  from {
-    opacity: 0;
-    transform: translateY(40px) scale(0.98);
-  }
-}
+
 @keyframes skyai-voice-in {
   from {
     opacity: 0;
@@ -366,14 +251,6 @@
     transform: scaleY(0.6);
   }
 }
-
-/* Staggered page-load reveal; --skyai-voice-delay is set per element */
-.skyai-voice-reveal {
-  animation: skyai-voice-up 0.9s var(--skyai-voice-delay, 0s) cubic-bezier(0.2, 0.8, 0.2, 1) both;
-}
-.skyai-voice-rise {
-  animation: skyai-voice-rise 1.2s 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
 .skyai-voice-enter {
   animation: skyai-voice-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
@@ -385,17 +262,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .skyai-voice-reveal,
-  .skyai-voice-rise,
   .skyai-voice-enter,
   .skyai-voice-enter-pop,
   .skyai-voice-blink,
-  .skyai-voice-caret,
   .skyai-voice-bars.is-active span {
     animation: none;
   }
-  .skyai-voice-bars span,
-  .skyai-voice-flow-step {
+  .skyai-voice-bars span {
     transition: none;
   }
 }
@@ -440,6 +313,23 @@
 @media (prefers-reduced-motion: reduce) {
   .skyai-voice-spotlight-ring,
   .skyai-voice-spotlight-typing span {
+    animation: none;
+  }
+}
+
+/* ---------- Human transfer demo ---------- */
+/* Soft ring pulsing out of the "Ringing" pill while Sky calls a contact */
+.skyai-voice-transfer-ping {
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--cta-button-background) 45%, transparent);
+  animation: skyai-voice-transfer-ping 1.2s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+}
+@keyframes skyai-voice-transfer-ping {
+  to {
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--cta-button-background) 0%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skyai-voice-transfer-ping {
     animation: none;
   }
 }

@@ -1,17 +1,19 @@
 ---
-title: "AI Voice Agent Services for Businesses | Sky by Skyphr"
-description: "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call."
+title: "AI Voice Agent & AI Phone Receptionist | Sky by Skyphr"
+description: "Sky is an AI voice calling agent that answers business calls 24/7, books on Cal.com, transfers calls to your team and saves transcripts. Try the demo."
 ---
 
 # AI Voice Agent for Your Business
 
-Sky is live in beta
-
-Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.
+Sky is an AI voice calling agent and AI phone receptionist built by Skyphr. It answers inbound business calls 24/7, understands what callers need, answers from your approved information, qualifies leads, books appointments on Cal.com, and transfers the call to your team when a person is needed.
 
 [Book a Free Demo Call](https://cal.com/skyphr/sky-demo)
 
 [Try Sky: 022 6423 2076](tel:+912264232076)
+
+- Answers 24/7
+- Books on Cal.com
+- Hands off to your team
 
 ### Live Call Demo
 
@@ -30,9 +32,9 @@ Transcript language: English | हिन्दी | Español | Français | Deuts
 
 [Don't see your language? Book a call to see a live AI voice agent demo.](https://cal.com/skyphr/sky-demo)
 
-## What happens in 90 seconds
+## Automated Call Answering in 90 Seconds
 
-One real conversation can go from the first ring to a qualified lead, booked appointment, and complete call record.
+See how Sky's 24/7 inbound call answering works: one real conversation goes from the first ring to a qualified lead, an appointment booked on Cal.com, and a complete call record.
 
 ### 0:00 — The Phone Rings
 
@@ -54,9 +56,110 @@ When an appointment or meeting is required, Sky checks your connected calendar, 
 
 After the call, the important information is available for your team, including the caller details, conversation transcript, enquiry information, and appointment details.
 
-## Built for Businesses That Can't Miss a Call
+## AI Call Transfer to Your Team
 
-If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business, including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.
+When a caller needs a person, Sky transfers the call to a human on your team. Priority call routing rings your contacts in the order you choose, skips anyone outside their hours, and falls back to the next person if nobody picks up.
+
+- **Rings in the order you choose:** Add transfer contacts with a name, phone number and role, and decide who rings first.
+- **Falls back to the next person:** If a contact is busy, declines or doesn't answer, Sky tries the next one on the list.
+- **Reported after every call:** See whether a transfer was asked for, why, who was tried and whether a person connected.
+- **Only on if you want it:** Human transfer is optional. Turn it on for your business when your team is ready to take calls.
+
+### Transfer in progress
+
+Caller: "Can I speak to someone about my treatment plan?"
+
+1. Dr. Amir Khan, Clinical lead (Mon to Fri, 9:00 to 17:00): Outside hours, skipped
+2. Sarah Lee, Front desk: Busy, trying next
+3. James Wood, Practice manager: Connected
+
+Transfer report: Transfer requested: Yes. Reason: Treatment plan question. Attempts: Skipped, busy, answered. Connected to: James Wood.
+
+## Call Routing That Follows Your Team's Hours
+
+Set time-based transfer rules once for the whole team, then add hours for each person, including split shifts and overnight cover. Sky combines them in your timezone and only rings the people who are available when the call comes in.
+
+- **Team hours plus personal hours:** Team-wide hours apply to everyone, and each contact can add their own hours on top.
+- **Split shifts:** Up to four time ranges a day. Overlapping ranges are merged for you.
+- **Overnight cover:** A window that runs past midnight carries over into the next day.
+- **Days off:** Leave a day empty and that day is marked unavailable.
+- **Your timezone:** Availability is worked out in your business's timezone.
+- **No hours set? Always on:** If you don't set any hours, contacts can take a transfer at any time.
+
+### When Sarah can take a transfer (Europe/London)
+
+| Day | Team hours | Sarah's hours | Can take transfers | Note |
+|---|---|---|---|---|
+| Mon | 09:00–17:00 | 07:30–10:00 | 07:30–17:00 | Overlap merged |
+| Tue | 09:00–17:00 | 09:00–12:00, 13:00–15:00 | 09:00–17:00 | Split shift |
+| Wed | 09:00–17:00 | 16:00–20:00 | 09:00–20:00 | |
+| Thu | 09:00–17:00 | 09:00–17:00 | 09:00–17:00 | |
+| Fri | 09:00–17:00 | 18:00–24:00 | 09:00–17:00, 18:00–24:00 | Overnight, continues Sat |
+| Sat | 10:00–14:00 | 00:00–02:00 | 00:00–02:00, 10:00–14:00 | From Friday night |
+| Sun | — | — | Unavailable | Day off |
+
+When a call comes in, Sky only rings contacts who are inside their combined hours. Anyone outside them is skipped and the next person on the list is tried.
+
+## Every Call Ends With a Transcript and Summary
+
+When a call ends, Sky saves the full call transcript, writes a post-call summary, extracts the lead details and tags the call with an outcome: booked, lead, enquiry, dropped or silent. No sticky notes. No trying to remember conversations. No callbacks just to find out what the customer wanted.
+
+### Call record
+
+Emma Clarke, Bright Smile Dental, Manchester · Thursday · 1 min 30 s · English · Outcome: Booked
+
+**Summary (Ready):** Clinic owner wants an online booking system for new and existing patients. Consultation booked for Thursday at 4:30 PM.
+
+**Lead details:** Name: Emma Clarke. Phone: +44 7700 900123. Company: Bright Smile Dental. Needs: Online booking system. Timeline: Wants to talk this week. Booking: Thu, 4:30 PM, 30 min.
+
+**Transcript:**
+
+- 0:12 **Caller:** I run a dental clinic in Manchester. Can you build us an online booking system?
+- 0:21 **Sky:** Absolutely. Is it for new patients, existing ones, or both?
+- 1:10 **Sky:** Thursday at 4:30 PM is free for a 30-minute call. Shall I book it?
+- 1:18 **Caller:** Yes, that works.
+
+### Every call gets an outcome
+
+- **Booked:** A meeting or appointment went on the calendar.
+- **Lead:** A potential customer, with details saved for follow-up.
+- **Enquiry:** A question was answered or a message taken.
+- **Dropped:** The call ended before the conversation finished.
+- **Silent:** Nobody spoke on the line.
+
+### The Full Call Transcript
+
+Both sides of the conversation, turn by turn, saved automatically when the call ends.
+
+- Complete record of every call
+- Caller and Sky, turn by turn
+- Timestamped and easy to review
+- Saved automatically after the call
+
+### A Summary and the Lead
+
+Sky writes a short summary of the call and pulls out the details your team needs to follow up.
+
+- Short call summary, marked ready when it's done
+- Caller name, phone number and email
+- Company or reason for calling
+- Service and requirements
+- Budget and timeline, when the caller shares them
+- Booking details, when a meeting was booked
+
+### The Booking on Your Calendar
+
+Sky checks your Cal.com availability, confirms the time with the caller and only then creates the booking.
+
+- Booking happens only after caller confirmation
+- Calendar availability is checked before booking
+- Appointment details are captured
+- Confirmation can be sent to the caller
+- Helps reduce scheduling friction and double bookings
+
+## An AI Receptionist for Businesses That Can't Miss a Call
+
+If your phone generates customers, every unanswered call can become a missed opportunity. From AI phone booking for clinics to intake for law firms and after-hours call answering for home services, Sky is configured around your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.
 
 ### Clinics
 
@@ -184,41 +287,6 @@ If your business receives customer calls, Sky can be configured around your work
 
 [Talk to Us About Your Calls](/contact)
 
-## Every call ends with something useful
-
-When Sky finishes a call, your team has the information required to continue the customer journey. No sticky notes. No trying to remember conversations. No unnecessary callbacks just to discover what the customer wanted.
-
-### The Full Call Transcript
-
-Every conversation can be captured as a structured transcript so your team can quickly understand what was discussed.
-
-- Complete conversation record
-- Both sides of the conversation
-- Timestamped and easy to review
-- Automatically saved after the call
-- Useful for follow-up and internal review
-
-### The Lead, Ready to Follow Up
-
-Sky captures important caller information so potential customers do not disappear into voicemail.
-
-- Caller name and phone number
-- Email when provided or required
-- Reason for calling
-- Requested service
-- Lead requirements and relevant details
-- Appointment or consultation information
-
-### The Booking on Your Calendar
-
-When a caller wants to schedule a meeting, Sky can connect with your scheduling system and book an available time after confirming it with the caller.
-
-- Booking happens only after caller confirmation
-- Appointment details are captured
-- Calendar availability is checked before booking
-- Confirmation can be sent to the caller
-- Helps reduce scheduling friction and double bookings
-
 ## A Voice Agent You Stay in Control Of
 
 Sky talks to your customers on behalf of your business, so its conversations need to follow your rules. Your business controls what Sky knows, what it can say, what it can do, and when it should hand a conversation to your team.
@@ -308,6 +376,26 @@ AI voice agents can support many businesses that depend on inbound phone calls, 
 ### Can Sky handle calls when our team is already busy?
 
 Yes. Sky can answer calls when your staff are serving customers, attending meetings, working on-site, or otherwise unavailable. This helps businesses reduce missed calls and capture more enquiries without interrupting ongoing work.
+
+### Can Sky transfer a call to a person on my team?
+
+Yes, if you turn human transfer on. You add transfer contacts with a name, phone number and role, and choose the order they ring in. If a contact is busy, declines or doesn't answer, Sky tries the next person on the list.
+
+### Can I control when my team receives transferred calls?
+
+Yes. You can set transfer hours for the whole team and separate hours for each contact, including split shifts and overnight windows. Sky works out availability in your timezone and skips anyone who is outside their hours when the call comes in.
+
+### What does my team get after each call?
+
+A timestamped transcript of both sides of the call, a short summary, the lead details Sky captured and an outcome: booked, lead, enquiry, dropped or silent. If a transfer was requested, you also see why, who was tried and whether a person connected.
+
+### Is Sky an AI phone receptionist?
+
+Yes. Sky works as an AI phone receptionist for inbound calls. It answers every call 24/7, answers questions from the information you approve, takes messages for your staff, qualifies leads, books appointments on Cal.com and transfers the caller to your team when a person is needed.
+
+### Can Sky answer after-hours calls for clinics, law firms and home services?
+
+Yes. Sky answers after-hours and weekend calls so callers are not sent to voicemail. A clinic can let patients book appointments, a law firm can capture new client enquiries, and a home service company can take job details. Your team can review the transcript, summary and lead details afterwards.
 
 ## Automate Your Business Calls With AI
 

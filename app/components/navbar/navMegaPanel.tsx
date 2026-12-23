@@ -141,7 +141,7 @@ function NavMegaPanel({ item, panelId, isOpen, pathname, onNavigate, onBack, cla
                     </p>
                     <ul
                       aria-labelledby={`${panelId}-${group?.id}`}
-                      className="grid grid-cols-1 gap-4 pt-4 xmd:grid-cols-2">
+                      className="grid grid-cols-1 gap-4 pt-4 xmd:grid-cols-2 xmd:gap-6">
                       {group?.dropDown?.map((link) => (
                         <li key={link?.id}>
                           <NavProductCard item={link} isPanelOpen={isOpen} pathname={pathname} onNavigate={onNavigate} />

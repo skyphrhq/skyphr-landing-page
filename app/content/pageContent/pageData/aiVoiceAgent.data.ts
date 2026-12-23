@@ -7,38 +7,47 @@ import {
   LuBookOpenCheck,
   LuBriefcase,
   LuCalendarCheck,
+  LuCalendarClock,
+  LuCalendarX,
   LuCheck,
+  LuClipboardList,
   LuClock,
   LuDatabase,
   LuFileText,
+  LuGlobe,
   LuHouse,
   LuListChecks,
+  LuListOrdered,
   LuMail,
   LuMessageSquareWarning,
+  LuMoon,
+  LuPhoneForwarded,
   LuScale,
   LuScissors,
   LuShieldCheck,
+  LuSparkles,
+  LuSplit,
   LuStethoscope,
-  LuUserRound,
+  LuToggleRight,
   LuWrench,
 } from "react-icons/lu";
 
 export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
   metadata: {
-    title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
+    title: "AI Voice Agent & AI Phone Receptionist | Sky by Skyphr",
     description:
-      "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
+      "Sky is an AI voice calling agent that answers business calls 24/7, books on Cal.com, transfers calls to your team and saves transcripts. Try the demo.",
     openGraph: {
-      title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
+      title: "AI Voice Agent & AI Phone Receptionist | Sky by Skyphr",
       description:
-        "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
+        "Sky is an AI voice calling agent that answers business calls 24/7, books on Cal.com, transfers calls to your team and saves transcripts. Try the demo.",
       images: "/og-image/ai-voice-agent.png",
       type: "website",
     },
     twitter: {
-      title: "AI Voice Agent Services for Businesses | Sky by Skyphr",
+      title: "AI Voice Agent & AI Phone Receptionist | Sky by Skyphr",
       description:
-        "Sky answers your business calls 24/7, captures every lead and handles common questions in a natural voice. Hear a real demo call.",
+        "Sky is an AI voice calling agent that answers business calls 24/7, books on Cal.com, transfers calls to your team and saves transcripts. Try the demo.",
       creator: "@skyphrhq",
       site: "@skyphrhq",
       images: "/og-image/ai-voice-agent.png",
@@ -49,7 +58,6 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
   },
   hero: {
     id: "sky-voice-agent",
-    chip: "Sky is live in beta",
     header: {
       title: [
         [{ text: "AI" }, { text: "Voice" }, { text: "Agent" }],
@@ -62,7 +70,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       description: [
         [
           {
-            text: "Sky is an intelligent AI voice agent built by Skyphr to automate business phone calls. It answers incoming calls in real time, understands customer needs, responds to approved enquiries, qualifies leads, and books appointments while keeping your team informed.",
+            text: "Sky is an AI voice calling agent and AI phone receptionist built by Skyphr. It answers inbound business calls 24/7, understands what callers need, answers from your approved information, qualifies leads, books appointments on Cal.com, and transfers the call to your team when a person is needed.",
           },
         ],
       ],
@@ -81,6 +89,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
         variant: "CTA_SECONDARY",
       },
     ],
+    highlights: ["Answers 24/7", "Books on Cal.com", "Hands off to your team"],
     console: {
       caller: { name: "Caller", role: "Dental clinic, Manchester" },
       sky: { name: "Sky", role: "Skyphr AI agent", initial: "S" },
@@ -286,16 +295,16 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
     id: "how-a-call-works",
     header: {
       title: [
-        [{ text: "What" }, { text: "happens" }, { text: "in" }],
+        [{ text: "Automated" }, { text: "Call" }, { text: "Answering" }],
         [
-          { text: "90", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
-          { text: "seconds", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+          { text: "in 90", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+          { text: "Seconds", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
         ],
       ],
       description: [
         [
           {
-            text: "One real conversation can go from the first ring to a qualified lead, booked appointment, and complete call record.",
+            text: "See how Sky's 24/7 inbound call answering works: one real conversation goes from the first ring to a qualified lead, an appointment booked on Cal.com, and a complete call record.",
           },
         ],
       ],
@@ -399,7 +408,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
     id: "who-its-for",
     header: {
       title: [
-        [{ text: "Built" }, { text: "for" }, { text: "Businesses" }],
+        [{ text: "An" }, { text: "AI" }, { text: "Receptionist" }, { text: "for" }, { text: "Businesses" }],
         [
           { text: "That", variant: "italic" },
           { text: "Can't", variant: "italic" },
@@ -410,7 +419,7 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       description: [
         [
           {
-            text: "If your phone generates customers, every unanswered call can become a missed opportunity. Sky is configured around your business, including your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.",
+            text: "If your phone generates customers, every unanswered call can become a missed opportunity. From AI phone booking for clinics to intake for law firms and after-hours call answering for home services, Sky is configured around your services, opening hours, approved answers, booking process, qualification questions, and escalation rules.",
           },
         ],
       ],
@@ -542,20 +551,163 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       button: { label: "Talk to Us About Your Calls", href: "/contact", variant: "CTA_PRIMARY" },
     },
   },
-  afterCall: {
-    id: "after-the-call",
+  transfer: {
+    id: "human-transfer",
     header: {
       title: [
-        [{ text: "Every" }, { text: "call" }, { text: "ends" }, { text: "with" }],
+        [{ text: "AI" }, { text: "Call" }, { text: "Transfer" }],
         [
-          { text: "something", variant: "italic", classNames: "skyai-voice-headline-accent px-2" },
-          { text: "useful", variant: "italic", classNames: "skyai-voice-headline-accent px-2" },
+          { text: "to Your", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+          { text: "Team", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
         ],
       ],
       description: [
         [
           {
-            text: "When Sky finishes a call, your team has the information required to continue the customer journey. No sticky notes. No trying to remember conversations. No unnecessary callbacks just to discover what the customer wanted.",
+            text: "When a caller needs a person, Sky transfers the call to a human on your team. Priority call routing rings your contacts in the order you choose, skips anyone outside their hours, and falls back to the next person if nobody picks up.",
+          },
+        ],
+      ],
+    },
+    points: [
+      {
+        icon: createElement(LuListOrdered),
+        title: "Rings in the order you choose",
+        description: "Add transfer contacts with a name, phone number and role, and decide who rings first.",
+      },
+      {
+        icon: createElement(LuPhoneForwarded),
+        title: "Falls back to the next person",
+        description: "If a contact is busy, declines or doesn't answer, Sky tries the next one on the list.",
+      },
+      {
+        icon: createElement(LuClipboardList),
+        title: "Reported after every call",
+        description: "See whether a transfer was asked for, why, who was tried and whether a person connected.",
+      },
+      {
+        icon: createElement(LuToggleRight),
+        title: "Only on if you want it",
+        description: "Human transfer is optional. Turn it on for your business when your team is ready to take calls.",
+      },
+    ],
+    demo: {
+      title: "Transfer in progress",
+      request: { speaker: "caller", name: "Caller", text: "Can I speak to someone about my treatment plan?" },
+      priorityLabel: "Priority",
+      ringingLabel: "Ringing",
+      contacts: [
+        {
+          name: "Dr. Amir Khan",
+          role: "Clinical lead",
+          priority: 1,
+          hours: "Mon to Fri, 9:00 to 17:00",
+          attempt: "SKIPPED",
+          attemptLabel: "Outside hours, skipped",
+        },
+        { name: "Sarah Lee", role: "Front desk", priority: 2, attempt: "BUSY", attemptLabel: "Busy, trying next" },
+        { name: "James Wood", role: "Practice manager", priority: 3, attempt: "CONNECTED", attemptLabel: "Connected" },
+      ],
+      reportTitle: "Transfer report",
+      report: [
+        { label: "Transfer requested", value: "Yes" },
+        { label: "Reason", value: "Treatment plan question" },
+        { label: "Attempts", value: "Skipped, busy, answered" },
+        { label: "Connected to", value: "James Wood" },
+      ],
+    },
+  },
+  hours: {
+    id: "transfer-hours",
+    header: {
+      title: [
+        [{ text: "Call" }, { text: "Routing" }, { text: "That" }, { text: "Follows" }],
+        [
+          { text: "Your", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+          { text: "Team's", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+          { text: "Hours", variant: "italic", classNames: "skyai-voice-headline-accent pr-[0.06em]" },
+        ],
+      ],
+      description: [
+        [
+          {
+            text: "Set time-based transfer rules once for the whole team, then add hours for each person, including split shifts and overnight cover. Sky combines them in your timezone and only rings the people who are available when the call comes in.",
+          },
+        ],
+      ],
+    },
+    points: [
+      {
+        icon: createElement(LuCalendarClock),
+        title: "Team hours plus personal hours",
+        description: "Team-wide hours apply to everyone, and each contact can add their own hours on top.",
+      },
+      {
+        icon: createElement(LuSplit),
+        title: "Split shifts",
+        description: "Up to four time ranges a day. Overlapping ranges are merged for you.",
+      },
+      {
+        icon: createElement(LuMoon),
+        title: "Overnight cover",
+        description: "A window that runs past midnight carries over into the next day.",
+      },
+      {
+        icon: createElement(LuCalendarX),
+        title: "Days off",
+        description: "Leave a day empty and that day is marked unavailable.",
+      },
+      {
+        icon: createElement(LuGlobe),
+        title: "Your timezone",
+        description: "Availability is worked out in your business's timezone.",
+      },
+      {
+        icon: createElement(LuClock),
+        title: "No hours set? Always on",
+        description: "If you don't set any hours, contacts can take a transfer at any time.",
+      },
+    ],
+    schedule: {
+      title: "When Sarah can take a transfer",
+      timezone: "Europe/London",
+      legend: { team: "Team hours", contact: "Sarah's own hours", effective: "Can take transfers" },
+      closedLabel: "Unavailable",
+      days: [
+        { day: "Mon", team: [["09:00", "17:00"]], contact: [["07:30", "10:00"]], note: "Overlap merged" },
+        {
+          day: "Tue",
+          team: [["09:00", "17:00"]],
+          contact: [
+            ["09:00", "12:00"],
+            ["13:00", "15:00"],
+          ],
+          note: "Split shift",
+        },
+        { day: "Wed", team: [["09:00", "17:00"]], contact: [["16:00", "20:00"]] },
+        { day: "Thu", team: [["09:00", "17:00"]], contact: [["09:00", "17:00"]] },
+        { day: "Fri", team: [["09:00", "17:00"]], contact: [["18:00", "24:00"]], note: "Overnight, continues Sat" },
+        { day: "Sat", team: [["10:00", "14:00"]], contact: [["00:00", "02:00"]], note: "From Friday night" },
+        { day: "Sun", team: [], contact: [], note: "Day off" },
+      ],
+      footnote:
+        "When a call comes in, Sky only rings contacts who are inside their combined hours. Anyone outside them is skipped and the next person on the list is tried.",
+    },
+  },
+  afterCall: {
+    id: "after-the-call",
+    header: {
+      title: [
+        [{ text: "Every" }, { text: "Call" }, { text: "Ends" }, { text: "With" }],
+        [
+          { text: "a Transcript", variant: "italic", classNames: "skyai-voice-headline-accent px-2" },
+          { text: "and Summary", variant: "italic", classNames: "skyai-voice-headline-accent px-2" },
+        ],
+      ],
+      description: [
+        [
+          {
+            text: "When a call ends, Sky saves the full call transcript, writes a post-call summary, extracts the lead details and tags the call with an outcome: booked, lead, enquiry, dropped or silent. No sticky notes. No trying to remember conversations. No callbacks just to find out what the customer wanted.",
           },
         ],
       ],
@@ -564,43 +716,91 @@ export const AI_VOICE_AGENT_PAGE_DATA: AiVoiceAgentPageDataInterface = {
       {
         icon: createElement(LuFileText),
         title: "The Full Call Transcript",
-        description:
-          "Every conversation can be captured as a structured transcript so your team can quickly understand what was discussed.",
+        description: "Both sides of the conversation, turn by turn, saved automatically when the call ends.",
         points: [
-          "Complete conversation record",
-          "Both sides of the conversation",
+          "Complete record of every call",
+          "Caller and Sky, turn by turn",
           "Timestamped and easy to review",
-          "Automatically saved after the call",
-          "Useful for follow-up and internal review",
+          "Saved automatically after the call",
         ],
       },
       {
-        icon: createElement(LuUserRound),
-        title: "The Lead, Ready to Follow Up",
-        description:
-          "Sky captures important caller information so potential customers do not disappear into voicemail.",
+        icon: createElement(LuSparkles),
+        title: "A Summary and the Lead",
+        description: "Sky writes a short summary of the call and pulls out the details your team needs to follow up.",
         points: [
-          "Caller name and phone number",
-          "Email when provided or required",
-          "Reason for calling",
-          "Requested service",
-          "Lead requirements and relevant details",
-          "Appointment or consultation information",
+          "Short call summary, marked ready when it's done",
+          "Caller name, phone number and email",
+          "Company or reason for calling",
+          "Service and requirements",
+          "Budget and timeline, when the caller shares them",
+          "Booking details, when a meeting was booked",
         ],
       },
       {
         icon: createElement(LuCalendarCheck),
         title: "The Booking on Your Calendar",
         description:
-          "When a caller wants to schedule a meeting, Sky can connect with your scheduling system and book an available time after confirming it with the caller.",
+          "Sky checks your Cal.com availability, confirms the time with the caller and only then creates the booking.",
         points: [
           "Booking happens only after caller confirmation",
-          "Appointment details are captured",
           "Calendar availability is checked before booking",
+          "Appointment details are captured",
           "Confirmation can be sent to the caller",
           "Helps reduce scheduling friction and double bookings",
         ],
       },
+    ],
+    record: {
+      title: "Call record",
+      caller: { name: "Emma Clarke", detail: "Bright Smile Dental, Manchester" },
+      meta: "Thursday · 1 min 30 s · English",
+      outcome: { label: "Outcome", id: "BOOKED" },
+      summary: {
+        label: "Summary",
+        pendingLabel: "Writing summary",
+        readyLabel: "Ready",
+        text: "Clinic owner wants an online booking system for new and existing patients. Consultation booked for Thursday at 4:30 PM.",
+      },
+      leadTitle: "Lead details",
+      lead: [
+        { label: "Name", value: "Emma Clarke" },
+        { label: "Phone", value: "+44 7700 900123" },
+        { label: "Company", value: "Bright Smile Dental" },
+        { label: "Needs", value: "Online booking system" },
+        { label: "Timeline", value: "Wants to talk this week" },
+        { label: "Booking", value: "Thu, 4:30 PM, 30 min" },
+      ],
+      transcriptTitle: "Transcript",
+      transcript: [
+        {
+          time: "0:12",
+          speaker: "caller",
+          name: "Caller",
+          text: "I run a dental clinic in Manchester. Can you build us an online booking system?",
+        },
+        {
+          time: "0:21",
+          speaker: "sky",
+          name: "Sky",
+          text: "Absolutely. Is it for new patients, existing ones, or both?",
+        },
+        {
+          time: "1:10",
+          speaker: "sky",
+          name: "Sky",
+          text: "Thursday at 4:30 PM is free for a 30-minute call. Shall I book it?",
+        },
+        { time: "1:18", speaker: "caller", name: "Caller", text: "Yes, that works." },
+      ],
+    },
+    outcomesTitle: "Every call gets an outcome",
+    outcomes: [
+      { id: "BOOKED", label: "Booked", description: "A meeting or appointment went on the calendar." },
+      { id: "LEAD", label: "Lead", description: "A potential customer, with details saved for follow-up." },
+      { id: "ENQUIRY", label: "Enquiry", description: "A question was answered or a message taken." },
+      { id: "DROPPED", label: "Dropped", description: "The call ended before the conversation finished." },
+      { id: "SILENT", label: "Silent", description: "Nobody spoke on the line." },
     ],
   },
   trust: {

@@ -25,14 +25,21 @@ import {
   SkyVoiceCallFlowMessage,
   SkyVoiceCallFlowStages,
   SkyVoiceCallFlowStep,
+  SkyVoiceCallOutcome,
+  SkyVoiceCallRecord,
+  SkyVoiceFeaturePoint,
+  SkyVoiceHoursDay,
+  SkyVoiceHoursSection,
   SkyVoiceIndustry,
   SkyVoiceInfoCardData,
   SkyVoiceLanguage,
-  SkyVoiceLanguages,
   SkyVoiceParticipant,
   SkyVoiceScriptLine,
   SkyVoiceSpeaker,
   SkyVoiceSpotlight,
+  SkyVoiceTransferContact,
+  SkyVoiceTransferSection,
+  SkyVoiceTrustPrinciple,
   SkyVoiceWhoForSection,
 } from "@/app/utils/interface/data.interface";
 import {
@@ -325,18 +332,7 @@ export interface SkyAiModalInterface {
 
 export type SkyVoiceCallPhase = "idle" | "live" | "ended";
 
-export interface SkyVoiceCallConsoleInterface {
-  data: SkyVoiceCallConsoleData;
-  className?: string;
-}
 
-export interface SkyVoiceCallPartyInterface {
-  participant: SkyVoiceParticipant;
-  tone: SkyVoiceSpeaker;
-  avatar: React.ReactNode;
-  isSpeaking: boolean;
-  activityLabels: SkyVoiceCallConsoleData["activityLabels"];
-}
 
 export interface SkyVoiceWaveBarsInterface {
   tone: SkyVoiceSpeaker;
@@ -344,42 +340,13 @@ export interface SkyVoiceWaveBarsInterface {
   className?: string;
 }
 
-export interface SkyVoiceCallControlInterface {
-  phase: SkyVoiceCallPhase;
-  labels: SkyVoiceCallConsoleData["controlLabels"];
-  onStart: () => void;
-  onEnd: () => void;
-}
 
 export interface SkyVoiceOrbInterface {
   reducedMotion: boolean;
 }
 
-export interface SkyVoiceTranscriptLine extends SkyVoiceScriptLine {
-  timestamp: number;
-  // True while the typewriter is still writing this line (`text` is then the partial text)
-  isTyping?: boolean;
-}
 
-export interface SkyVoiceTranscriptInterface {
-  data: SkyVoiceCallConsoleData["transcript"];
-  languages: SkyVoiceLanguages;
-  language: SkyVoiceLanguage;
-  onLanguageChange: (code: string) => void;
-  names: Record<SkyVoiceSpeaker, string>;
-  lines: SkyVoiceTranscriptLine[];
-  // Lines that were already on screen at the last language switch; they fade back in one after another
-  staggeredLineCount: number;
-  phase: SkyVoiceCallPhase;
-}
 
-export interface SkyVoiceTranscriptLineInterface {
-  line: SkyVoiceTranscriptLine;
-  name: string;
-  // Language of the spoken text (the speaker name and timestamp stay as they are)
-  lang?: string;
-  enterDelayMs?: number;
-}
 
 export interface SkyVoiceBookedCardInterface {
   data: SkyVoiceLanguage["booked"];
@@ -387,46 +354,11 @@ export interface SkyVoiceBookedCardInterface {
   enterDelayMs?: number;
 }
 
-export interface SkyVoiceLanguageSelectorInterface {
-  data: SkyVoiceLanguages;
-  activeCode: string;
-  onChange: (code: string) => void;
-  className?: string;
-}
 
-export interface SkyVoiceLanguageChipInterface {
-  language: SkyVoiceLanguage;
-  isSelected: boolean;
-  onSelect: (code: string) => void;
-  className?: string;
-}
 
-export interface SkyVoiceCallFlowScrubberInterface {
-  steps: SkyVoiceCallFlowStep[];
-  activeIndex: number;
-  className?: string;
-}
 
-export interface SkyVoiceCallFlowScrubberMarkInterface {
-  time: string;
-  isDone: boolean;
-  isFirst: boolean;
-  isLast: boolean;
-}
 
-export interface SkyVoiceCallFlowStepsInterface {
-  steps: SkyVoiceCallFlowStep[];
-  activeIndex: number;
-  onSelect: (index: number) => void;
-  className?: string;
-}
 
-export interface SkyVoiceCallFlowStepInterface {
-  step: SkyVoiceCallFlowStep;
-  isActive: boolean;
-  isPast: boolean;
-  onSelect: () => void;
-}
 
 export interface SkyVoiceCallFlowStageInterface {
   data: SkyVoiceCallFlowStages;
@@ -471,34 +403,8 @@ export interface SkyVoiceCallFlowPillInterface {
   className?: string;
 }
 
-export interface SkyVoiceWhoForIndexInterface {
-  data: SkyVoiceWhoForSection;
-  activeIndex: number;
-  // Below xmd each detail opens under its own row (accordion); above it they share the right-hand column
-  isStacked: boolean;
-  isAnimating: boolean;
-  onSelect: (index: number) => void;
-  className?: string;
-}
 
-export interface SkyVoiceWhoForIndexRowInterface {
-  industry: SkyVoiceIndustry;
-  isActive: boolean;
-  tabId: string;
-  panelId: string;
-  onSelect: () => void;
-  onKeyDown: (event: React.KeyboardEvent<HTMLButtonElement>) => void;
-}
 
-export interface SkyVoiceWhoForDetailInterface {
-  industry: SkyVoiceIndustry;
-  labels: SkyVoiceWhoForSection["labels"];
-  isActive: boolean;
-  isAnimating: boolean;
-  tabId: string;
-  panelId: string;
-  className?: string;
-}
 
 export interface SkyVoiceWhoForGreetingInterface {
   name: string;
@@ -526,9 +432,111 @@ export interface SkyVoiceInfoCardPointsInterface {
   className?: string;
 }
 
-export interface SkyVoiceInfoCardPracticeInterface {
-  label: string;
-  text: string;
+
+// ===== /ai-voice-agent redesign =====
+// Hero: the demo call plays on a loop (Sky types, then speaks), the booking card lands at the end
+export interface SkyVoiceLiveCallCardInterface {
+  data: SkyVoiceCallConsoleData;
+  className?: string;
+}
+
+export interface SkyVoiceLiveCallLineInterface {
+  line: SkyVoiceScriptLine;
+  name: string;
+  lang?: string;
+}
+
+export interface SkyVoiceLiveCallTypingInterface {
+  className?: string;
+}
+
+// Call flow: one step in the scrolling list next to the sticky stage
+export interface SkyVoiceFlowStepItemInterface {
+  step: SkyVoiceCallFlowStep;
+  index: number;
+  isActive: boolean;
+  onSelect: () => void;
+  className?: string;
+}
+
+// Call flow (below lg): one segment of the step progress bar
+export interface SkyVoiceFlowProgressTabInterface {
+  time: string;
+  state: "done" | "active" | "upcoming";
+  duration: number;
+  isRunning: boolean;
+  onSelect: () => void;
+  className?: string;
+}
+
+export interface SkyVoiceFeaturePointInterface {
+  data: SkyVoiceFeaturePoint;
+  className?: string;
+}
+
+export interface SkyVoiceTransferDemoInterface {
+  data: SkyVoiceTransferSection["demo"];
+  className?: string;
+}
+
+export interface SkyVoiceTransferContactRowInterface {
+  contact: SkyVoiceTransferContact;
+  // IDLE: not reached yet; RINGING: being called now; DONE: shows the attempt's outcome
+  state: "IDLE" | "RINGING" | "DONE";
+  ringingLabel: string;
+}
+
+export interface SkyVoiceHoursGridInterface {
+  data: SkyVoiceHoursSection["schedule"];
+  className?: string;
+}
+
+export interface SkyVoiceHoursRowInterface {
+  day: SkyVoiceHoursDay;
+  closedLabel: string;
+}
+
+export interface SkyVoiceHoursBarInterface {
+  // One block of combined hours, [start, end] in minutes from midnight
+  range: [number, number];
+  // Team hours (minutes); the parts of the block they cover are drawn in brand blue, the rest is the contact's own
+  teamRanges: [number, number][];
+  className?: string;
+}
+
+export interface SkyVoiceCallRecordInterface {
+  data: SkyVoiceCallRecord;
+  outcomesTitle?: string;
+  outcomes?: SkyVoiceCallOutcome[];
+  className?: string;
+}
+
+export interface SkyVoiceOutcomeChipInterface {
+  outcome: SkyVoiceCallOutcome;
+  isActive?: boolean;
+  className?: string;
+}
+
+export interface SkyVoiceIndustryTabInterface {
+  industry: SkyVoiceIndustry;
+  isActive: boolean;
+  tabId: string;
+  panelId: string;
+  onSelect: () => void;
+  onKeyDown: (event: React.KeyboardEvent<HTMLButtonElement>) => void;
+}
+
+export interface SkyVoiceIndustryPanelInterface {
+  industry: SkyVoiceIndustry;
+  labels: SkyVoiceWhoForSection["labels"];
+  tabId: string;
+  panelId: string;
+  className?: string;
+}
+
+export interface SkyVoiceGuardrailCardInterface {
+  data: SkyVoiceTrustPrinciple;
+  practiceLabel: string;
   className?: string;
 }
 
@@ -656,8 +664,8 @@ export interface NavProductCardInterface {
   className?: string;
 }
 
-export interface NavProductScanBarsInterface {
-  // Sweeps the scan line only while the panel is open
+export interface NavProductPreviewInterface {
+  // Runs the preview's animation only while its panel is open
   isActive: boolean;
   className?: string;
 }

@@ -81,6 +81,12 @@ export const SKY_VOICE_ORB_VIDEO: VideoOptionsInterface = {
 // From this width the /ai-voice-agent demo video starts as a mini player and grows on scroll (same as --breakpoint-xlg)
 export const SKY_VOICE_DEMO_VIDEO_EXPAND_MIN_WIDTH = 1200;
 // The mini player on load: 300px wide (16:9), 50px from the right and bottom of the screen
+// Call flow step bar (below lg)
+export const SKY_VOICE_CALL_FLOW_LABELS = {
+  steps: "Call steps",
+  stepOf: (step: number, total: number) => `Step ${step} of ${total}`,
+};
+
 export const SKY_VOICE_DEMO_VIDEO_MINI = { width: 300, offset: 50 };
 
 export const SKY_AI_CONSULTATION_URL = "https://cal.com/skyphr/sky-demo";
@@ -118,6 +124,19 @@ export const NAV_MEGA_PANEL_HEADING_CLASS =
 export const NEW_TAB_SR_LABEL = "(opens in a new tab)";
 // Badge on a navbar product card when its page is the current one
 export const NAV_CURRENT_PAGE_LABEL = "Current page";
+// Labels inside the mini product previews on the navbar product cards. Decorative (aria-hidden): the card's name and
+// description carry the meaning. SkyLens scores are an illustration of the report, not a real audit
+export const NAV_PRODUCT_PREVIEW_LABELS = {
+  SKY: { LIVE: "Live call", BOOKED: "Appointment booked" },
+  SKY_LENS: {
+    URL: "yoursite.com",
+    SCORES: [
+      { LABEL: "Perf", VALUE: 94 },
+      { LABEL: "SEO", VALUE: 100 },
+      { LABEL: "UX", VALUE: 97 },
+    ],
+  },
+};
 
 // Christmas theme window, inclusive (month 1-12). It wraps the new year, so it ends on 1 January and switches off by
 // itself after that: no deploy needed to turn it on or off

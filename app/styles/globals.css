@@ -595,6 +595,115 @@
 }
 
 /* ---------- SkyAI navbar pill ---------- */
+/* ===== Navbar product cards (Products dropdown): light card + live mini product preview ===== */
+/* Lavender-tinted shadow, so the card floats on the white panel instead of sitting in a grey smudge */
+.skyphr-nav-product-card {
+  box-shadow:
+    0 1px 2px color-mix(in srgb, var(--skyai-navy) 6%, transparent),
+    0 10px 24px -12px color-mix(in srgb, var(--skyai-voice-indigo) 22%, transparent);
+}
+.skyphr-nav-product-card:hover,
+.skyphr-nav-product-card:focus-visible {
+  box-shadow:
+    0 1px 2px color-mix(in srgb, var(--skyai-navy) 6%, transparent),
+    0 24px 44px -18px color-mix(in srgb, var(--skyai-voice-indigo) 38%, transparent);
+}
+/* Dot grid behind the previews, fading out towards the bottom */
+.skyphr-nav-product-dots {
+  background-image: radial-gradient(color-mix(in srgb, var(--skyai-navy) 14%, transparent) 1px, transparent 1px);
+  background-size: 14px 14px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+/* Sky: rings ripple out of the still orb, the booking toast pops in on a loop */
+.skyphr-nav-sky-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--cta-button-background) 35%, transparent);
+  opacity: 0;
+}
+.skyphr-nav-sky-preview.is-active .skyphr-nav-sky-ring {
+  animation: skyphr-nav-sky-ripple 3.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+.skyphr-nav-sky-preview.is-active .skyphr-nav-sky-booked {
+  animation: skyphr-nav-sky-booked 6s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+}
+@keyframes skyphr-nav-sky-ripple {
+  0% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.4);
+  }
+}
+/* Hidden while Sky "talks", pops in, stays, then fades before the next loop */
+@keyframes skyphr-nav-sky-booked {
+  0%,
+  22% {
+    opacity: 0;
+    scale: 0.94;
+    translate: 0 6px;
+  }
+  30%,
+  88% {
+    opacity: 1;
+    scale: 1;
+    translate: 0 0;
+  }
+  96%,
+  100% {
+    opacity: 0;
+    scale: 0.97;
+    translate: 0 0;
+  }
+}
+
+/* SkyLens: a beam scans down the page, the score rings fill when the panel opens */
+.skyphr-nav-lens-beam {
+  opacity: 0;
+}
+.skyphr-nav-lens-preview.is-active .skyphr-nav-lens-beam {
+  animation: skyphr-nav-lens-scan 2.8s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+}
+.skyphr-nav-lens-ring {
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 1.1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.skyphr-nav-lens-preview.is-active .skyphr-nav-lens-ring {
+  stroke-dashoffset: calc(100 - var(--score));
+}
+@keyframes skyphr-nav-lens-scan {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  12% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(520%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skyphr-nav-sky-preview.is-active .skyphr-nav-sky-ring,
+  .skyphr-nav-sky-preview.is-active .skyphr-nav-sky-booked,
+  .skyphr-nav-lens-preview.is-active .skyphr-nav-lens-beam {
+    animation: none;
+  }
+  .skyphr-nav-lens-ring {
+    transition: none;
+    stroke-dashoffset: calc(100 - var(--score));
+  }
+}
+
 @property --skyai-pill-angle {
   syntax: "<angle>";
   inherits: false;
