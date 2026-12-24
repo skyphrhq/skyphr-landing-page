@@ -111,6 +111,8 @@ export interface BlogPostData extends BlogCmsPost {
 
 export interface BlogListingSection {
   header: SectionHeader;
+  // External publication link under the header (Skyphr Insights on Medium); opens in a new tab
+  publicationLink?: { label: string; href: string };
   readMoreLabel: string;
   featuredLabel: string;
   emptyStateLabel: string;

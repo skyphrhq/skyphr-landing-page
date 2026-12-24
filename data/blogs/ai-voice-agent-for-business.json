@@ -67,11 +67,17 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "CEO",
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
               },
-              "url": "https://skyphr.com/about-us"
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
+              ]
             },
             "publisher": {
               "@id": "https://skyphr.com/#organization"
@@ -107,7 +113,7 @@
         "title": "AI Voice Agent for Business: How It Works and What It Costs You Not to Have One",
         "excerpt": "Missed calls mean lost customers. An AI voice agent answers every call 24/7, holds natural conversations, books appointments and captures leads automatically, even at 2 a.m. In this guide, learn how AI voice agents work, how they compare to IVR, the best use cases by industry, and what to check before you invest in one for your business.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "8-10-2026",
         "image": {
           "url": "./public/blog/images/hero/ai-voice-agent-for-business-hero.webp",

@@ -7,6 +7,8 @@ description: "Practical insights from the Skyphr team on AI engineering, SaaS pr
 
 Notes from our team on AI engineering, SaaS products, modern web development and design that ships.
 
+[Also published on Medium: Skyphr Insights](https://medium.com/skyphr-insights)
+
 ## Articles
 
 <!-- cms:posts:start -->

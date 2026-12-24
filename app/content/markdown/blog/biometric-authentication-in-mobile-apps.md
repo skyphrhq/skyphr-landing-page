@@ -7,7 +7,7 @@ description: "Biometric authentication in mobile apps needs more than Face ID. L
 
 A face scan alone won't secure your app. Biometric authentication in mobile apps works when it unlocks a key your server can verify. In this guide, learn how passkeys work, where liveness detection fits, how to plan fallback, and what GDPR and DPDP mean for face data.
 
-By Varun Patel, CEO · 22-12-2026
+By Varun Patel, Founder & CEO · 22-12-2026
 
 Your app has Face ID login. A customer gets a new phone; the face scan no longer works, and the app falls back to a texted code. If a scammer can talk that customer out of the code, your strongest lock was never the one that mattered.
 

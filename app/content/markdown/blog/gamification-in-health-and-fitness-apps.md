@@ -7,7 +7,7 @@ description: "How gamification works in health and fitness apps: streaks, challe
 
 Most users quit health apps within weeks. Gamification uses streaks, challenges, badges and rewards to turn healthy habits into something people want to come back to, but done badly it creates guilt, burnout and empty engagement. In this guide, learn how gamification works in health and fitness apps, which mechanics actually change behavior, where it backfires and how to design it the right way.
 
-By Varun Patel, CEO · 25-11-2026
+By Varun Patel, Founder & CEO · 25-11-2026
 
 Someone downloads your fitness app on a Monday. They log three workouts, feel great, then miss a day. Then another. By the third week, the app is buried in a folder they never open. You paid to acquire that user, and they left before the habit ever formed.
 

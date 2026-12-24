@@ -1,3 +1,4 @@
+import { MEDIUM_PUBLICATION_URL } from "@/app/content/pageContent/socilaLinks.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { BlogListingPageDataInterface } from "@/app/utils/interface/data.interface";
 
@@ -37,6 +38,7 @@ export const BLOG_PAGE_DATA: BlogListingPageDataInterface = {
         ],
       ],
     },
+    publicationLink: { label: "Also published on Medium: Skyphr Insights", href: MEDIUM_PUBLICATION_URL },
     readMoreLabel: "Read article",
     featuredLabel: "Featured",
     emptyStateLabel: "New articles are on the way. Check back soon.",

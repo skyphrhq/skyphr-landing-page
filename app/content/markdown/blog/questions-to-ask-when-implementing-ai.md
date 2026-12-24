@@ -7,7 +7,7 @@ description: "The key questions to ask when implementing AI in your business: st
 
 Most AI projects fail before a single line of code is written. The wrong problem, messy data or unclear ownership can turn a promising idea into wasted budget. In this guide, learn the key questions to ask when implementing AI, how planned AI adoption compares to ad hoc experiments, what to ask your AI vendor, and how to set up your first project for success.
 
-By Varun Patel, CEO · 04-11-2026
+By Varun Patel, Founder & CEO · 04-11-2026
 
 You've seen the demos. A competitor says they've "added AI". Your team is excited, and a vendor has already sent a proposal. Then, three months and a big invoice later, the tool sits unused because nobody asked the right questions at the start.
 

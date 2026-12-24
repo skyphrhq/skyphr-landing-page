@@ -64,13 +64,16 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "Founder",
+              "jobTitle": "Founder & CEO",
               "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
               },
               "sameAs": [
-                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
               ]
             },
             "publisher": {
@@ -131,7 +134,7 @@
         "title": "Questions to Ask When Implementing AI: A Practical Checklist for Leaders",
         "excerpt": "Most AI projects fail before a single line of code is written. The wrong problem, messy data or unclear ownership can turn a promising idea into wasted budget. In this guide, learn the key questions to ask when implementing AI, how planned AI adoption compares to ad hoc experiments, what to ask your AI vendor, and how to set up your first project for success.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "04-11-2026",
         "image": {
           "url": "./public/blog/images/hero/questions-to-ask-when-implementing-ai-1900x997.webp",

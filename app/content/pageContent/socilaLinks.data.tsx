@@ -1,4 +1,7 @@
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter, FaYoutube } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaMedium, FaXTwitter, FaYoutube } from "react-icons/fa6";
+
+// Skyphr Insights, the company publication on Medium (footer icon, /blog header, article sidebar and schema sameAs)
+export const MEDIUM_PUBLICATION_URL = "https://medium.com/skyphr-insights";
 
 export const SOCIAL_LINKS = [
   {
@@ -26,6 +29,11 @@ export const SOCIAL_LINKS = [
     href: "https://www.youtube.com/@skyphrhq",
     label: "YouTube",
   },
+  {
+    icon: FaMedium,
+    href: MEDIUM_PUBLICATION_URL,
+    label: "Medium",
+  },
 ];
 
 // Google Business Profile (CID URL) and its Knowledge Graph entity, used for schema `hasMap` / `sameAs`
@@ -43,6 +51,7 @@ export const SAME_AS_URLS = [
   "https://github.com/skyphrhq",
   "https://www.upwork.com/agencies/2078348956463634174/",
   "https://www.youtube.com/@skyphrhq",
+  MEDIUM_PUBLICATION_URL,
   GOOGLE_MAPS_URL,
   GOOGLE_KNOWLEDGE_GRAPH_URL,
 ];

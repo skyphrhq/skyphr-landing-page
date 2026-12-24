@@ -57,8 +57,17 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "Founder",
-              "url": "https://skyphr.com/about-us"
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
+              "worksFor": {
+                "@id": "https://skyphr.com/#organization"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
+              ]
             },
             "publisher": {
               "@id": "https://skyphr.com/#organization"
@@ -166,7 +175,7 @@
         "title": "24/7 AI Voice Agent: Capture After-Hours Leads Before Competitors Do",
         "excerpt": "Voicemail is where leads go to die. A 24/7 AI voice agent answers every inbound call, qualifies the caller and books the meeting into your calendar and CRM while they're still on the line. In this guide, learn the math of missed calls, why extra headcount doesn't fix it, real estate and architecture playbooks, and what to check before you buy.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "9-12-2026",
         "image": {
           "url": "./public/blog/images/hero/how-24-7-ai-voice-agents-capture-after-hours-leads-hero.webp",

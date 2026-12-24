@@ -54,6 +54,7 @@
         "image": "https://skyphr.com/blog/images/generative-ai-for-ceos-1200x630.png",
         "author": {
           "@type": "Person",
+          "@id": "https://skyphr.com/#bhavini-patel",
           "name": "Bhavini Patel",
           "jobTitle": "Business Development Executive",
           "worksFor": {

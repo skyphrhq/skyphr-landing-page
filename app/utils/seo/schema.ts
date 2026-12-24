@@ -1,4 +1,4 @@
-import { FOUNDER_PERSON_DATA } from "@/app/content/pageContent/pageData/founder.data";
+import { BUSINESS_DEVELOPMENT_PERSON_DATA, FOUNDER_PERSON_DATA } from "@/app/content/pageContent/pageData/founder.data";
 import { GOOGLE_MAPS_URL, SAME_AS_URLS, SITE_ALTERNATE_NAMES } from "@/app/content/pageContent/socilaLinks.data";
 import { SITE_BASE_URL } from "@/app/utils/constants/common.constant";
 import { ParseBlogFaqs } from "@/app/utils/helpers/blogContent";
@@ -23,6 +23,39 @@ export const getSchemaName = (title: string) => title.split("|")[0].trim();
 
 export const ORGANIZATION_ID = `${SITE_BASE_URL}/#organization`;
 export const FOUNDER_PERSON_ID = `${SITE_BASE_URL}/about-us#varun-patel`;
+export const BUSINESS_DEVELOPMENT_PERSON_ID = `${SITE_BASE_URL}/#bhavini-patel`;
+
+// Varun's profiles plus his personal Medium once `mediumUrl` is filled in
+const FOUNDER_SAME_AS = [...FOUNDER_PERSON_DATA.sameAs, FOUNDER_PERSON_DATA.mediumUrl].filter(Boolean);
+
+// Inline Person nodes, the one shape every page uses for these people (Organization founder/employee, blog authors).
+// Same @id + same name/jobTitle everywhere, so search engines never see two roles for one person.
+const FOUNDER_PERSON_NODE: JsonLd = {
+  "@type": "Person",
+  "@id": FOUNDER_PERSON_ID,
+  name: FOUNDER_PERSON_DATA.name,
+  jobTitle: FOUNDER_PERSON_DATA.jobTitle,
+  url: absoluteSchemaUrl("/about-us"),
+  worksFor: { "@id": ORGANIZATION_ID },
+  sameAs: FOUNDER_SAME_AS,
+};
+
+const BUSINESS_DEVELOPMENT_PERSON_NODE: JsonLd = {
+  "@type": "Person",
+  "@id": BUSINESS_DEVELOPMENT_PERSON_ID,
+  name: BUSINESS_DEVELOPMENT_PERSON_DATA.name,
+  jobTitle: BUSINESS_DEVELOPMENT_PERSON_DATA.jobTitle,
+  worksFor: { "@id": ORGANIZATION_ID },
+  ...(BUSINESS_DEVELOPMENT_PERSON_DATA.sameAs.length ? { sameAs: BUSINESS_DEVELOPMENT_PERSON_DATA.sameAs } : {}),
+};
+
+// Blog author name (as typed in the CMS) → the canonical Person node
+const AUTHOR_PERSON_NODES: Record<string, JsonLd> = {
+  [FOUNDER_PERSON_DATA.name]: FOUNDER_PERSON_NODE,
+  [BUSINESS_DEVELOPMENT_PERSON_DATA.name]: BUSINESS_DEVELOPMENT_PERSON_NODE,
+};
+
+const getAuthorNode = (name: string): JsonLd => AUTHOR_PERSON_NODES[name.trim()] ?? { "@type": "Person", name };
 
 export const generateOrganizationSchema = (): JsonLd => ({
   "@context": "https://schema.org",
@@ -42,15 +75,10 @@ export const generateOrganizationSchema = (): JsonLd => ({
   image: absoluteSchemaUrl("/og-image/home-page.png"),
   description:
     "Skyphr is a digital product, software, and AI engineering company in Ahmedabad, India, offering UI/UX design, website development, custom software, SaaS product development, and AI agents and integrations.",
-  // Inline the founder so pages without the About page's Person node (e.g. the homepage) still resolve the name
-  founder: {
-    "@type": "Person",
-    "@id": FOUNDER_PERSON_ID,
-    name: FOUNDER_PERSON_DATA.name,
-    jobTitle: FOUNDER_PERSON_DATA.jobTitle,
-    url: absoluteSchemaUrl("/about-us"),
-    sameAs: FOUNDER_PERSON_DATA.sameAs,
-  },
+  // Inline the founder so pages without the About page's Person node (e.g. the homepage) still resolve the name.
+  // Varun Patel is the only founder; Bhavini Patel is an employee (and blog author), never a founder.
+  founder: FOUNDER_PERSON_NODE,
+  employee: [{ "@id": FOUNDER_PERSON_ID }, BUSINESS_DEVELOPMENT_PERSON_NODE],
   email: "sales@skyphr.com",
   telephone: "+91 92748 29076",
   address: {
@@ -269,16 +297,15 @@ export const generateArticleSchema = ({
 }): JsonLd => ({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": `${absoluteSchemaUrl(path)}#article`,
   headline: title,
   description,
   url: absoluteSchemaUrl(path),
+  mainEntityOfPage: { "@type": "WebPage", "@id": absoluteSchemaUrl(path) },
   image: absoluteSchemaUrl(image),
   datePublished: publishedAt,
   dateModified: updatedAt || publishedAt,
-  author: {
-    "@type": "Person",
-    name: authorName,
-  },
+  author: getAuthorNode(authorName),
   publisher: {
     "@id": `${SITE_BASE_URL}/#organization`,
   },
@@ -292,7 +319,26 @@ const generateBlogFaqSchema = (post: BlogPostData) =>
       .flatMap((section) => ParseBlogFaqs(section.data.faqs as string)),
   );
 
-// The CMS lets editors write the post's JSON-LD; use it as-is when present, otherwise generate BlogPosting + breadcrumbs.
+// CMS JSON-LD (an "@graph" list or one flat node): an Article/BlogPosting author whose name matches a known person
+// is swapped for that person's canonical node; everything else is kept as written
+const normalizeCmsAuthors = (schema: JsonLd): JsonLd => {
+  const normalizeNode = (node: JsonLd): JsonLd => {
+    const types = ([] as unknown[]).concat(node["@type"]);
+    if (!types.some((type) => type === "BlogPosting" || type === "Article") || !node.author) return node;
+
+    const authors = ([] as unknown[]).concat(node.author).map((author) => {
+      const name = (author as JsonLd)?.name;
+      return typeof name === "string" && AUTHOR_PERSON_NODES[name.trim()] ? AUTHOR_PERSON_NODES[name.trim()] : author;
+    });
+    return { ...node, author: Array.isArray(node.author) ? authors : authors[0] };
+  };
+
+  const graph = schema["@graph"];
+  return Array.isArray(graph) ? { ...schema, "@graph": graph.map(normalizeNode) } : normalizeNode(schema);
+};
+
+// The CMS lets editors write the post's JSON-LD; use it (authors normalized) when present, otherwise generate
+// BlogPosting + breadcrumbs.
 // Either way breadcrumbs and an FAQ block's FAQPage are added, unless the CMS JSON-LD already has them.
 export const generateBlogPostSchemas = (post: BlogPostData): JsonLd[] => {
   const cmsSchema = post.seo.schema?.data;
@@ -307,7 +353,7 @@ export const generateBlogPostSchemas = (post: BlogPostData): JsonLd[] => {
     const cmsSchemaText = JSON.stringify(cmsSchema);
 
     return compactSchemas([
-      cmsSchema,
+      normalizeCmsAuthors(cmsSchema),
       cmsSchemaText.includes('"BreadcrumbList"') ? null : breadcrumbSchema,
       cmsSchemaText.includes('"FAQPage"') ? null : generateBlogFaqSchema(post),
     ]);
@@ -379,6 +425,7 @@ export const generatePersonSchema = ({
   homeLocation,
   knowsAbout,
   sameAs,
+  mediumUrl,
 }: {
   id: string;
   name: string;
@@ -389,6 +436,8 @@ export const generatePersonSchema = ({
   homeLocation: string;
   knowsAbout: string[];
   sameAs: string[];
+  // Personal Medium profile, appended to sameAs only when set
+  mediumUrl?: string;
 }): JsonLd => ({
   "@context": "https://schema.org",
   "@type": "Person",
@@ -406,5 +455,5 @@ export const generatePersonSchema = ({
     name: homeLocation,
   },
   knowsAbout,
-  sameAs,
+  sameAs: [...sameAs, mediumUrl].filter(Boolean),
 });

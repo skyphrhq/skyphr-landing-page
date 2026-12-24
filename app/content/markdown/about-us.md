@@ -60,7 +60,7 @@ Skyphr was founded by Varun Patel, a software developer, product builder, and te
 
 ### Varun Patel
 
-**Founder**
+**Founder & CEO**
 
 "I started Skyphr to build products that don't just demo well, but actually work in production."
 

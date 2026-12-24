@@ -7,7 +7,7 @@ description: "What an AI voice agent does for a business, where it pays off, wha
 
 Missed calls mean lost customers. An AI voice agent answers every call 24/7, holds natural conversations, books appointments and captures leads automatically, even at 2 a.m. In this guide, learn how AI voice agents work, how they compare to IVR, the best use cases by industry, and what to check before you invest in one for your business.
 
-By Varun Patel, CEO · 8-10-2026
+By Varun Patel, Founder & CEO · 8-10-2026
 
 Your phone rings while you're with a client. By the time you call back, that lead has already booked with a competitor. For service businesses, the phone is still the highest-intent channel there is. Every unanswered call is revenue walking out the door.\
 \

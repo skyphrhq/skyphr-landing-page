@@ -7,7 +7,7 @@ description: "Sovereign cloud explained in plain words: how it works, how it dif
 
 Your data may be in India, but whose laws control it? A sovereign cloud keeps your data, operations and encryption keys under the laws of your own country. In this guide, learn what a sovereign cloud is, how it compares to the regular public cloud, which industries need it, and what to check before you choose one.
 
-By Varun Patel, CEO · 02-11-26
+By Varun Patel, Founder & CEO · 02-11-26
 
 A government tender asks one question you can't answer: "Where is citizen data stored, and who can access it?" A hospital client wants proof that patient records never leave India. An EU customer's legal team sends a 40-question data questionnaire. Suddenly, "we're on the cloud" is not a good enough answer.
 

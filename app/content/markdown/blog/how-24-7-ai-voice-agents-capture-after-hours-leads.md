@@ -7,7 +7,7 @@ description: "Stop losing after-hours leads to voicemail. See how Sky answers in
 
 Voicemail is where leads go to die. A 24/7 AI voice agent answers every inbound call, qualifies the caller and books the meeting into your calendar and CRM while they're still on the line. In this guide, learn the math of missed calls, why extra headcount doesn't fix it, real estate and architecture playbooks, and what to check before you buy.
 
-By Varun Patel, CEO · 9-12-2026
+By Varun Patel, Founder & CEO · 9-12-2026
 
 It's 8:30 PM. A buyer has just found your listing and calls your office. The phone rings out to voicemail, so they hang up and call the next firm on Google. The same thing happens at 3 PM, when your front desk is on one call and two more are ringing. The lead was ready to talk. Nobody picked up.
 

@@ -233,9 +233,9 @@ export const OUR_TEAM_MEMBERS_DATA: OurTeamMembersDataArrayInterface[] = [
       {
         platform: "LinkedIn",
         icon: <FiLinkedin />,
-        url: "https://linkedin.com/in/your-profile",
-        title: "LinkedIn",
-        ariaLabel: "LinkedIn",
+        url: "https://www.linkedin.com/in/varun-patel-aa465828b/",
+        title: "Varun Patel on LinkedIn",
+        ariaLabel: "Varun Patel on LinkedIn",
         target: "_blank",
         rel: "noopener noreferrer",
       },

@@ -6,6 +6,7 @@ import { COMMON_SECTION_PADDING, MOBILE_TITLE_FLOW } from "@/app/utils/constants
 import { BlogListingSectionInterface } from "@/app/utils/interface/section.interface";
 import { useGSAP } from "@gsap/react";
 import { Fragment, useRef } from "react";
+import { FiArrowUpRight } from "react-icons/fi";
 import { twMerge } from "tailwind-merge";
 
 function BlogListingSection({ data, posts, classNames }: BlogListingSectionInterface) {
@@ -58,6 +59,16 @@ function BlogListingSection({ data, posts, classNames }: BlogListingSectionInter
                 {description.map((chunk) => chunk.text).join(" ")}
               </p>
             ))}
+            {data.publicationLink && (
+              <a
+                href={data.publicationLink.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-1 rounded-sm font-inter text-sm font-medium text-(--cta-button-background) underline-offset-4 transition-colors hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--cta-button-background) sm:text-base">
+                {data.publicationLink.label}
+                <FiArrowUpRight aria-hidden="true" className="size-4" />
+              </a>
+            )}
           </div>
 
           {posts.length ? (

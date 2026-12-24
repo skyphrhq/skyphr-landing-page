@@ -60,13 +60,16 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "CEO",
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
               },
-              "url": "https://skyphr.com/about-us",
               "sameAs": [
-                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
               ]
             },
             "publisher": {
@@ -180,7 +183,7 @@
         "title": "Gamification in Health and Fitness Apps: Balancing Fun and Effectiveness",
         "excerpt": "Most users quit health apps within weeks. Gamification uses streaks, challenges, badges and rewards to turn healthy habits into something people want to come back to, but done badly it creates guilt, burnout and empty engagement. In this guide, learn how gamification works in health and fitness apps, which mechanics actually change behavior, where it backfires and how to design it the right way.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "25-11-2026",
         "image": {
           "url": "./public/blog/images/hero/gamification-in-health-and-fitness-apps-1900X997.webp",

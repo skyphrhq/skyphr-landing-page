@@ -7,7 +7,7 @@ description: "Losing users and not sure why? Here are 9 signs you need a UX rede
 
 Users rarely complain. They just leave. A UX redesign finds where people get stuck on your website or app and fixes it. In this guide, learn the 9 warning signs, what a redesign involves, what poor UX costs you and how to pick a design partner.
 
-By Varun Patel, CEO · 18-12-2026
+By Varun Patel, Founder & CEO · 18-12-2026
 
 Someone clicks an ad you paid for and lands on your website. They look for pricing, can't find it, open the menu twice and close the tab. They don't email you to say why. They just go, and they buy from a competitor whose site was easier to use.
 

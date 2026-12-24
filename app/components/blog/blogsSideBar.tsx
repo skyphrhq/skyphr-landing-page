@@ -1,11 +1,12 @@
 "use client";
 
 import Button from "@/app/components/common/button";
+import { MEDIUM_PUBLICATION_URL } from "@/app/content/pageContent/socilaLinks.data";
 import { GetTurnstileToken, RemoveTurnstileWidget, SubmitClientInquiry } from "@/app/utils/helpers/clientInquiry";
 import { SectionSchema } from "@/types/type";
 import { FormEvent, useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { FiX } from "react-icons/fi";
+import { FiArrowUpRight, FiX } from "react-icons/fi";
 import { twMerge } from "tailwind-merge";
 
 const NEWSLETTER_FORM_ID = process.env.NEXT_PUBLIC_NEWSLETTER_FORM_ID;
@@ -97,6 +98,14 @@ export const UIComponent = ({ tags, newsletterTitle, newsletterDescription }: Bl
           className="mt-4 w-full rounded-md bg-(--cta-button-background) px-4 py-2.5 text-base font-bold text-(--root-white-color)">
           Subscribe
         </Button>
+        <a
+          href={MEDIUM_PUBLICATION_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 flex items-center justify-center gap-1 rounded-sm font-inter text-sm font-medium text-(--root-white-color)/70 transition-colors hover:text-(--root-white-color) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--root-white-color)">
+          Read Skyphr Insights on Medium
+          <FiArrowUpRight aria-hidden="true" className="size-4" />
+        </a>
       </div>
 
       {isMounted &&

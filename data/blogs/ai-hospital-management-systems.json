@@ -66,13 +66,16 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "CEO",
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
               },
-              "url": "https://skyphr.com/about-us",
               "sameAs": [
-                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
               ]
             },
             "publisher": {
@@ -160,7 +163,7 @@
         "title": "How AI Is Revolutionizing Hospital Management Systems",
         "excerpt": "Hospitals generate huge amounts of data every day, but most systems only store it. This piece covers six places where AI turns that data into better decisions: bed allocation, staff scheduling, early-warning alerts, clinical documentation, inventory, and EHR integration.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "28-09-26",
         "image": {
           "url": "./public/blog/images/hero/ai-in-health-care-blog-hero.webp",

@@ -64,8 +64,17 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "CEO",
-              "url": "https://skyphr.com/about-us"
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
+              "worksFor": {
+                "@id": "https://skyphr.com/#organization"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
+              ]
             },
             "publisher": {
               "@id": "https://skyphr.com/#organization"
@@ -104,7 +113,7 @@
         "title": "What Is a Sovereign Cloud? Why Is It Important for Your Business?",
         "excerpt": "Your data may be in India, but whose laws control it? A sovereign cloud keeps your data, operations and encryption keys under the laws of your own country. In this guide, learn what a sovereign cloud is, how it compares to the regular public cloud, which industries need it, and what to check before you choose one.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "02-11-26",
         "image": {
           "url": "./public/blog/images/hero/what-is-a-sovereign-cloud-1900x997.webp",

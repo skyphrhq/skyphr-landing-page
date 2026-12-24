@@ -70,13 +70,16 @@
               "@type": "Person",
               "@id": "https://skyphr.com/about-us#varun-patel",
               "name": "Varun Patel",
-              "jobTitle": "CEO",
+              "jobTitle": "Founder & CEO",
+              "url": "https://skyphr.com/about-us",
               "worksFor": {
                 "@id": "https://skyphr.com/#organization"
               },
-              "url": "https://skyphr.com/about-us",
               "sameAs": [
-                "https://www.linkedin.com/in/varun-patel-aa465828b/"
+                "https://www.linkedin.com/in/varun-patel-aa465828b/",
+                "https://www.upwork.com/freelancers/~01d6fa20dc9b2bf7bc",
+                "https://github.com/VarunPatel-07",
+                "https://x.com/patel_varun_07"
               ]
             },
             "publisher": {
@@ -163,7 +166,7 @@
         "title": "UX Redesign: 9 Signs Your Website or App Is Losing Customers",
         "excerpt": "Users rarely complain. They just leave. A UX redesign finds where people get stuck on your website or app and fixes it. In this guide, learn the 9 warning signs, what a redesign involves, what poor UX costs you and how to pick a design partner.",
         "authorName": "Varun Patel",
-        "authorRole": "CEO",
+        "authorRole": "Founder & CEO",
         "publishedAt": "18-12-2026"
       }
     },
